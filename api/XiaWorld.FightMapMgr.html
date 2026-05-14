@@ -1,0 +1,1958 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class FightMapMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class FightMapMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.FightMapMgr">
+
+
+
+  <h1 id="XiaWorld_FightMapMgr" data-uid="XiaWorld.FightMapMgr" class="text-break">
+Class FightMapMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class FightMapMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">FightMapMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_FightMapMgr_CenterKey" data-uid="XiaWorld.FightMapMgr.CenterKey">
+  CenterKey
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CenterKey</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_FightMapMgr_IsSchoolCore" data-uid="XiaWorld.FightMapMgr.IsSchoolCore">
+  IsSchoolCore
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsSchoolCore</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_FightMapMgr_IsSubmission" data-uid="XiaWorld.FightMapMgr.IsSubmission">
+  IsSubmission
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsSubmission</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_FightMapMgr_MainMap" data-uid="XiaWorld.FightMapMgr.MainMap">
+  MainMap
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static FightMapMgr.MainMapData MainMap</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FightMapMgr.html">FightMapMgr</a>.<a class="xref" href="XiaWorld.FightMapMgr.MainMapData.html">MainMapData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_FightMapMgr_MapSchool" data-uid="XiaWorld.FightMapMgr.MapSchool">
+  MapSchool
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MapSchool</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_FightMapMgr_NoEnemy" data-uid="XiaWorld.FightMapMgr.NoEnemy">
+  NoEnemy
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool NoEnemy</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_FightMapMgr_Helper_" data-uid="XiaWorld.FightMapMgr.Helper*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Helper" data-uid="XiaWorld.FightMapMgr.Helper">
+  Helper
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FightMapHelper Helper { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FightMapHelper.html">FightMapHelper</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Instance_" data-uid="XiaWorld.FightMapMgr.Instance*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Instance" data-uid="XiaWorld.FightMapMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static FightMapMgr Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FightMapMgr.html">FightMapMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Normal2FightMapLoadDataModules_" data-uid="XiaWorld.FightMapMgr.Normal2FightMapLoadDataModules*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Normal2FightMapLoadDataModules" data-uid="XiaWorld.FightMapMgr.Normal2FightMapLoadDataModules">
+  Normal2FightMapLoadDataModules
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IManagerModule[] Normal2FightMapLoadDataModules { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="IManagerModule.html">IManagerModule</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_FightMapMgr_AddDynamicItem_" data-uid="XiaWorld.FightMapMgr.AddDynamicItem*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_AddDynamicItem_System_String_System_String_System_Int32_" data-uid="XiaWorld.FightMapMgr.AddDynamicItem(System.String,System.String,System.Int32)">
+  AddDynamicItem(string, string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void AddDynamicItem(string place, string def, int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>def</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_AddElderFail_" data-uid="XiaWorld.FightMapMgr.AddElderFail*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_AddElderFail_System_Int32_System_Int32_" data-uid="XiaWorld.FightMapMgr.AddElderFail(System.Int32,System.Int32)">
+  AddElderFail(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddElderFail(int school, int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_AddEvent_" data-uid="XiaWorld.FightMapMgr.AddEvent*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_AddEvent_System_Int32_System_Single_XiaWorld_GameEventMgr_EventSaveData_" data-uid="XiaWorld.FightMapMgr.AddEvent(System.Int32,System.Single,XiaWorld.GameEventMgr.EventSaveData)">
+  AddEvent(int, float, EventSaveData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddEvent(int id, float time, GameEventMgr.EventSaveData data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>time</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>data</code> <a class="xref" href="XiaWorld.GameEventMgr.html">GameEventMgr</a>.<a class="xref" href="XiaWorld.GameEventMgr.EventSaveData.html">EventSaveData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_AddNorebornItem_" data-uid="XiaWorld.FightMapMgr.AddNorebornItem*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_AddNorebornItem_XiaWorld_ItemThing_System_Int32_" data-uid="XiaWorld.FightMapMgr.AddNorebornItem(XiaWorld.ItemThing,System.Int32)">
+  AddNorebornItem(ItemThing, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddNorebornItem(ItemThing item, int param = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+    <dt><code>param</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_AddNorebornPlant_" data-uid="XiaWorld.FightMapMgr.AddNorebornPlant*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_AddNorebornPlant_XiaWorld_PlantThing_System_Int32_" data-uid="XiaWorld.FightMapMgr.AddNorebornPlant(XiaWorld.PlantThing,System.Int32)">
+  AddNorebornPlant(PlantThing, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddNorebornPlant(PlantThing plant, int param = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>plant</code> <a class="xref" href="XiaWorld.PlantThing.html">PlantThing</a></dt>
+    <dd></dd>
+    <dt><code>param</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_AddSecret_" data-uid="XiaWorld.FightMapMgr.AddSecret*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_AddSecret_XiaWorld_SecretData_" data-uid="XiaWorld.FightMapMgr.AddSecret(XiaWorld.SecretData)">
+  AddSecret(SecretData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddSecret(SecretData data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SecretData.html">SecretData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_AddUnlockPlace_" data-uid="XiaWorld.FightMapMgr.AddUnlockPlace*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_AddUnlockPlace_System_String_" data-uid="XiaWorld.FightMapMgr.AddUnlockPlace(System.String)">
+  AddUnlockPlace(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddUnlockPlace(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Back2School_" data-uid="XiaWorld.FightMapMgr.Back2School*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Back2School" data-uid="XiaWorld.FightMapMgr.Back2School">
+  Back2School()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Back2School()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_BeginSchoolAttack_" data-uid="XiaWorld.FightMapMgr.BeginSchoolAttack*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_BeginSchoolAttack_XiaWorld_Npc_System_Boolean_" data-uid="XiaWorld.FightMapMgr.BeginSchoolAttack(XiaWorld.Npc,System.Boolean)">
+  BeginSchoolAttack(Npc, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BeginSchoolAttack(Npc t, bool warning = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>warning</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Building2NameK_" data-uid="XiaWorld.FightMapMgr.Building2NameK*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Building2NameK_XiaWorld_BuildingThing_" data-uid="XiaWorld.FightMapMgr.Building2NameK(XiaWorld.BuildingThing)">
+  Building2NameK(BuildingThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string Building2NameK(BuildingThing building)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>building</code> <a class="xref" href="XiaWorld.BuildingThing.html">BuildingThing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_CallLc_" data-uid="XiaWorld.FightMapMgr.CallLc*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_CallLc_System_Int32_" data-uid="XiaWorld.FightMapMgr.CallLc(System.Int32)">
+  CallLc(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CallLc(int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_CanCallLc_" data-uid="XiaWorld.FightMapMgr.CanCallLc*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_CanCallLc" data-uid="XiaWorld.FightMapMgr.CanCallLc">
+  CanCallLc()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanCallLc()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_CatchAnimal_" data-uid="XiaWorld.FightMapMgr.CatchAnimal*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_CatchAnimal_XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.FightMapMgr.CatchAnimal(XiaWorld.Npc,XiaWorld.Npc)">
+  CatchAnimal(Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CatchAnimal(Npc animal, Npc catchNpc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>animal</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>catchNpc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Change2FightMap_" data-uid="XiaWorld.FightMapMgr.Change2FightMap*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Change2FightMap_System_Collections_Generic_List_XiaWorld_Npc__System_String_" data-uid="XiaWorld.FightMapMgr.Change2FightMap(System.Collections.Generic.List{XiaWorld.Npc},System.String)">
+  Change2FightMap(List&lt;Npc&gt;, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Change2FightMap(List&lt;Npc&gt; npcs, string placename)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npcs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>placename</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_CheckCanBack2School_" data-uid="XiaWorld.FightMapMgr.CheckCanBack2School*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_CheckCanBack2School" data-uid="XiaWorld.FightMapMgr.CheckCanBack2School">
+  CheckCanBack2School()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string CheckCanBack2School()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_ClearDynamicItem_" data-uid="XiaWorld.FightMapMgr.ClearDynamicItem*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_ClearDynamicItem" data-uid="XiaWorld.FightMapMgr.ClearDynamicItem">
+  ClearDynamicItem()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void ClearDynamicItem()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_ClearFightMapData_" data-uid="XiaWorld.FightMapMgr.ClearFightMapData*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_ClearFightMapData_System_String_" data-uid="XiaWorld.FightMapMgr.ClearFightMapData(System.String)">
+  ClearFightMapData(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearFightMapData(string name = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_DeserializeAndOverrideNpcByPackString_" data-uid="XiaWorld.FightMapMgr.DeserializeAndOverrideNpcByPackString*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_DeserializeAndOverrideNpcByPackString_System_String_System_Func_XiaWorld_Npc_System_Boolean__" data-uid="XiaWorld.FightMapMgr.DeserializeAndOverrideNpcByPackString(System.String,System.Func{XiaWorld.Npc,System.Boolean})">
+  DeserializeAndOverrideNpcByPackString(string, Func&lt;Npc, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Npc DeserializeAndOverrideNpcByPackString(string packdata, Func&lt;Npc, bool&gt; callback = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>packdata</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>callback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Destroy_" data-uid="XiaWorld.FightMapMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Destroy" data-uid="XiaWorld.FightMapMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_FightMapLoadFinish_" data-uid="XiaWorld.FightMapMgr.FightMapLoadFinish*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_FightMapLoadFinish" data-uid="XiaWorld.FightMapMgr.FightMapLoadFinish">
+  FightMapLoadFinish()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FightMapLoadFinish()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_GetEyeLevel_" data-uid="XiaWorld.FightMapMgr.GetEyeLevel*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_GetEyeLevel_XiaWorld_Npc_XiaWorld_Npc_System_Single__System_Int32__" data-uid="XiaWorld.FightMapMgr.GetEyeLevel(XiaWorld.Npc,XiaWorld.Npc,System.Single@,System.Int32@)">
+  GetEyeLevel(Npc, Npc, ref float, ref int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void GetEyeLevel(Npc npc, Npc tnpc, ref float rate, ref int eyelevel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>tnpc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>rate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>eyelevel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_GetFightMapData_" data-uid="XiaWorld.FightMapMgr.GetFightMapData*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_GetFightMapData_System_String_System_Boolean_" data-uid="XiaWorld.FightMapMgr.GetFightMapData(System.String,System.Boolean)">
+  GetFightMapData(string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FightMapMgr.FightMapData GetFightMapData(string name, bool create = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>create</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FightMapMgr.html">FightMapMgr</a>.<a class="xref" href="XiaWorld.FightMapMgr.FightMapData.html">FightMapData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_GetMapFlag_" data-uid="XiaWorld.FightMapMgr.GetMapFlag*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_GetMapFlag_System_String_System_Int32_" data-uid="XiaWorld.FightMapMgr.GetMapFlag(System.String,System.Int32)">
+  GetMapFlag(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetMapFlag(string name, int k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_GetNpcPack_" data-uid="XiaWorld.FightMapMgr.GetNpcPack*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_GetNpcPack_XiaWorld_Npc_System_Boolean_" data-uid="XiaWorld.FightMapMgr.GetNpcPack(XiaWorld.Npc,System.Boolean)">
+  GetNpcPack(Npc, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FightMapMgr.SL_NpcPack GetNpcPack(Npc npc, bool back = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>back</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FightMapMgr.html">FightMapMgr</a>.<a class="xref" href="XiaWorld.FightMapMgr.SL_NpcPack.html">SL_NpcPack</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_GetNpcPackString_" data-uid="XiaWorld.FightMapMgr.GetNpcPackString*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_GetNpcPackString_XiaWorld_Npc_System_Boolean_" data-uid="XiaWorld.FightMapMgr.GetNpcPackString(XiaWorld.Npc,System.Boolean)">
+  GetNpcPackString(Npc, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetNpcPackString(Npc npc, bool back = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>back</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_GetRegionBuildStr_" data-uid="XiaWorld.FightMapMgr.GetRegionBuildStr*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_GetRegionBuildStr_XiaWorld_BuildingThing_" data-uid="XiaWorld.FightMapMgr.GetRegionBuildStr(XiaWorld.BuildingThing)">
+  GetRegionBuildStr(BuildingThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string GetRegionBuildStr(BuildingThing building)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>building</code> <a class="xref" href="XiaWorld.BuildingThing.html">BuildingThing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Init_" data-uid="XiaWorld.FightMapMgr.Init*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Init" data-uid="XiaWorld.FightMapMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Load_" data-uid="XiaWorld.FightMapMgr.Load*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.FightMapMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_LoadMainMapFinish_" data-uid="XiaWorld.FightMapMgr.LoadMainMapFinish*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_LoadMainMapFinish" data-uid="XiaWorld.FightMapMgr.LoadMainMapFinish">
+  LoadMainMapFinish()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LoadMainMapFinish()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_MakeItem_" data-uid="XiaWorld.FightMapMgr.MakeItem*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_MakeItem_XiaWorld_FightMapMgr_ItemPack_System_Boolean_System_Int32_" data-uid="XiaWorld.FightMapMgr.MakeItem(XiaWorld.FightMapMgr.ItemPack,System.Boolean,System.Int32)">
+  MakeItem(ItemPack, bool, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ItemThing MakeItem(FightMapMgr.ItemPack pack, bool add = true, int addid = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pack</code> <a class="xref" href="XiaWorld.FightMapMgr.html">FightMapMgr</a>.<a class="xref" href="XiaWorld.FightMapMgr.ItemPack.html">ItemPack</a></dt>
+    <dd></dd>
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>addid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_MakeMap_" data-uid="XiaWorld.FightMapMgr.MakeMap*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_MakeMap_System_String_" data-uid="XiaWorld.FightMapMgr.MakeMap(System.String)">
+  MakeMap(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MakeMap(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_MakeNpc_" data-uid="XiaWorld.FightMapMgr.MakeNpc*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_MakeNpc_System_String_System_Int32_" data-uid="XiaWorld.FightMapMgr.MakeNpc(System.String,System.Int32)">
+  MakeNpc(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc MakeNpc(string txt, int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_MakeNpcPack_" data-uid="XiaWorld.FightMapMgr.MakeNpcPack*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_MakeNpcPack_XiaWorld_Npc_" data-uid="XiaWorld.FightMapMgr.MakeNpcPack(XiaWorld.Npc)">
+  MakeNpcPack(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MakeNpcPack(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_NoOpenBorderAttack_" data-uid="XiaWorld.FightMapMgr.NoOpenBorderAttack*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_NoOpenBorderAttack" data-uid="XiaWorld.FightMapMgr.NoOpenBorderAttack">
+  NoOpenBorderAttack()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void NoOpenBorderAttack()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_NpcPickItem_" data-uid="XiaWorld.FightMapMgr.NpcPickItem*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_NpcPickItem_XiaWorld_Npc_XiaWorld_ItemThing_System_Int32_" data-uid="XiaWorld.FightMapMgr.NpcPickItem(XiaWorld.Npc,XiaWorld.ItemThing,System.Int32)">
+  NpcPickItem(Npc, ItemThing, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void NpcPickItem(Npc npc, ItemThing item, int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_NpcPickItemResult_" data-uid="XiaWorld.FightMapMgr.NpcPickItemResult*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_NpcPickItemResult_System_Boolean_System_Boolean_XiaWorld_ItemThing_XiaWorld_Npc_" data-uid="XiaWorld.FightMapMgr.NpcPickItemResult(System.Boolean,System.Boolean,XiaWorld.ItemThing,XiaWorld.Npc)">
+  NpcPickItemResult(bool, bool, ItemThing, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void NpcPickItemResult(bool schoolResult, bool submission, ItemThing item, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>schoolResult</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>submission</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_OnBack2School_" data-uid="XiaWorld.FightMapMgr.OnBack2School*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_OnBack2School" data-uid="XiaWorld.FightMapMgr.OnBack2School">
+  OnBack2School()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnBack2School()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_OnBeginRun_" data-uid="XiaWorld.FightMapMgr.OnBeginRun*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_OnBeginRun" data-uid="XiaWorld.FightMapMgr.OnBeginRun">
+  OnBeginRun()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnBeginRun()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Plant2NameK_" data-uid="XiaWorld.FightMapMgr.Plant2NameK*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Plant2NameK_XiaWorld_PlantThing_" data-uid="XiaWorld.FightMapMgr.Plant2NameK(XiaWorld.PlantThing)">
+  Plant2NameK(PlantThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string Plant2NameK(PlantThing p)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>p</code> <a class="xref" href="XiaWorld.PlantThing.html">PlantThing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_PlantK2Info_" data-uid="XiaWorld.FightMapMgr.PlantK2Info*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_PlantK2Info_System_String_System_String__System_Boolean__" data-uid="XiaWorld.FightMapMgr.PlantK2Info(System.String,System.String@,System.Boolean@)">
+  PlantK2Info(string, out string, out bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void PlantK2Info(string txt, out string plantname, out bool grow)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>plantname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>grow</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Save_" data-uid="XiaWorld.FightMapMgr.Save*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.FightMapMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_SetMapFlag_" data-uid="XiaWorld.FightMapMgr.SetMapFlag*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_SetMapFlag_System_String_System_Int32_System_Int32_" data-uid="XiaWorld.FightMapMgr.SetMapFlag(System.String,System.Int32,System.Int32)">
+  SetMapFlag(string, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetMapFlag(string name, int k, int value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_SetWonderItem_" data-uid="XiaWorld.FightMapMgr.SetWonderItem*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_SetWonderItem_XiaWorld_ItemThing_" data-uid="XiaWorld.FightMapMgr.SetWonderItem(XiaWorld.ItemThing)">
+  SetWonderItem(ItemThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetWonderItem(ItemThing item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_SetupMap_" data-uid="XiaWorld.FightMapMgr.SetupMap*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_SetupMap" data-uid="XiaWorld.FightMapMgr.SetupMap">
+  SetupMap()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetupMap()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Step_" data-uid="XiaWorld.FightMapMgr.Step*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Step_System_Single_" data-uid="XiaWorld.FightMapMgr.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr_Submission_" data-uid="XiaWorld.FightMapMgr.Submission*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr_Submission" data-uid="XiaWorld.FightMapMgr.Submission">
+  Submission()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Submission()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_FightMapMgr__SetupMap_" data-uid="XiaWorld.FightMapMgr._SetupMap*"></a>
+
+  <h3 id="XiaWorld_FightMapMgr__SetupMap_System_Boolean_" data-uid="XiaWorld.FightMapMgr._SetupMap(System.Boolean)">
+  _SetupMap(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IEnumerator _SetupMap(bool outpath = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>outpath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

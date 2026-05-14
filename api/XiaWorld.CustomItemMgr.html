@@ -1,0 +1,780 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class CustomItemMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class CustomItemMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.CustomItemMgr">
+
+
+
+  <h1 id="XiaWorld_CustomItemMgr" data-uid="XiaWorld.CustomItemMgr" class="text-break">
+Class CustomItemMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class CustomItemMgr</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">CustomItemMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_CustomItemMgr_s_customItemDatas" data-uid="XiaWorld.CustomItemMgr.s_customItemDatas">
+  s_customItemDatas
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, CustomItemData&gt; s_customItemDatas</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.CustomItemData.html">CustomItemData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CustomItemMgr_s_customItemModifier2Type" data-uid="XiaWorld.CustomItemMgr.s_customItemModifier2Type">
+  s_customItemModifier2Type
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;CustItemType, Dictionary&lt;string, ModifierDef&gt;&gt; s_customItemModifier2Type</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="XiaWorld.CustItemType.html">CustItemType</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CustomItemMgr_s_customItemModifiers" data-uid="XiaWorld.CustomItemMgr.s_customItemModifiers">
+  s_customItemModifiers
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, ModifierDef&gt; s_customItemModifiers</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_CustomItemMgr_Instance_" data-uid="XiaWorld.CustomItemMgr.Instance*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_Instance" data-uid="XiaWorld.CustomItemMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static CustomItemMgr Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CustomItemMgr.html">CustomItemMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_CustomItemMgr_AddCustModifier_" data-uid="XiaWorld.CustomItemMgr.AddCustModifier*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_AddCustModifier_XiaWorld_ModifierDef_" data-uid="XiaWorld.CustomItemMgr.AddCustModifier(XiaWorld.ModifierDef)">
+  AddCustModifier(ModifierDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddCustModifier(ModifierDef def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_AddItemData_" data-uid="XiaWorld.CustomItemMgr.AddItemData*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_AddItemData_XiaWorld_CustomItemData_" data-uid="XiaWorld.CustomItemMgr.AddItemData(XiaWorld.CustomItemData)">
+  AddItemData(CustomItemData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddItemData(CustomItemData data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.CustomItemData.html">CustomItemData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_CheakExist_" data-uid="XiaWorld.CustomItemMgr.CheakExist*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_CheakExist_System_String_" data-uid="XiaWorld.CustomItemMgr.CheakExist(System.String)">
+  CheakExist(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheakExist(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_CreatEnd_" data-uid="XiaWorld.CustomItemMgr.CreatEnd*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_CreatEnd" data-uid="XiaWorld.CustomItemMgr.CreatEnd">
+  CreatEnd()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CreatEnd()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_DeleXml_" data-uid="XiaWorld.CustomItemMgr.DeleXml*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_DeleXml_System_Int32_System_String_System_String_" data-uid="XiaWorld.CustomItemMgr.DeleXml(System.Int32,System.String,System.String)">
+  DeleXml(int, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>删除xml</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DeleXml(int type, string name, string savepath = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0物品，1秘籍，2Modifier</p>
+</dd>
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>对应Name</p>
+</dd>
+    <dt><code>savepath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_GetCustData_" data-uid="XiaWorld.CustomItemMgr.GetCustData*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_GetCustData_System_String_" data-uid="XiaWorld.CustomItemMgr.GetCustData(System.String)">
+  GetCustData(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取自定义的物体Def</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CustomItemData GetCustData(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CustomItemData.html">CustomItemData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_GetCustModifier_" data-uid="XiaWorld.CustomItemMgr.GetCustModifier*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_GetCustModifier_System_String_" data-uid="XiaWorld.CustomItemMgr.GetCustModifier(System.String)">
+  GetCustModifier(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModifierDef GetCustModifier(string modifier)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>modifier</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_GetDanFormulaCopy_" data-uid="XiaWorld.CustomItemMgr.GetDanFormulaCopy*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_GetDanFormulaCopy_XiaWorld_DanFormulaDef_" data-uid="XiaWorld.CustomItemMgr.GetDanFormulaCopy(XiaWorld.DanFormulaDef)">
+  GetDanFormulaCopy(DanFormulaDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DanFormulaDef GetDanFormulaCopy(DanFormulaDef old)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>old</code> <a class="xref" href="XiaWorld.DanFormulaDef.html">DanFormulaDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.DanFormulaDef.html">DanFormulaDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_GetModifierCopy_" data-uid="XiaWorld.CustomItemMgr.GetModifierCopy*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_GetModifierCopy_XiaWorld_ModifierDef_" data-uid="XiaWorld.CustomItemMgr.GetModifierCopy(XiaWorld.ModifierDef)">
+  GetModifierCopy(ModifierDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModifierDef GetModifierCopy(ModifierDef old)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>old</code> <a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_GetUiDef_" data-uid="XiaWorld.CustomItemMgr.GetUiDef*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_GetUiDef_System_String_" data-uid="XiaWorld.CustomItemMgr.GetUiDef(System.String)">
+  GetUiDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static CustomItemUiDef GetUiDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CustomItemUiDef.html">CustomItemUiDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_InitUiDef_" data-uid="XiaWorld.CustomItemMgr.InitUiDef*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_InitUiDef" data-uid="XiaWorld.CustomItemMgr.InitUiDef">
+  InitUiDef()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void InitUiDef()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_RemoveCustModifier_" data-uid="XiaWorld.CustomItemMgr.RemoveCustModifier*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_RemoveCustModifier_System_String_" data-uid="XiaWorld.CustomItemMgr.RemoveCustModifier(System.String)">
+  RemoveCustModifier(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveCustModifier(string modifiername)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>modifiername</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_RemoveItemData_" data-uid="XiaWorld.CustomItemMgr.RemoveItemData*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_RemoveItemData_System_String_" data-uid="XiaWorld.CustomItemMgr.RemoveItemData(System.String)">
+  RemoveItemData(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveItemData(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_Save2Xml_" data-uid="XiaWorld.CustomItemMgr.Save2Xml*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_Save2Xml_XiaWorld_CustomItemData_System_String_" data-uid="XiaWorld.CustomItemMgr.Save2Xml(XiaWorld.CustomItemData,System.String)">
+  Save2Xml(CustomItemData, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Save2Xml(CustomItemData data, string savepath = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.CustomItemData.html">CustomItemData</a></dt>
+    <dd></dd>
+    <dt><code>savepath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CustomItemMgr_Save2Xml_" data-uid="XiaWorld.CustomItemMgr.Save2Xml*"></a>
+
+  <h3 id="XiaWorld_CustomItemMgr_Save2Xml_XiaWorld_ModifierDef_System_String_" data-uid="XiaWorld.CustomItemMgr.Save2Xml(XiaWorld.ModifierDef,System.String)">
+  Save2Xml(ModifierDef, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Save2Xml(ModifierDef def, string savepath = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a></dt>
+    <dd></dd>
+    <dt><code>savepath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

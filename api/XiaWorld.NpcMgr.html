@@ -1,0 +1,2653 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class NpcMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class NpcMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.NpcMgr">
+
+
+
+  <h1 id="XiaWorld_NpcMgr" data-uid="XiaWorld.NpcMgr" class="text-break">
+Class NpcMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class NpcMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">NpcMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_NpcMgr_AniData" data-uid="XiaWorld.NpcMgr.AniData">
+  AniData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcAnimations AniData</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcAnimations.html">NpcAnimations</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcMgr_GentrateNpcRaceWithOutHuman" data-uid="XiaWorld.NpcMgr.GentrateNpcRaceWithOutHuman">
+  GentrateNpcRaceWithOutHuman
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static List&lt;string&gt; GentrateNpcRaceWithOutHuman</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcMgr_GentrateNpcRaces" data-uid="XiaWorld.NpcMgr.GentrateNpcRaces">
+  GentrateNpcRaces
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static List&lt;string&gt; GentrateNpcRaces</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcMgr_ReThinkCompletes" data-uid="XiaWorld.NpcMgr.ReThinkCompletes">
+  ReThinkCompletes
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, NpcThinkComplete&gt; ReThinkCompletes</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.NpcThinkComplete.html">NpcThinkComplete</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcMgr_m_mapRaceDefs" data-uid="XiaWorld.NpcMgr.m_mapRaceDefs">
+  m_mapRaceDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, RaceDef&gt; m_mapRaceDefs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.RaceDef.html">RaceDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcMgr_s_mapFavourDefs" data-uid="XiaWorld.NpcMgr.s_mapFavourDefs">
+  s_mapFavourDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, NpcFavourDef&gt; s_mapFavourDefs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.NpcFavourDef.html">NpcFavourDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcMgr_s_mapRelationDefs" data-uid="XiaWorld.NpcMgr.s_mapRelationDefs">
+  s_mapRelationDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, NpcRelationDef&gt; s_mapRelationDefs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.NpcRelationDef.html">NpcRelationDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_NpcMgr_BiographyMgr_" data-uid="XiaWorld.NpcMgr.BiographyMgr*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_BiographyMgr" data-uid="XiaWorld.NpcMgr.BiographyMgr">
+  BiographyMgr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcBiographyMgr BiographyMgr { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcBiographyMgr.html">NpcBiographyMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_Desc_" data-uid="XiaWorld.NpcMgr.Desc*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_Desc" data-uid="XiaWorld.NpcMgr.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string Desc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_ExperienceMgr_" data-uid="XiaWorld.NpcMgr.ExperienceMgr*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_ExperienceMgr" data-uid="XiaWorld.NpcMgr.ExperienceMgr">
+  ExperienceMgr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcExperienceMgr ExperienceMgr { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="NpcExperienceMgr.html">NpcExperienceMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_FeatureMgr_" data-uid="XiaWorld.NpcMgr.FeatureMgr*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_FeatureMgr" data-uid="XiaWorld.NpcMgr.FeatureMgr">
+  FeatureMgr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcFeatureMgr FeatureMgr { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcFeatureMgr.html">NpcFeatureMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_Instance_" data-uid="XiaWorld.NpcMgr.Instance*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_Instance" data-uid="XiaWorld.NpcMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static NpcMgr Instance { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcMgr.html">NpcMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_PreInit_" data-uid="XiaWorld.NpcMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_PreInit" data-uid="XiaWorld.NpcMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_RolepaintMgr_" data-uid="XiaWorld.NpcMgr.RolepaintMgr*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_RolepaintMgr" data-uid="XiaWorld.NpcMgr.RolepaintMgr">
+  RolepaintMgr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcRolepaintMgr RolepaintMgr { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="NpcRolepaintMgr.html">NpcRolepaintMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_m_mapFavourDefs_" data-uid="XiaWorld.NpcMgr.m_mapFavourDefs*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_m_mapFavourDefs" data-uid="XiaWorld.NpcMgr.m_mapFavourDefs">
+  m_mapFavourDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, NpcFavourDef&gt; m_mapFavourDefs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.NpcFavourDef.html">NpcFavourDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_m_mapRelationDefs_" data-uid="XiaWorld.NpcMgr.m_mapRelationDefs*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_m_mapRelationDefs" data-uid="XiaWorld.NpcMgr.m_mapRelationDefs">
+  m_mapRelationDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, NpcRelationDef&gt; m_mapRelationDefs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.NpcRelationDef.html">NpcRelationDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_NpcMgr_AddAllNpcBackStoryData_" data-uid="XiaWorld.NpcMgr.AddAllNpcBackStoryData*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_AddAllNpcBackStoryData_XiaWorld_NpcBackstoryData_" data-uid="XiaWorld.NpcMgr.AddAllNpcBackStoryData(XiaWorld.NpcBackstoryData)">
+  AddAllNpcBackStoryData(NpcBackstoryData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddAllNpcBackStoryData(NpcBackstoryData npcBackstory)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npcBackstory</code> <a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_AddNpc_" data-uid="XiaWorld.NpcMgr.AddNpc*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_AddNpc_XiaWorld_Npc_System_Int32_XiaWorld_Map_XiaWorld_Fight_g_emFightCamp_" data-uid="XiaWorld.NpcMgr.AddNpc(XiaWorld.Npc,System.Int32,XiaWorld.Map,XiaWorld.Fight.g_emFightCamp)">
+  AddNpc(Npc, int, Map, g_emFightCamp)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc AddNpc(Npc npc, int key, Map map, g_emFightCamp camp = g_emFightCamp.None)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_AddNpcHotPoint_" data-uid="XiaWorld.NpcMgr.AddNpcHotPoint*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_AddNpcHotPoint_System_Int32_System_Int32_" data-uid="XiaWorld.NpcMgr.AddNpcHotPoint(System.Int32,System.Int32)">
+  AddNpcHotPoint(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddNpcHotPoint(int id, int v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_AddNpcTest_" data-uid="XiaWorld.NpcMgr.AddNpcTest*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_AddNpcTest_System_Int32_XiaWorld_Map_" data-uid="XiaWorld.NpcMgr.AddNpcTest(System.Int32,XiaWorld.Map)">
+  AddNpcTest(int, Map)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc AddNpcTest(int key, Map map)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_AddReincarnateData_" data-uid="XiaWorld.NpcMgr.AddReincarnateData*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_AddReincarnateData_XiaWorld_ReincarnateData_" data-uid="XiaWorld.NpcMgr.AddReincarnateData(XiaWorld.ReincarnateData)">
+  AddReincarnateData(ReincarnateData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AddReincarnateData(ReincarnateData reincarnateData)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>reincarnateData</code> <a class="xref" href="XiaWorld.ReincarnateData.html">ReincarnateData</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_AfterRebornNpc_" data-uid="XiaWorld.NpcMgr.AfterRebornNpc*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_AfterRebornNpc_XiaWorld_Npc_XiaWorld_NpcRebornSaveData_" data-uid="XiaWorld.NpcMgr.AfterRebornNpc(XiaWorld.Npc,XiaWorld.NpcRebornSaveData)">
+  AfterRebornNpc(Npc, NpcRebornSaveData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterRebornNpc(Npc npc, NpcRebornSaveData data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>data</code> <a class="xref" href="XiaWorld.NpcRebornSaveData.html">NpcRebornSaveData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_CheckWorkFree_" data-uid="XiaWorld.NpcMgr.CheckWorkFree*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_CheckWorkFree" data-uid="XiaWorld.NpcMgr.CheckWorkFree">
+  CheckWorkFree()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckWorkFree()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_CreateEliteEnemy_" data-uid="XiaWorld.NpcMgr.CreateEliteEnemy*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_CreateEliteEnemy_System_String_System_Int32_XiaWorld_Map_System_Int32_System_Int32_System_Single_" data-uid="XiaWorld.NpcMgr.CreateEliteEnemy(System.String,System.Int32,XiaWorld.Map,System.Int32,System.Int32,System.Single)">
+  CreateEliteEnemy(string, int, Map, int, int, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc CreateEliteEnemy(string race, int key, Map map, int powerLevelDiff = 0, int powerLevel = -1, float scale = -1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+    <dt><code>powerLevelDiff</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>powerLevel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_CreateEliteEnemysAtKey_" data-uid="XiaWorld.NpcMgr.CreateEliteEnemysAtKey*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_CreateEliteEnemysAtKey_System_String_System_Int32_XiaWorld_Map_System_Int32_System_Int32_System_Int32_System_Single_System_String_System_Boolean_" data-uid="XiaWorld.NpcMgr.CreateEliteEnemysAtKey(System.String,System.Int32,XiaWorld.Map,System.Int32,System.Int32,System.Int32,System.Single,System.String,System.Boolean)">
+  CreateEliteEnemysAtKey(string, int, Map, int, int, int, float, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>这里是给历练里用来创建多个npc的</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Npc&gt; CreateEliteEnemysAtKey(string race, int bkey, Map map, int followerCount, int powerLevel = -1, int powerdiff = 0, float scale = -1, string extraDrop = null, bool showmsg = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>bkey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+    <dt><code>followerCount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>powerLevel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>powerdiff</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>extraDrop</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>showmsg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_CreateEliteEnemysAtSide_" data-uid="XiaWorld.NpcMgr.CreateEliteEnemysAtSide*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_CreateEliteEnemysAtSide_System_String_XiaWorld_g_emThingDir_XiaWorld_Map_System_Int32_System_Int32_System_Int32_System_Single_System_String_" data-uid="XiaWorld.NpcMgr.CreateEliteEnemysAtSide(System.String,XiaWorld.g_emThingDir,XiaWorld.Map,System.Int32,System.Int32,System.Int32,System.Single,System.String)">
+  CreateEliteEnemysAtSide(string, g_emThingDir, Map, int, int, int, float, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Npc&gt; CreateEliteEnemysAtSide(string race, g_emThingDir dir, Map map, int followerCount, int powerLevel = -1, int powerdiff = 0, float scale = -1, string extraDrop = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>dir</code> <a class="xref" href="XiaWorld.g_emThingDir.html">g_emThingDir</a></dt>
+    <dd></dd>
+    <dt><code>map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+    <dt><code>followerCount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>powerLevel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>powerdiff</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>extraDrop</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_Destroy_" data-uid="XiaWorld.NpcMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_Destroy" data-uid="XiaWorld.NpcMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetAllkNpcBackstoryDatas_" data-uid="XiaWorld.NpcMgr.GetAllkNpcBackstoryDatas*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetAllkNpcBackstoryDatas_XiaWorld_g_emBackstoryGrades_XiaWorld_g_emNpcSex_System_String_" data-uid="XiaWorld.NpcMgr.GetAllkNpcBackstoryDatas(XiaWorld.g_emBackstoryGrades,XiaWorld.g_emNpcSex,System.String)">
+  GetAllkNpcBackstoryDatas(g_emBackstoryGrades, g_emNpcSex, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;NpcBackstoryData&gt; GetAllkNpcBackstoryDatas(g_emBackstoryGrades grades, g_emNpcSex sex, string race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>grades</code> <a class="xref" href="XiaWorld.g_emBackstoryGrades.html">g_emBackstoryGrades</a></dt>
+    <dd></dd>
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetBodyDef_" data-uid="XiaWorld.NpcMgr.GetBodyDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetBodyDef_System_String_" data-uid="XiaWorld.NpcMgr.GetBodyDef(System.String)">
+  GetBodyDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BodyDef GetBodyDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.BodyDef.html">BodyDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetCreatNpcBackStorys_" data-uid="XiaWorld.NpcMgr.GetCreatNpcBackStorys*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetCreatNpcBackStorys" data-uid="XiaWorld.NpcMgr.GetCreatNpcBackStorys">
+  GetCreatNpcBackStorys()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, NpcBackstoryData&gt; GetCreatNpcBackStorys()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetCreatReincarnatesValues_" data-uid="XiaWorld.NpcMgr.GetCreatReincarnatesValues*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetCreatReincarnatesValues" data-uid="XiaWorld.NpcMgr.GetCreatReincarnatesValues">
+  GetCreatReincarnatesValues()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, ReincarnateData&gt; GetCreatReincarnatesValues()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.ReincarnateData.html">ReincarnateData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetDamageDef_" data-uid="XiaWorld.NpcMgr.GetDamageDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetDamageDef_System_String_" data-uid="XiaWorld.NpcMgr.GetDamageDef(System.String)">
+  GetDamageDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcDamageDef GetDamageDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcDamageDef.html">NpcDamageDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetFavourDef_" data-uid="XiaWorld.NpcMgr.GetFavourDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetFavourDef_System_String_" data-uid="XiaWorld.NpcMgr.GetFavourDef(System.String)">
+  GetFavourDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcFavourDef GetFavourDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcFavourDef.html">NpcFavourDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetMoodDef_" data-uid="XiaWorld.NpcMgr.GetMoodDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetMoodDef_System_String_" data-uid="XiaWorld.NpcMgr.GetMoodDef(System.String)">
+  GetMoodDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcMoodDef GetMoodDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcMoodDef.html">NpcMoodDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetNpcBackstoryDatas_" data-uid="XiaWorld.NpcMgr.GetNpcBackstoryDatas*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetNpcBackstoryDatas_XiaWorld_g_emBackstoryGrades_XiaWorld_g_emNpcSex_System_String_System_Boolean_" data-uid="XiaWorld.NpcMgr.GetNpcBackstoryDatas(XiaWorld.g_emBackstoryGrades,XiaWorld.g_emNpcSex,System.String,System.Boolean)">
+  GetNpcBackstoryDatas(g_emBackstoryGrades, g_emNpcSex, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;NpcBackstoryData&gt; GetNpcBackstoryDatas(g_emBackstoryGrades grades, g_emNpcSex sex, string race, bool gamestart = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>grades</code> <a class="xref" href="XiaWorld.g_emBackstoryGrades.html">g_emBackstoryGrades</a></dt>
+    <dd></dd>
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>gamestart</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetNpcHotRank_" data-uid="XiaWorld.NpcMgr.GetNpcHotRank*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetNpcHotRank_System_Int32_" data-uid="XiaWorld.NpcMgr.GetNpcHotRank(System.Int32)">
+  GetNpcHotRank(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetNpcHotRank(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetNpcStoryDef_" data-uid="XiaWorld.NpcMgr.GetNpcStoryDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetNpcStoryDef_System_String_" data-uid="XiaWorld.NpcMgr.GetNpcStoryDef(System.String)">
+  GetNpcStoryDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcStoryDef GetNpcStoryDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcStoryDef.html">NpcStoryDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetNpcThinkComplete_" data-uid="XiaWorld.NpcMgr.GetNpcThinkComplete*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetNpcThinkComplete_System_String_" data-uid="XiaWorld.NpcMgr.GetNpcThinkComplete(System.String)">
+  GetNpcThinkComplete(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcThinkComplete GetNpcThinkComplete(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcThinkComplete.html">NpcThinkComplete</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetPartNameByBody_" data-uid="XiaWorld.NpcMgr.GetPartNameByBody*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetPartNameByBody_System_String_System_String_" data-uid="XiaWorld.NpcMgr.GetPartNameByBody(System.String,System.String)">
+  GetPartNameByBody(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>取身体上的某个部位的名字</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetPartNameByBody(string body, string part)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>body</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>part</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRaceDef_" data-uid="XiaWorld.NpcMgr.GetRaceDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRaceDef_System_String_" data-uid="XiaWorld.NpcMgr.GetRaceDef(System.String)">
+  GetRaceDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RaceDef GetRaceDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.RaceDef.html">RaceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRaceSpecialModDef_" data-uid="XiaWorld.NpcMgr.GetRaceSpecialModDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRaceSpecialModDef_System_String_XiaWorld_g_emNpcSex_" data-uid="XiaWorld.NpcMgr.GetRaceSpecialModDef(System.String,XiaWorld.g_emNpcSex)">
+  GetRaceSpecialModDef(string, g_emNpcSex)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RaceSpecialModDef GetRaceSpecialModDef(string race, g_emNpcSex sex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.RaceSpecialModDef.html">RaceSpecialModDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRandomFullName_" data-uid="XiaWorld.NpcMgr.GetRandomFullName*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRandomFullName_System_String_XiaWorld_g_emNpcSex_GMathUtl_RandomType_" data-uid="XiaWorld.NpcMgr.GetRandomFullName(System.String,XiaWorld.g_emNpcSex,GMathUtl.RandomType)">
+  GetRandomFullName(string, g_emNpcSex, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetRandomFullName(string race, g_emNpcSex sex, GMathUtl.RandomType t = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRandomMood_" data-uid="XiaWorld.NpcMgr.GetRandomMood*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRandomMood" data-uid="XiaWorld.NpcMgr.GetRandomMood">
+  GetRandomMood()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcMoodDef GetRandomMood()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcMoodDef.html">NpcMoodDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRandomPrefixName_" data-uid="XiaWorld.NpcMgr.GetRandomPrefixName*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRandomPrefixName_System_String_XiaWorld_g_emNpcSex_GMathUtl_RandomType_" data-uid="XiaWorld.NpcMgr.GetRandomPrefixName(System.String,XiaWorld.g_emNpcSex,GMathUtl.RandomType)">
+  GetRandomPrefixName(string, g_emNpcSex, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetRandomPrefixName(string race, g_emNpcSex sex, GMathUtl.RandomType t = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRandomRace_" data-uid="XiaWorld.NpcMgr.GetRandomRace*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRandomRace_System_String_GMathUtl_RandomType_" data-uid="XiaWorld.NpcMgr.GetRandomRace(System.String,GMathUtl.RandomType)">
+  GetRandomRace(string, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetRandomRace(string name, GMathUtl.RandomType t = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRandomStory_" data-uid="XiaWorld.NpcMgr.GetRandomStory*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRandomStory_XiaWorld_g_emBackstoryGrades_XiaWorld_g_emNpcSex_System_String_System_Boolean_" data-uid="XiaWorld.NpcMgr.GetRandomStory(XiaWorld.g_emBackstoryGrades,XiaWorld.g_emNpcSex,System.String,System.Boolean)">
+  GetRandomStory(g_emBackstoryGrades, g_emNpcSex, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcBackstoryData GetRandomStory(g_emBackstoryGrades grades, g_emNpcSex sex, string race, bool gamestart = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>grades</code> <a class="xref" href="XiaWorld.g_emBackstoryGrades.html">g_emBackstoryGrades</a></dt>
+    <dd></dd>
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>gamestart</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRandomSuffixName_" data-uid="XiaWorld.NpcMgr.GetRandomSuffixName*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRandomSuffixName_System_String_XiaWorld_g_emNpcSex_GMathUtl_RandomType_" data-uid="XiaWorld.NpcMgr.GetRandomSuffixName(System.String,XiaWorld.g_emNpcSex,GMathUtl.RandomType)">
+  GetRandomSuffixName(string, g_emNpcSex, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetRandomSuffixName(string race, g_emNpcSex sex, GMathUtl.RandomType t = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRebornSaveData_" data-uid="XiaWorld.NpcMgr.GetRebornSaveData*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRebornSaveData_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.NpcMgr.GetRebornSaveData(XiaWorld.Npc,System.Int32)">
+  GetRebornSaveData(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcRebornSaveData GetRebornSaveData(Npc npc, int nRebornV)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>nRebornV</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcRebornSaveData.html">NpcRebornSaveData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetReincarnateDataByID_" data-uid="XiaWorld.NpcMgr.GetReincarnateDataByID*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetReincarnateDataByID_System_Int32_" data-uid="XiaWorld.NpcMgr.GetReincarnateDataByID(System.Int32)">
+  GetReincarnateDataByID(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ReincarnateData GetReincarnateDataByID(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ReincarnateData.html">ReincarnateData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetReincarnateDataByName_" data-uid="XiaWorld.NpcMgr.GetReincarnateDataByName*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetReincarnateDataByName_System_String_XiaWorld_g_emNpcSex_System_String_" data-uid="XiaWorld.NpcMgr.GetReincarnateDataByName(System.String,XiaWorld.g_emNpcSex,System.String)">
+  GetReincarnateDataByName(string, g_emNpcSex, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ReincarnateData GetReincarnateDataByName(string name, g_emNpcSex sex, string race = &quot;&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ReincarnateData.html">ReincarnateData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetReincarnateIDs_" data-uid="XiaWorld.NpcMgr.GetReincarnateIDs*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetReincarnateIDs_System_Boolean_" data-uid="XiaWorld.NpcMgr.GetReincarnateIDs(System.Boolean)">
+  GetReincarnateIDs(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取所有轮回者ID</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; GetReincarnateIDs(bool nosee = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nosee</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>只取没见过的</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetRelationDef_" data-uid="XiaWorld.NpcMgr.GetRelationDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetRelationDef_System_String_" data-uid="XiaWorld.NpcMgr.GetRelationDef(System.String)">
+  GetRelationDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcRelationDef GetRelationDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcRelationDef.html">NpcRelationDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_GetStory_" data-uid="XiaWorld.NpcMgr.GetStory*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_GetStory_System_Int32_" data-uid="XiaWorld.NpcMgr.GetStory(System.Int32)">
+  GetStory(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcBackstoryData GetStory(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_HasNpcStoryDef_" data-uid="XiaWorld.NpcMgr.HasNpcStoryDef*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_HasNpcStoryDef_System_String_" data-uid="XiaWorld.NpcMgr.HasNpcStoryDef(System.String)">
+  HasNpcStoryDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasNpcStoryDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_Init_" data-uid="XiaWorld.NpcMgr.Init*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_Init" data-uid="XiaWorld.NpcMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_InitRaceSpecialMod_" data-uid="XiaWorld.NpcMgr.InitRaceSpecialMod*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_InitRaceSpecialMod" data-uid="XiaWorld.NpcMgr.InitRaceSpecialMod">
+  InitRaceSpecialMod()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitRaceSpecialMod()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_IsHotNpc_" data-uid="XiaWorld.NpcMgr.IsHotNpc*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_IsHotNpc_System_Int32_" data-uid="XiaWorld.NpcMgr.IsHotNpc(System.Int32)">
+  IsHotNpc(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsHotNpc(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_Load_" data-uid="XiaWorld.NpcMgr.Load*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.NpcMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_RandomReincarnateData_" data-uid="XiaWorld.NpcMgr.RandomReincarnateData*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_RandomReincarnateData_System_Boolean_" data-uid="XiaWorld.NpcMgr.RandomReincarnateData(System.Boolean)">
+  RandomReincarnateData(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ReincarnateData RandomReincarnateData(bool nosee = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nosee</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ReincarnateData.html">ReincarnateData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_RandomRelation_" data-uid="XiaWorld.NpcMgr.RandomRelation*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_RandomRelation_XiaWorld_Npc_XiaWorld_Npc_System_Single_" data-uid="XiaWorld.NpcMgr.RandomRelation(XiaWorld.Npc,XiaWorld.Npc,System.Single)">
+  RandomRelation(Npc, Npc, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcRelationDef RandomRelation(Npc npc, Npc npc2, float rate = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>npc2</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>rate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcRelationDef.html">NpcRelationDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_RandomTitle_" data-uid="XiaWorld.NpcMgr.RandomTitle*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_RandomTitle_System_String_System_String_System_Int32_System_Int32_" data-uid="XiaWorld.NpcMgr.RandomTitle(System.String,System.String,System.Int32,System.Int32)">
+  RandomTitle(string, string, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string RandomTitle(string prefixFile, string suffixFile, int prefixline = 1, int suffixline = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>prefixFile</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>suffixFile</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>prefixline</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>suffixline</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_RandomTitle_" data-uid="XiaWorld.NpcMgr.RandomTitle*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_RandomTitle_XiaWorld_Npc_System_Int32_GMathUtl_RandomType_" data-uid="XiaWorld.NpcMgr.RandomTitle(XiaWorld.Npc,System.Int32,GMathUtl.RandomType)">
+  RandomTitle(Npc, int, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string RandomTitle(Npc npc, int tp = -1, GMathUtl.RandomType t = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>tp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_RebornNpc_" data-uid="XiaWorld.NpcMgr.RebornNpc*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_RebornNpc_XiaWorld_Npc_System_Boolean_System_Int32_" data-uid="XiaWorld.NpcMgr.RebornNpc(XiaWorld.Npc,System.Boolean,System.Int32)">
+  RebornNpc(Npc, bool, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RebornNpc(Npc npc, bool memery = false, int rebornV = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>memery</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>rebornV</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_RemoveBackStoryData_" data-uid="XiaWorld.NpcMgr.RemoveBackStoryData*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_RemoveBackStoryData_System_Int32_" data-uid="XiaWorld.NpcMgr.RemoveBackStoryData(System.Int32)">
+  RemoveBackStoryData(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveBackStoryData(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_RemoveReincarnateData_" data-uid="XiaWorld.NpcMgr.RemoveReincarnateData*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_RemoveReincarnateData_System_Int32_" data-uid="XiaWorld.NpcMgr.RemoveReincarnateData(System.Int32)">
+  RemoveReincarnateData(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveReincarnateData(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_Save_" data-uid="XiaWorld.NpcMgr.Save*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.NpcMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_SplitNpc_" data-uid="XiaWorld.NpcMgr.SplitNpc*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_SplitNpc_XiaWorld_Npc_" data-uid="XiaWorld.NpcMgr.SplitNpc(XiaWorld.Npc)">
+  SplitNpc(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc SplitNpc(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_Step_" data-uid="XiaWorld.NpcMgr.Step*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_Step_System_Single_" data-uid="XiaWorld.NpcMgr.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_TestNpcStory_" data-uid="XiaWorld.NpcMgr.TestNpcStory*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_TestNpcStory_XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.NpcMgr.TestNpcStory(XiaWorld.Npc,XiaWorld.Npc)">
+  TestNpcStory(Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TestNpcStory(Npc me, Npc other)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>me</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>other</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_ThinkReincarnateRate_" data-uid="XiaWorld.NpcMgr.ThinkReincarnateRate*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_ThinkReincarnateRate_System_Single_" data-uid="XiaWorld.NpcMgr.ThinkReincarnateRate(System.Single)">
+  ThinkReincarnateRate(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float ThinkReincarnateRate(float b = 0.001)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>b</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcMgr_TriggerNpcStory_" data-uid="XiaWorld.NpcMgr.TriggerNpcStory*"></a>
+
+  <h3 id="XiaWorld_NpcMgr_TriggerNpcStory_System_String_XiaWorld_Npc_XiaWorld_Npc_System_String_System_Boolean_System_Boolean_" data-uid="XiaWorld.NpcMgr.TriggerNpcStory(System.String,XiaWorld.Npc,XiaWorld.Npc,System.String,System.Boolean,System.Boolean)">
+  TriggerNpcStory(string, Npc, Npc, string, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TriggerNpcStory(string name, Npc me, Npc other = null, string obj = null, bool noeffect = false, bool test = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>me</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>other</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>obj</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>noeffect</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>test</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

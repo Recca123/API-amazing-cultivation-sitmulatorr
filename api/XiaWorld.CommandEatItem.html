@@ -1,0 +1,615 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class CommandEatItem | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class CommandEatItem | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.CommandEatItem">
+
+
+
+  <h1 id="XiaWorld_CommandEatItem" data-uid="XiaWorld.CommandEatItem" class="text-break">
+Class CommandEatItem  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class CommandEatItem : Command, ILockUnit</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_CMD.html">SL_CMD</a>&gt;</div>
+      <div><a class="xref" href="XiaWorld.Command.html">Command</a></div>
+      <div><span class="xref">CommandEatItem</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.ILockUnit.html">ILockUnit</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_SortV">Command.SortV</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_m_bFinished">Command.m_bFinished</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_m_bValid">Command.m_bValid</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_m_bDebugRemove">Command.m_bDebugRemove</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_ID">Command.ID</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_CreateTime">Command.CreateTime</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_def">Command.def</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_m_cLock">Command.m_cLock</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_m_nOwnerID">Command.m_nOwnerID</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_m_lisWorkOn">Command.m_lisWorkOn</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_CommandType">Command.CommandType</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_m_cKey">Command.m_cKey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command__icon">Command._icon</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_ActDisable">Command.ActDisable</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_DisCheckAct">Command.DisCheckAct</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_Priority">Command.Priority</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_RPGBind">Command.RPGBind</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command__WP">Command._WP</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command__WP0">Command._WP0</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command__WP1">Command._WP1</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command__WP2">Command._WP2</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command__WP3">Command._WP3</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_WorkParam">Command.WorkParam</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_WorkParam0">Command.WorkParam0</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_WorkParam1">Command.WorkParam1</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_WorkParam2">Command.WorkParam2</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_WorkParam3">Command.WorkParam3</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_Icon">Command.Icon</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_NoWait">Command.NoWait</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_EventOnFinished">Command.EventOnFinished</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_SelectAddCommand">Command.SelectAddCommand</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_IsLocked">Command.IsLocked</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_HaveLocked">Command.HaveLocked</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_OnlyWorkOn">Command.OnlyWorkOn</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_OwnerThing">Command.OwnerThing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_Pos">Command.Pos</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_OnAfterLoad2">Command.OnAfterLoad2()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_SetIcon">Command.SetIcon()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_RemoveIcon">Command.RemoveIcon()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_RefushCreateTime_System_Single_">Command.RefushCreateTime(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_ClearCreateTime">Command.ClearCreateTime()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_IconGridKey">Command.IconGridKey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_GetSaveData">Command.GetSaveData()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_LoadSaveData_XiaWorld_SaveLoad_SL_CMD_">Command.LoadSaveData(SL_CMD)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_Init_XiaWorld_Thing_System_Object___">Command.Init(Thing, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_IsValid">Command.IsValid()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_FinishCommand_System_Boolean_System_Boolean_System_Boolean_">Command.FinishCommand(bool, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_AddWorkOn_XiaWorld_Thing_">Command.AddWorkOn(Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_RemoveWorkOn_XiaWorld_Thing_">Command.RemoveWorkOn(Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_StopAllLinkJob">Command.StopAllLinkJob()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_Lock_XiaWorld_Thing_System_Int32_">Command.Lock(Thing, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_UnLock_XiaWorld_Thing_System_Int32_">Command.UnLock(Thing, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_UnLockAllByOwner_XiaWorld_Thing_">Command.UnLockAllByOwner(Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_DebugFix_XiaWorld_ILockUnit_">Command.DebugFix(ILockUnit)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_CheckPreCondition_XiaWorld_Npc_">Command.CheckPreCondition(Npc)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_CheckCouldBeFind_First_XiaWorld_Npc_">Command.CheckCouldBeFind_First(Npc)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_CheckCouldBeFind_Sec_XiaWorld_Npc_System_Int32_">Command.CheckCouldBeFind_Sec(Npc, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_CheckCouldBeFind_XiaWorld_Npc_">Command.CheckCouldBeFind(Npc)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_QuickCmdCount">Command.QuickCmdCount</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_UseQuickFind">Command.UseQuickFind</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_CouldBeFindQuick_XiaWorld_Npc_">Command.CouldBeFindQuick(Npc)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_InitParam_XiaWorld_CommandTypeDef_">Command.InitParam(CommandTypeDef)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_OnInitParam_XiaWorld_CommandTypeDef_">Command.OnInitParam(CommandTypeDef)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_GetDebugLog">Command.GetDebugLog()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Command.html#XiaWorld_Command_CheckTouchPath_XiaWorld_Npc_XiaWorld_Thing_XiaWorld_g_emPathEndMode_">Command.CheckTouchPath(Npc, Thing, g_emPathEndMode)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_CommandEatItem_Devour" data-uid="XiaWorld.CommandEatItem.Devour">
+  Devour
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Devour</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommandEatItem_ItemId" data-uid="XiaWorld.CommandEatItem.ItemId">
+  ItemId
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ItemId</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_CommandEatItem_GridKey_" data-uid="XiaWorld.CommandEatItem.GridKey*"></a>
+
+  <h3 id="XiaWorld_CommandEatItem_GridKey" data-uid="XiaWorld.CommandEatItem.GridKey">
+  GridKey
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override int GridKey { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_CommandEatItem_CheckRemoveAble_" data-uid="XiaWorld.CommandEatItem.CheckRemoveAble*"></a>
+
+  <h3 id="XiaWorld_CommandEatItem_CheckRemoveAble" data-uid="XiaWorld.CommandEatItem.CheckRemoveAble">
+  CheckRemoveAble()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override bool CheckRemoveAble()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommandEatItem_CouldBeFind_" data-uid="XiaWorld.CommandEatItem.CouldBeFind*"></a>
+
+  <h3 id="XiaWorld_CommandEatItem_CouldBeFind_XiaWorld_Npc_" data-uid="XiaWorld.CommandEatItem.CouldBeFind(XiaWorld.Npc)">
+  CouldBeFind(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override bool CouldBeFind(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommandEatItem_OnAfterLoad_" data-uid="XiaWorld.CommandEatItem.OnAfterLoad*"></a>
+
+  <h3 id="XiaWorld_CommandEatItem_OnAfterLoad" data-uid="XiaWorld.CommandEatItem.OnAfterLoad">
+  OnAfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnAfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommandEatItem_OnFinished_" data-uid="XiaWorld.CommandEatItem.OnFinished*"></a>
+
+  <h3 id="XiaWorld_CommandEatItem_OnFinished_System_Boolean_" data-uid="XiaWorld.CommandEatItem.OnFinished(System.Boolean)">
+  OnFinished(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnFinished(bool did)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>did</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommandEatItem_OnInit_" data-uid="XiaWorld.CommandEatItem.OnInit*"></a>
+
+  <h3 id="XiaWorld_CommandEatItem_OnInit_System_Object___" data-uid="XiaWorld.CommandEatItem.OnInit(System.Object[])">
+  OnInit(params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnInit(params object[] objs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>objs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

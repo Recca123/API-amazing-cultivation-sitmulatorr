@@ -1,0 +1,937 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AuctionData | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AuctionData | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.AuctionData">
+
+
+
+  <h1 id="XiaWorld_AuctionData" data-uid="XiaWorld.AuctionData" class="text-break">
+Class AuctionData  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class AuctionData</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AuctionData</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_AuctionData_AuctionItems" data-uid="XiaWorld.AuctionData.AuctionItems">
+  AuctionItems
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;AuctionData.Item&gt; AuctionItems</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Item.html">Item</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_CanUseAuction" data-uid="XiaWorld.AuctionData.CanUseAuction">
+  CanUseAuction
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanUseAuction</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_Customers" data-uid="XiaWorld.AuctionData.Customers">
+  Customers
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;AuctionData.Customer&gt; Customers</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_FinishCount" data-uid="XiaWorld.AuctionData.FinishCount">
+  FinishCount
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int FinishCount</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_aucName" data-uid="XiaWorld.AuctionData.aucName">
+  aucName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string aucName</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_aucType" data-uid="XiaWorld.AuctionData.aucType">
+  aucType
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string aucType</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_priceDef" data-uid="XiaWorld.AuctionData.priceDef">
+  priceDef
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradePriceDef priceDef</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradePriceDef.html">TradePriceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_ransom" data-uid="XiaWorld.AuctionData.ransom">
+  ransom
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AuctionData.Ransom ransom</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Ransom.html">Ransom</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_ruleName" data-uid="XiaWorld.AuctionData.ruleName">
+  ruleName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string ruleName</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AuctionData_tradeAuction" data-uid="XiaWorld.AuctionData.tradeAuction">
+  tradeAuction
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradeAuction tradeAuction</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradeAuction.html">TradeAuction</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_AuctionData_AddRansom_" data-uid="XiaWorld.AuctionData.AddRansom*"></a>
+
+  <h3 id="XiaWorld_AuctionData_AddRansom_System_Collections_Generic_List_XiaWorld_AuctionData_Item__System_Int32_XiaWorld_Npc_" data-uid="XiaWorld.AuctionData.AddRansom(System.Collections.Generic.List{XiaWorld.AuctionData.Item},System.Int32,XiaWorld.Npc)">
+  AddRansom(List&lt;Item&gt;, int, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddRansom(List&lt;AuctionData.Item&gt; buyitems, int money, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>buyitems</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Item.html">Item</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>money</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_AfterLoad_" data-uid="XiaWorld.AuctionData.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_AuctionData_AfterLoad" data-uid="XiaWorld.AuctionData.AfterLoad">
+  AfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_AuctionLeave_" data-uid="XiaWorld.AuctionData.AuctionLeave*"></a>
+
+  <h3 id="XiaWorld_AuctionData_AuctionLeave" data-uid="XiaWorld.AuctionData.AuctionLeave">
+  AuctionLeave()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AuctionLeave()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_CheckAdd_" data-uid="XiaWorld.AuctionData.CheckAdd*"></a>
+
+  <h3 id="XiaWorld_AuctionData_CheckAdd_XiaWorld_AuctionData_Customer_XiaWorld_AuctionData_Item_System_Int32_System_Collections_Generic_List_XiaWorld_AuctionData_Customer__System_Boolean_" data-uid="XiaWorld.AuctionData.CheckAdd(XiaWorld.AuctionData.Customer,XiaWorld.AuctionData.Item,System.Int32,System.Collections.Generic.List{XiaWorld.AuctionData.Customer},System.Boolean)">
+  CheckAdd(Customer, Item, int, List&lt;Customer&gt;, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CheckAdd(AuctionData.Customer cer, AuctionData.Item item, int price, List&lt;AuctionData.Customer&gt; paimais, bool last)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cer</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Item.html">Item</a></dt>
+    <dd></dd>
+    <dt><code>price</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>paimais</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>last</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_FindNextCustomer_" data-uid="XiaWorld.AuctionData.FindNextCustomer*"></a>
+
+  <h3 id="XiaWorld_AuctionData_FindNextCustomer_XiaWorld_AuctionData_Item_System_Int32_System_Collections_Generic_List_XiaWorld_AuctionData_Customer__System_Collections_Generic_List_XiaWorld_AuctionData_Customer__System_Boolean_System_Int32_System_Int32__" data-uid="XiaWorld.AuctionData.FindNextCustomer(XiaWorld.AuctionData.Item,System.Int32,System.Collections.Generic.List{XiaWorld.AuctionData.Customer},System.Collections.Generic.List{XiaWorld.AuctionData.Customer},System.Boolean,System.Int32,System.Int32@)">
+  FindNextCustomer(Item, int, List&lt;Customer&gt;, List&lt;Customer&gt;, bool, int, out int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected AuctionData.Customer FindNextCustomer(AuctionData.Item item, int price, List&lt;AuctionData.Customer&gt; customers, List&lt;AuctionData.Customer&gt; paimais, bool last, int starti, out int add)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Item.html">Item</a></dt>
+    <dd></dd>
+    <dt><code>price</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>customers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>paimais</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>last</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>starti</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_GetItemValue_" data-uid="XiaWorld.AuctionData.GetItemValue*"></a>
+
+  <h3 id="XiaWorld_AuctionData_GetItemValue_XiaWorld_AuctionData_Item_XiaWorld_AuctionData_Customer_" data-uid="XiaWorld.AuctionData.GetItemValue(XiaWorld.AuctionData.Item,XiaWorld.AuctionData.Customer)">
+  GetItemValue(Item, Customer)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetItemValue(AuctionData.Item item, AuctionData.Customer cer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Item.html">Item</a></dt>
+    <dd></dd>
+    <dt><code>cer</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_GetLike_" data-uid="XiaWorld.AuctionData.GetLike*"></a>
+
+  <h3 id="XiaWorld_AuctionData_GetLike_XiaWorld_AuctionData_Customer_XiaWorld_AuctionData_Item_System_Boolean_" data-uid="XiaWorld.AuctionData.GetLike(XiaWorld.AuctionData.Customer,XiaWorld.AuctionData.Item,System.Boolean)">
+  GetLike(Customer, Item, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetLike(AuctionData.Customer cer, AuctionData.Item item, bool last)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cer</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Item.html">Item</a></dt>
+    <dd></dd>
+    <dt><code>last</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_GetRate_" data-uid="XiaWorld.AuctionData.GetRate*"></a>
+
+  <h3 id="XiaWorld_AuctionData_GetRate_XiaWorld_AuctionData_Item_System_Single_System_Single_XiaWorld_AuctionData_Customer_System_Boolean_" data-uid="XiaWorld.AuctionData.GetRate(XiaWorld.AuctionData.Item,System.Single,System.Single,XiaWorld.AuctionData.Customer,System.Boolean)">
+  GetRate(Item, float, float, Customer, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetRate(AuctionData.Item item, float price, float add, AuctionData.Customer cer, bool last)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Item.html">Item</a></dt>
+    <dd></dd>
+    <dt><code>price</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>cer</code> <a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a>.<a class="xref" href="XiaWorld.AuctionData.Customer.html">Customer</a></dt>
+    <dd></dd>
+    <dt><code>last</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_IsStart_" data-uid="XiaWorld.AuctionData.IsStart*"></a>
+
+  <h3 id="XiaWorld_AuctionData_IsStart" data-uid="XiaWorld.AuctionData.IsStart">
+  IsStart()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsStart()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_MakeAuctionCanUse_" data-uid="XiaWorld.AuctionData.MakeAuctionCanUse*"></a>
+
+  <h3 id="XiaWorld_AuctionData_MakeAuctionCanUse" data-uid="XiaWorld.AuctionData.MakeAuctionCanUse">
+  MakeAuctionCanUse()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MakeAuctionCanUse()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_RemoveRansom_" data-uid="XiaWorld.AuctionData.RemoveRansom*"></a>
+
+  <h3 id="XiaWorld_AuctionData_RemoveRansom_XiaWorld_Npc_System_Boolean_" data-uid="XiaWorld.AuctionData.RemoveRansom(XiaWorld.Npc,System.Boolean)">
+  RemoveRansom(Npc, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveRansom(Npc npc, bool pay)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>pay</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_Stop_" data-uid="XiaWorld.AuctionData.Stop*"></a>
+
+  <h3 id="XiaWorld_AuctionData_Stop" data-uid="XiaWorld.AuctionData.Stop">
+  Stop()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Stop()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_TestAuction_" data-uid="XiaWorld.AuctionData.TestAuction*"></a>
+
+  <h3 id="XiaWorld_AuctionData_TestAuction" data-uid="XiaWorld.AuctionData.TestAuction">
+  TestAuction()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TestAuction()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AuctionData_TryStart_" data-uid="XiaWorld.AuctionData.TryStart*"></a>
+
+  <h3 id="XiaWorld_AuctionData_TryStart_System_String_" data-uid="XiaWorld.AuctionData.TryStart(System.String)">
+  TryStart(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool TryStart(string atrade)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>atrade</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

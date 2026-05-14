@@ -1,0 +1,2042 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class PracticeMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class PracticeMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.PracticeMgr">
+
+
+
+  <h1 id="XiaWorld_PracticeMgr" data-uid="XiaWorld.PracticeMgr" class="text-break">
+Class PracticeMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class PracticeMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">PracticeMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_PracticeMgr_RGongMgr" data-uid="XiaWorld.PracticeMgr.RGongMgr">
+  RGongMgr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RandomGongMgr RGongMgr</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.RandomGongMgr.html">RandomGongMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_PracticeMgr_s_mapBodyQuenchingLabelDefs" data-uid="XiaWorld.PracticeMgr.s_mapBodyQuenchingLabelDefs">
+  s_mapBodyQuenchingLabelDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, BodyQuenchingLabelDef&gt; s_mapBodyQuenchingLabelDefs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.BodyQuenchingLabelDef.html">BodyQuenchingLabelDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_PracticeMgr_s_mapGodCityBuildingDefs" data-uid="XiaWorld.PracticeMgr.s_mapGodCityBuildingDefs">
+  s_mapGodCityBuildingDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, GodCityBuildingDef&gt; s_mapGodCityBuildingDefs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.GodCityBuildingDef.html">GodCityBuildingDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_PracticeMgr_s_mapSpellDefs" data-uid="XiaWorld.PracticeMgr.s_mapSpellDefs">
+  s_mapSpellDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, SpellDef&gt; s_mapSpellDefs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.SpellDef.html">SpellDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_PracticeMgr_DanFormulaDefs_" data-uid="XiaWorld.PracticeMgr.DanFormulaDefs*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_DanFormulaDefs" data-uid="XiaWorld.PracticeMgr.DanFormulaDefs">
+  DanFormulaDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, DanFormulaDef&gt; DanFormulaDefs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.DanFormulaDef.html">DanFormulaDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_Desc_" data-uid="XiaWorld.PracticeMgr.Desc*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_Desc" data-uid="XiaWorld.PracticeMgr.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string Desc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_FabaoFormulaDefs_" data-uid="XiaWorld.PracticeMgr.FabaoFormulaDefs*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_FabaoFormulaDefs" data-uid="XiaWorld.PracticeMgr.FabaoFormulaDefs">
+  FabaoFormulaDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, FabaoFormulaDef&gt; FabaoFormulaDefs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.FabaoFormulaDef.html">FabaoFormulaDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_Instance_" data-uid="XiaWorld.PracticeMgr.Instance*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_Instance" data-uid="XiaWorld.PracticeMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PracticeMgr Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.PracticeMgr.html">PracticeMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_PreInit_" data-uid="XiaWorld.PracticeMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_PreInit" data-uid="XiaWorld.PracticeMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_SkillTree_" data-uid="XiaWorld.PracticeMgr.SkillTree*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_SkillTree" data-uid="XiaWorld.PracticeMgr.SkillTree">
+  SkillTree
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcSkillTree SkillTree { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcSkillTree.html">NpcSkillTree</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_m_mapSpellDefs_" data-uid="XiaWorld.PracticeMgr.m_mapSpellDefs*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_m_mapSpellDefs" data-uid="XiaWorld.PracticeMgr.m_mapSpellDefs">
+  m_mapSpellDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, SpellDef&gt; m_mapSpellDefs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.SpellDef.html">SpellDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_sDanFormulaDefs_" data-uid="XiaWorld.PracticeMgr.sDanFormulaDefs*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_sDanFormulaDefs" data-uid="XiaWorld.PracticeMgr.sDanFormulaDefs">
+  sDanFormulaDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>丹方</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, DanFormulaDef&gt; sDanFormulaDefs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.DanFormulaDef.html">DanFormulaDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_sFabaoFormulaDefs_" data-uid="XiaWorld.PracticeMgr.sFabaoFormulaDefs*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_sFabaoFormulaDefs" data-uid="XiaWorld.PracticeMgr.sFabaoFormulaDefs">
+  sFabaoFormulaDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>法宝配方</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, FabaoFormulaDef&gt; sFabaoFormulaDefs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.FabaoFormulaDef.html">FabaoFormulaDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_PracticeMgr_AddMagicLookMood_" data-uid="XiaWorld.PracticeMgr.AddMagicLookMood*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_AddMagicLookMood_System_String_XiaWorld_Npc_XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.PracticeMgr.AddMagicLookMood(System.String,XiaWorld.Npc,XiaWorld.Npc,XiaWorld.Npc)">
+  AddMagicLookMood(string, Npc, Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddMagicLookMood(string magicname, Npc npc, Npc looker, Npc caster)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>magicname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>looker</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>caster</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_AddMagicMood_" data-uid="XiaWorld.PracticeMgr.AddMagicMood*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_AddMagicMood_XiaWorld_MagicDef_XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.PracticeMgr.AddMagicMood(XiaWorld.MagicDef,XiaWorld.Npc,XiaWorld.Npc)">
+  AddMagicMood(MagicDef, Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddMagicMood(MagicDef magic, Npc target, Npc caster)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>magic</code> <a class="xref" href="XiaWorld.MagicDef.html">MagicDef</a></dt>
+    <dd></dd>
+    <dt><code>target</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>caster</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_AfterLoad_" data-uid="XiaWorld.PracticeMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_AfterLoad_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.PracticeMgr.AfterLoad(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_Destroy_" data-uid="XiaWorld.PracticeMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_Destroy" data-uid="XiaWorld.PracticeMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetAllCanRandomGongName_" data-uid="XiaWorld.PracticeMgr.GetAllCanRandomGongName*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetAllCanRandomGongName_XiaWorld_g_emGongKind_" data-uid="XiaWorld.PracticeMgr.GetAllCanRandomGongName(XiaWorld.g_emGongKind)">
+  GetAllCanRandomGongName(g_emGongKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetAllCanRandomGongName(g_emGongKind gkind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>gkind</code> <a class="xref" href="XiaWorld.g_emGongKind.html">g_emGongKind</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetAllGongName_" data-uid="XiaWorld.PracticeMgr.GetAllGongName*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetAllGongName" data-uid="XiaWorld.PracticeMgr.GetAllGongName">
+  GetAllGongName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetAllGongName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetBPLabelCacheDef_" data-uid="XiaWorld.PracticeMgr.GetBPLabelCacheDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetBPLabelCacheDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetBPLabelCacheDef(System.String)">
+  GetBPLabelCacheDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BPLabelCacheDef GetBPLabelCacheDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.BPLabelCacheDef.html">BPLabelCacheDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetBPSuperPartDef_" data-uid="XiaWorld.PracticeMgr.GetBPSuperPartDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetBPSuperPartDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetBPSuperPartDef(System.String)">
+  GetBPSuperPartDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BPSuperPartDef GetBPSuperPartDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.BPSuperPartDef.html">BPSuperPartDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetBodyAttitudeDef_" data-uid="XiaWorld.PracticeMgr.GetBodyAttitudeDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetBodyAttitudeDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetBodyAttitudeDef(System.String)">
+  GetBodyAttitudeDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取体修姿态</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BPAttitudeDef GetBodyAttitudeDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.BPAttitudeDef.html">BPAttitudeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetBodyQuenchingLabelDef_" data-uid="XiaWorld.PracticeMgr.GetBodyQuenchingLabelDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetBodyQuenchingLabelDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetBodyQuenchingLabelDef(System.String)">
+  GetBodyQuenchingLabelDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取体修标签def</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BodyQuenchingLabelDef GetBodyQuenchingLabelDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.BodyQuenchingLabelDef.html">BodyQuenchingLabelDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetBodyQuenchingMethodDef_" data-uid="XiaWorld.PracticeMgr.GetBodyQuenchingMethodDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetBodyQuenchingMethodDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetBodyQuenchingMethodDef(System.String)">
+  GetBodyQuenchingMethodDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取体修淬炼方法</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BPQuenchingMethodDef GetBodyQuenchingMethodDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.BPQuenchingMethodDef.html">BPQuenchingMethodDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetDanFormulaDef_" data-uid="XiaWorld.PracticeMgr.GetDanFormulaDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetDanFormulaDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetDanFormulaDef(System.String)">
+  GetDanFormulaDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DanFormulaDef GetDanFormulaDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.DanFormulaDef.html">DanFormulaDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetFabaoFormulaDef_" data-uid="XiaWorld.PracticeMgr.GetFabaoFormulaDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetFabaoFormulaDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetFabaoFormulaDef(System.String)">
+  GetFabaoFormulaDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FabaoFormulaDef GetFabaoFormulaDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FabaoFormulaDef.html">FabaoFormulaDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetGodCityBuildingDef_" data-uid="XiaWorld.PracticeMgr.GetGodCityBuildingDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetGodCityBuildingDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetGodCityBuildingDef(System.String)">
+  GetGodCityBuildingDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取神国建筑def</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GodCityBuildingDef GetGodCityBuildingDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.GodCityBuildingDef.html">GodCityBuildingDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetGodGuardDef_" data-uid="XiaWorld.PracticeMgr.GetGodGuardDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetGodGuardDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetGodGuardDef(System.String)">
+  GetGodGuardDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取护法def</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GodGuardDef GetGodGuardDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.GodGuardDef.html">GodGuardDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetGodNameCacheTable_" data-uid="XiaWorld.PracticeMgr.GetGodNameCacheTable*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetGodNameCacheTable" data-uid="XiaWorld.PracticeMgr.GetGodNameCacheTable">
+  GetGodNameCacheTable()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public KTabObject GetGodNameCacheTable()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">KTabObject</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetGodWishDef_" data-uid="XiaWorld.PracticeMgr.GetGodWishDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetGodWishDef_System_Int32_" data-uid="XiaWorld.PracticeMgr.GetGodWishDef(System.Int32)">
+  GetGodWishDef(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GodWishDef GetGodWishDef(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.GodWishDef.html">GodWishDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetGongDef_" data-uid="XiaWorld.PracticeMgr.GetGongDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetGongDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetGongDef(System.String)">
+  GetGongDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GongDef GetGongDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.GongDef.html">GongDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetMagicClass_" data-uid="XiaWorld.PracticeMgr.GetMagicClass*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetMagicClass_System_String_" data-uid="XiaWorld.PracticeMgr.GetMagicClass(System.String)">
+  GetMagicClass(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MagicBase GetMagicClass(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Magic.MagicBase.html">MagicBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetMagicDef_" data-uid="XiaWorld.PracticeMgr.GetMagicDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetMagicDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetMagicDef(System.String)">
+  GetMagicDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MagicDef GetMagicDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.MagicDef.html">MagicDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetRandomBodyQuenchingLabel_" data-uid="XiaWorld.PracticeMgr.GetRandomBodyQuenchingLabel*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetRandomBodyQuenchingLabel_XiaWorld_Npc_System_String_System_String_System_String_GMathUtl_RandomType_System_String_" data-uid="XiaWorld.PracticeMgr.GetRandomBodyQuenchingLabel(XiaWorld.Npc,System.String,System.String,System.String,GMathUtl.RandomType,System.String)">
+  GetRandomBodyQuenchingLabel(Npc, string, string, string, RandomType, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BPLabelCacheDef.LabelDataTemp GetRandomBodyQuenchingLabel(Npc npc, string partname, string mname, string item = null, GMathUtl.RandomType randomType = null, string needcache = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>partname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>mname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>randomType</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+    <dt><code>needcache</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.BPLabelCacheDef.html">BPLabelCacheDef</a>.<a class="xref" href="XiaWorld.BPLabelCacheDef.LabelDataTemp.html">LabelDataTemp</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetRandomBodyQuenchingLabelByCache_" data-uid="XiaWorld.PracticeMgr.GetRandomBodyQuenchingLabelByCache*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetRandomBodyQuenchingLabelByCache_XiaWorld_Npc_System_String_System_String_System_String_GMathUtl_RandomType_" data-uid="XiaWorld.PracticeMgr.GetRandomBodyQuenchingLabelByCache(XiaWorld.Npc,System.String,System.String,System.String,GMathUtl.RandomType)">
+  GetRandomBodyQuenchingLabelByCache(Npc, string, string, string, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BPLabelCacheDef.LabelDataTemp GetRandomBodyQuenchingLabelByCache(Npc npc, string partname, string cachename, string item = null, GMathUtl.RandomType randomType = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>partname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>cachename</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>randomType</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.BPLabelCacheDef.html">BPLabelCacheDef</a>.<a class="xref" href="XiaWorld.BPLabelCacheDef.LabelDataTemp.html">LabelDataTemp</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetRandomQuenchingLabelList_" data-uid="XiaWorld.PracticeMgr.GetRandomQuenchingLabelList*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetRandomQuenchingLabelList_XiaWorld_Npc_System_Int32_System_String_System_String_System_String_System_Int32_System_String_" data-uid="XiaWorld.PracticeMgr.GetRandomQuenchingLabelList(XiaWorld.Npc,System.Int32,System.String,System.String,System.String,System.Int32,System.String)">
+  GetRandomQuenchingLabelList(Npc, int, string, string, string, int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;BPLabelCacheDef.LabelDataTemp&gt; GetRandomQuenchingLabelList(Npc npc, int seed, string part, string item, string method, int count, string mustcahce = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>part</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>method</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>mustcahce</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.BPLabelCacheDef.html">BPLabelCacheDef</a>.<a class="xref" href="XiaWorld.BPLabelCacheDef.LabelDataTemp.html">LabelDataTemp</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetRandomQuenchingLabelYishan_" data-uid="XiaWorld.PracticeMgr.GetRandomQuenchingLabelYishan*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetRandomQuenchingLabelYishan_XiaWorld_Npc_System_Int32_System_String_System_String_System_String_System_Int32_System_String_" data-uid="XiaWorld.PracticeMgr.GetRandomQuenchingLabelYishan(XiaWorld.Npc,System.Int32,System.String,System.String,System.String,System.Int32,System.String)">
+  GetRandomQuenchingLabelYishan(Npc, int, string, string, string, int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;BPLabelCacheDef.LabelDataTemp&gt; GetRandomQuenchingLabelYishan(Npc npc, int seed, string part, string item, string method, int count, string mustcahce = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>part</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>method</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>mustcahce</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.BPLabelCacheDef.html">BPLabelCacheDef</a>.<a class="xref" href="XiaWorld.BPLabelCacheDef.LabelDataTemp.html">LabelDataTemp</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetRandomSuperPart_" data-uid="XiaWorld.PracticeMgr.GetRandomSuperPart*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetRandomSuperPart_XiaWorld_g_emSuperPartEquptKind_System_Int32_System_String_" data-uid="XiaWorld.PracticeMgr.GetRandomSuperPart(XiaWorld.g_emSuperPartEquptKind,System.Int32,System.String)">
+  GetRandomSuperPart(g_emSuperPartEquptKind, int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetRandomSuperPart(g_emSuperPartEquptKind kind, int count, string body = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emSuperPartEquptKind.html">g_emSuperPartEquptKind</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>body</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetSpellDef_" data-uid="XiaWorld.PracticeMgr.GetSpellDef*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetSpellDef_System_String_" data-uid="XiaWorld.PracticeMgr.GetSpellDef(System.String)">
+  GetSpellDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SpellDef GetSpellDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SpellDef.html">SpellDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetSpellDefByLevel_" data-uid="XiaWorld.PracticeMgr.GetSpellDefByLevel*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetSpellDefByLevel_System_Int32_" data-uid="XiaWorld.PracticeMgr.GetSpellDefByLevel(System.Int32)">
+  GetSpellDefByLevel(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ThingDef GetSpellDefByLevel(int level)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>level</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ThingDef.html">ThingDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetSpellSimple_" data-uid="XiaWorld.PracticeMgr.GetSpellSimple*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetSpellSimple_System_String_" data-uid="XiaWorld.PracticeMgr.GetSpellSimple(System.String)">
+  GetSpellSimple(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Texture2D GetSpellSimple(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Texture2D</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_GetSpellTemplateTex_" data-uid="XiaWorld.PracticeMgr.GetSpellTemplateTex*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_GetSpellTemplateTex_System_String_" data-uid="XiaWorld.PracticeMgr.GetSpellTemplateTex(System.String)">
+  GetSpellTemplateTex(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Texture2D GetSpellTemplateTex(string spellTemplate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>spellTemplate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Texture2D</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_Init_" data-uid="XiaWorld.PracticeMgr.Init*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_Init" data-uid="XiaWorld.PracticeMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_InitBodyPracticeData_" data-uid="XiaWorld.PracticeMgr.InitBodyPracticeData*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_InitBodyPracticeData" data-uid="XiaWorld.PracticeMgr.InitBodyPracticeData">
+  InitBodyPracticeData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitBodyPracticeData()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_Load_" data-uid="XiaWorld.PracticeMgr.Load*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.PracticeMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_NewMagicClass_" data-uid="XiaWorld.PracticeMgr.NewMagicClass*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_NewMagicClass_System_String_" data-uid="XiaWorld.PracticeMgr.NewMagicClass(System.String)">
+  NewMagicClass(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MagicBase NewMagicClass(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Magic.MagicBase.html">MagicBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_RandomGodGuard_" data-uid="XiaWorld.PracticeMgr.RandomGodGuard*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_RandomGodGuard_System_Int32_System_Int32_" data-uid="XiaWorld.PracticeMgr.RandomGodGuard(System.Int32,System.Int32)">
+  RandomGodGuard(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>随机护法</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string RandomGodGuard(int minr = 0, int maxr = 15)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>minr</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>maxr</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_RandomGodWish_" data-uid="XiaWorld.PracticeMgr.RandomGodWish*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_RandomGodWish_System_Boolean_" data-uid="XiaWorld.PracticeMgr.RandomGodWish(System.Boolean)">
+  RandomGodWish(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>随机一个愿望</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RandomGodWish(bool core = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>core</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_RandomGong_" data-uid="XiaWorld.PracticeMgr.RandomGong*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_RandomGong_XiaWorld_g_emGongKind_" data-uid="XiaWorld.PracticeMgr.RandomGong(XiaWorld.g_emGongKind)">
+  RandomGong(g_emGongKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string RandomGong(g_emGongKind kind = g_emGongKind.Dao)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emGongKind.html">g_emGongKind</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_RandomSpellItem_" data-uid="XiaWorld.PracticeMgr.RandomSpellItem*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_RandomSpellItem_System_String_System_String_System_Single_System_Single_System_Int32_System_Boolean_System_Int32_" data-uid="XiaWorld.PracticeMgr.RandomSpellItem(System.String,System.String,System.Single,System.Single,System.Int32,System.Boolean,System.Int32)">
+  RandomSpellItem(string, string, float, float, int, bool, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing RandomSpellItem(string otname, string name, float p, float fixp = -1, int level = -1, bool notemp = false, int rate = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>otname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>fixp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>level</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>notemp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>rate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_RandomSpellName_" data-uid="XiaWorld.PracticeMgr.RandomSpellName*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_RandomSpellName" data-uid="XiaWorld.PracticeMgr.RandomSpellName">
+  RandomSpellName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string RandomSpellName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_RandomUnLockGong_" data-uid="XiaWorld.PracticeMgr.RandomUnLockGong*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_RandomUnLockGong" data-uid="XiaWorld.PracticeMgr.RandomUnLockGong">
+  RandomUnLockGong()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string RandomUnLockGong()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_Save_" data-uid="XiaWorld.PracticeMgr.Save*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.PracticeMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_PracticeMgr_UnLockAllMagic_" data-uid="XiaWorld.PracticeMgr.UnLockAllMagic*"></a>
+
+  <h3 id="XiaWorld_PracticeMgr_UnLockAllMagic_XiaWorld_Npc_" data-uid="XiaWorld.PracticeMgr.UnLockAllMagic(XiaWorld.Npc)">
+  UnLockAllMagic(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnLockAllMagic(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

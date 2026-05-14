@@ -1,0 +1,1139 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class MapStoryMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class MapStoryMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.MapStoryMgr">
+
+
+
+  <h1 id="XiaWorld_MapStoryMgr" data-uid="XiaWorld.MapStoryMgr" class="text-break">
+Class MapStoryMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class MapStoryMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">MapStoryMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_MapStoryMgr_Instance" data-uid="XiaWorld.MapStoryMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MapStoryMgr Instance</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.MapStoryMgr.html">MapStoryMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_MapStoryMgr_lisSecrets" data-uid="XiaWorld.MapStoryMgr.lisSecrets">
+  lisSecrets
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>已获得的秘闻</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SecretData&gt; lisSecrets</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SecretData.html">SecretData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_MapStoryMgr_Desc_" data-uid="XiaWorld.MapStoryMgr.Desc*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_Desc" data-uid="XiaWorld.MapStoryMgr.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string Desc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_PreInit_" data-uid="XiaWorld.MapStoryMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_PreInit" data-uid="XiaWorld.MapStoryMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_MapStoryMgr_AddSecret_" data-uid="XiaWorld.MapStoryMgr.AddSecret*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_AddSecret_System_Boolean_XiaWorld_SecretData_" data-uid="XiaWorld.MapStoryMgr.AddSecret(System.Boolean,XiaWorld.SecretData)">
+  AddSecret(bool, SecretData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AddSecret(bool failmsg, SecretData data2add)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>failmsg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>data2add</code> <a class="xref" href="XiaWorld.SecretData.html">SecretData</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_AddSecret_" data-uid="XiaWorld.MapStoryMgr.AddSecret*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_AddSecret_System_Int32_System_Boolean_System_String_System_Int32_System_Int32_System_String_System_String_System_Collections_Generic_List_System_Int32__System_String_System_String_" data-uid="XiaWorld.MapStoryMgr.AddSecret(System.Int32,System.Boolean,System.String,System.Int32,System.Int32,System.String,System.String,System.Collections.Generic.List{System.Int32},System.String,System.String)">
+  AddSecret(int, bool, string, int, int, string, string, List&lt;int&gt;, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AddSecret(int id, bool failmsg = true, string place = null, int param1 = 0, int param2 = 0, string sparam1 = null, string sparam2 = null, List&lt;int&gt; staynpcs = null, string flag = null, string ex = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>failmsg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>param1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>param2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>sparam1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sparam2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>staynpcs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>flag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>ex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_Destroy_" data-uid="XiaWorld.MapStoryMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_Destroy" data-uid="XiaWorld.MapStoryMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_FindSecret_" data-uid="XiaWorld.MapStoryMgr.FindSecret*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_FindSecret_System_Predicate_XiaWorld_SecretData__" data-uid="XiaWorld.MapStoryMgr.FindSecret(System.Predicate{XiaWorld.SecretData})">
+  FindSecret(Predicate&lt;SecretData&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SecretData&gt; FindSecret(Predicate&lt;SecretData&gt; v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.predicate-1">Predicate</a>&lt;<a class="xref" href="XiaWorld.SecretData.html">SecretData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SecretData.html">SecretData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_FindSecretByFlag_" data-uid="XiaWorld.MapStoryMgr.FindSecretByFlag*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_FindSecretByFlag_System_String_System_Collections_Generic_List_System_String__" data-uid="XiaWorld.MapStoryMgr.FindSecretByFlag(System.String,System.Collections.Generic.List{System.String})">
+  FindSecretByFlag(string, List&lt;string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SecretData&gt; FindSecretByFlag(string place, List&lt;string&gt; flags)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>flags</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SecretData.html">SecretData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_FindSecretByFlag_" data-uid="XiaWorld.MapStoryMgr.FindSecretByFlag*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_FindSecretByFlag_System_String_System_String_System_Func_XiaWorld_SecretData_System_Boolean__" data-uid="XiaWorld.MapStoryMgr.FindSecretByFlag(System.String,System.String,System.Func{XiaWorld.SecretData,System.Boolean})">
+  FindSecretByFlag(string, string, Func&lt;SecretData, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SecretData&gt; FindSecretByFlag(string place, string flag, Func&lt;SecretData, bool&gt; func = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>flag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.SecretData.html">SecretData</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SecretData.html">SecretData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_GetRandomSecretExist_" data-uid="XiaWorld.MapStoryMgr.GetRandomSecretExist*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_GetRandomSecretExist" data-uid="XiaWorld.MapStoryMgr.GetRandomSecretExist">
+  GetRandomSecretExist()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SecretDef GetRandomSecretExist()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SecretDef.html">SecretDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_GetSecretByIndex_" data-uid="XiaWorld.MapStoryMgr.GetSecretByIndex*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_GetSecretByIndex_System_Int32_" data-uid="XiaWorld.MapStoryMgr.GetSecretByIndex(System.Int32)">
+  GetSecretByIndex(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SecretData GetSecretByIndex(int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SecretData.html">SecretData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_GetSecretByPlace_" data-uid="XiaWorld.MapStoryMgr.GetSecretByPlace*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_GetSecretByPlace_System_String_" data-uid="XiaWorld.MapStoryMgr.GetSecretByPlace(System.String)">
+  GetSecretByPlace(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SecretData GetSecretByPlace(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SecretData.html">SecretData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_GetSecretDef_" data-uid="XiaWorld.MapStoryMgr.GetSecretDef*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_GetSecretDef_System_Int32_" data-uid="XiaWorld.MapStoryMgr.GetSecretDef(System.Int32)">
+  GetSecretDef(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SecretDef GetSecretDef(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SecretDef.html">SecretDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_GetSecretIndex_" data-uid="XiaWorld.MapStoryMgr.GetSecretIndex*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_GetSecretIndex_XiaWorld_SecretData_" data-uid="XiaWorld.MapStoryMgr.GetSecretIndex(XiaWorld.SecretData)">
+  GetSecretIndex(SecretData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetSecretIndex(SecretData sdata)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sdata</code> <a class="xref" href="XiaWorld.SecretData.html">SecretData</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_GetSecretsByPlace_" data-uid="XiaWorld.MapStoryMgr.GetSecretsByPlace*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_GetSecretsByPlace_System_String_" data-uid="XiaWorld.MapStoryMgr.GetSecretsByPlace(System.String)">
+  GetSecretsByPlace(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SecretData&gt; GetSecretsByPlace(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SecretData.html">SecretData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_GetStoryDef_" data-uid="XiaWorld.MapStoryMgr.GetStoryDef*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_GetStoryDef_System_String_" data-uid="XiaWorld.MapStoryMgr.GetStoryDef(System.String)">
+  GetStoryDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MapStoryDef GetStoryDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.MapStoryDef.html">MapStoryDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_HasSecret_" data-uid="XiaWorld.MapStoryMgr.HasSecret*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_HasSecret_System_Int32_" data-uid="XiaWorld.MapStoryMgr.HasSecret(System.Int32)">
+  HasSecret(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasSecret(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_Init_" data-uid="XiaWorld.MapStoryMgr.Init*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_Init" data-uid="XiaWorld.MapStoryMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_IsTriggerSecret_" data-uid="XiaWorld.MapStoryMgr.IsTriggerSecret*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_IsTriggerSecret_System_Int32_" data-uid="XiaWorld.MapStoryMgr.IsTriggerSecret(System.Int32)">
+  IsTriggerSecret(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsTriggerSecret(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_Load_" data-uid="XiaWorld.MapStoryMgr.Load*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.MapStoryMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_RandomStory_" data-uid="XiaWorld.MapStoryMgr.RandomStory*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_RandomStory_XiaWorld_g_emExploreKind_" data-uid="XiaWorld.MapStoryMgr.RandomStory(XiaWorld.g_emExploreKind)">
+  RandomStory(g_emExploreKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string RandomStory(g_emExploreKind kind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emExploreKind.html">g_emExploreKind</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_RemoveSecret_" data-uid="XiaWorld.MapStoryMgr.RemoveSecret*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_RemoveSecret_XiaWorld_SecretData_" data-uid="XiaWorld.MapStoryMgr.RemoveSecret(XiaWorld.SecretData)">
+  RemoveSecret(SecretData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveSecret(SecretData data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SecretData.html">SecretData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_Save_" data-uid="XiaWorld.MapStoryMgr.Save*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.MapStoryMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_Step_" data-uid="XiaWorld.MapStoryMgr.Step*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_Step_System_Single_" data-uid="XiaWorld.MapStoryMgr.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_TestAllStory_" data-uid="XiaWorld.MapStoryMgr.TestAllStory*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_TestAllStory_XiaWorld_Npc_System_String_" data-uid="XiaWorld.MapStoryMgr.TestAllStory(XiaWorld.Npc,System.String)">
+  TestAllStory(Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TestAllStory(Npc npc, string placename)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>placename</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_TestStory_" data-uid="XiaWorld.MapStoryMgr.TestStory*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_TestStory_System_String_XiaWorld_Npc_System_String_" data-uid="XiaWorld.MapStoryMgr.TestStory(System.String,XiaWorld.Npc,System.String)">
+  TestStory(string, Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TestStory(string name, Npc npc, string placename)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>placename</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MapStoryMgr_TriggerStorySelection_" data-uid="XiaWorld.MapStoryMgr.TriggerStorySelection*"></a>
+
+  <h3 id="XiaWorld_MapStoryMgr_TriggerStorySelection_System_String_XiaWorld_Npc_System_String_XiaWorld_SecretData_System_Action_System_Boolean__System_Object_System_Collections_Generic_Dictionary_System_String_System_String__" data-uid="XiaWorld.MapStoryMgr.TriggerStorySelection(System.String,XiaWorld.Npc,System.String,XiaWorld.SecretData,System.Action{System.Boolean},System.Object,System.Collections.Generic.Dictionary{System.String,System.String})">
+  TriggerStorySelection(string, Npc, string, SecretData, Action&lt;bool&gt;, object, Dictionary&lt;string, string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TriggerStorySelection(string name, Npc npc, string placename = null, SecretData secret = null, Action&lt;bool&gt; CB = null, object targetObj = null, Dictionary&lt;string, string&gt; extxt = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>placename</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>secret</code> <a class="xref" href="XiaWorld.SecretData.html">SecretData</a></dt>
+    <dd></dd>
+    <dt><code>CB</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>targetObj</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+    <dt><code>extxt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

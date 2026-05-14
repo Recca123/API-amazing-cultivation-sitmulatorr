@@ -1,0 +1,3090 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class NpcPropertyMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class NpcPropertyMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.NpcPropertyMgr">
+
+
+
+  <h1 id="XiaWorld_NpcPropertyMgr" data-uid="XiaWorld.NpcPropertyMgr" class="text-break">
+Class NpcPropertyMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class NpcPropertyMgr : SLClassDataAddion&lt;SL_NpcPropertyMgr&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_NpcPropertyMgr.html">SL_NpcPropertyMgr</a>&gt;</div>
+      <div><span class="xref">NpcPropertyMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_NpcPropertyMgr__ctor_" data-uid="XiaWorld.NpcPropertyMgr.#ctor*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr__ctor" data-uid="XiaWorld.NpcPropertyMgr.#ctor">
+  NpcPropertyMgr()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcPropertyMgr()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr__ctor_" data-uid="XiaWorld.NpcPropertyMgr.#ctor*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr__ctor_XiaWorld_Npc_XiaWorld_RaceDef_" data-uid="XiaWorld.NpcPropertyMgr.#ctor(XiaWorld.Npc,XiaWorld.RaceDef)">
+  NpcPropertyMgr(Npc, RaceDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcPropertyMgr(Npc npc, RaceDef race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="XiaWorld.RaceDef.html">RaceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_NpcPropertyMgr_BackStory" data-uid="XiaWorld.NpcPropertyMgr.BackStory">
+  BackStory
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcBackstoryData[] BackStory</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcPropertyMgr_BackStoryDesc" data-uid="XiaWorld.NpcPropertyMgr.BackStoryDesc">
+  BackStoryDesc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string[] BackStoryDesc</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcPropertyMgr_BanJobMap" data-uid="XiaWorld.NpcPropertyMgr.BanJobMap">
+  BanJobMap
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;g_emBehaviourWorkKind, int&gt; BanJobMap</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcPropertyMgr_BaseData" data-uid="XiaWorld.NpcPropertyMgr.BaseData">
+  BaseData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcBaseProperty BaseData</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcBaseProperty.html">NpcBaseProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ExperienceList" data-uid="XiaWorld.NpcPropertyMgr.ExperienceList">
+  ExperienceList
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;NpcExperienceDef&gt; ExperienceList</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcExperienceDef.html">NpcExperienceDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ExperienceSpecDesc" data-uid="XiaWorld.NpcPropertyMgr.ExperienceSpecDesc">
+  ExperienceSpecDesc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, string&gt; ExperienceSpecDesc</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcPropertyMgr_FeatureList" data-uid="XiaWorld.NpcPropertyMgr.FeatureList">
+  FeatureList
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;NpcFeatureDef&gt; FeatureList</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcFeatureDef.html">NpcFeatureDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcPropertyMgr_m_lisModifiers" data-uid="XiaWorld.NpcPropertyMgr.m_lisModifiers">
+  m_lisModifiers
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;ModifierBase&gt; m_lisModifiers</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Age_" data-uid="XiaWorld.NpcPropertyMgr.Age*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Age" data-uid="XiaWorld.NpcPropertyMgr.Age">
+  Age
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Age { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_BodyData_" data-uid="XiaWorld.NpcPropertyMgr.BodyData*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_BodyData" data-uid="XiaWorld.NpcPropertyMgr.BodyData">
+  BodyData
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>身体结构</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcBodyData BodyData { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcBodyData.html">NpcBodyData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Charisma_" data-uid="XiaWorld.NpcPropertyMgr.Charisma*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Charisma" data-uid="XiaWorld.NpcPropertyMgr.Charisma">
+  Charisma
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>魅力</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Charisma { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Intelligence_" data-uid="XiaWorld.NpcPropertyMgr.Intelligence*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Intelligence" data-uid="XiaWorld.NpcPropertyMgr.Intelligence">
+  Intelligence
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>悟性</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Intelligence { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Luck_" data-uid="XiaWorld.NpcPropertyMgr.Luck*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Luck" data-uid="XiaWorld.NpcPropertyMgr.Luck">
+  Luck
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>运气</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Luck { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_MoodData_" data-uid="XiaWorld.NpcPropertyMgr.MoodData*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_MoodData" data-uid="XiaWorld.NpcPropertyMgr.MoodData">
+  MoodData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcMoodMgr MoodData { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcMoodMgr.html">NpcMoodMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Name_" data-uid="XiaWorld.NpcPropertyMgr.Name*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Name" data-uid="XiaWorld.NpcPropertyMgr.Name">
+  Name
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Name { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Perception_" data-uid="XiaWorld.NpcPropertyMgr.Perception*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Perception" data-uid="XiaWorld.NpcPropertyMgr.Perception">
+  Perception
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>感知</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Perception { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Physique_" data-uid="XiaWorld.NpcPropertyMgr.Physique*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Physique" data-uid="XiaWorld.NpcPropertyMgr.Physique">
+  Physique
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>体质</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Physique { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Practice_" data-uid="XiaWorld.NpcPropertyMgr.Practice*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Practice" data-uid="XiaWorld.NpcPropertyMgr.Practice">
+  Practice
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcPractice Practice { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcPractice.html">NpcPractice</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_PrefixName_" data-uid="XiaWorld.NpcPropertyMgr.PrefixName*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_PrefixName" data-uid="XiaWorld.NpcPropertyMgr.PrefixName">
+  PrefixName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string PrefixName { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Race_" data-uid="XiaWorld.NpcPropertyMgr.Race*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Race" data-uid="XiaWorld.NpcPropertyMgr.Race">
+  Race
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Race { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RelationData_" data-uid="XiaWorld.NpcPropertyMgr.RelationData*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RelationData" data-uid="XiaWorld.NpcPropertyMgr.RelationData">
+  RelationData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcRelation RelationData { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcRelation.html">NpcRelation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Sex_" data-uid="XiaWorld.NpcPropertyMgr.Sex*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Sex" data-uid="XiaWorld.NpcPropertyMgr.Sex">
+  Sex
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emNpcSex Sex { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_SkillData_" data-uid="XiaWorld.NpcPropertyMgr.SkillData*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_SkillData" data-uid="XiaWorld.NpcPropertyMgr.SkillData">
+  SkillData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcSkillData SkillData { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcSkillData.html">NpcSkillData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_SuffixName_" data-uid="XiaWorld.NpcPropertyMgr.SuffixName*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_SuffixName" data-uid="XiaWorld.NpcPropertyMgr.SuffixName">
+  SuffixName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string SuffixName { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_me_" data-uid="XiaWorld.NpcPropertyMgr.me*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_me" data-uid="XiaWorld.NpcPropertyMgr.me">
+  me
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc me { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_racedef_" data-uid="XiaWorld.NpcPropertyMgr.racedef*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_racedef" data-uid="XiaWorld.NpcPropertyMgr.racedef">
+  racedef
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RaceDef racedef { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.RaceDef.html">RaceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_NpcPropertyMgr_AddAge_" data-uid="XiaWorld.NpcPropertyMgr.AddAge*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_AddAge_System_Single_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.AddAge(System.Single,System.Boolean)">
+  AddAge(float, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddAge(float v, bool costspeed = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>costspeed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_AddExperience_" data-uid="XiaWorld.NpcPropertyMgr.AddExperience*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_AddExperience_System_String_System_String_" data-uid="XiaWorld.NpcPropertyMgr.AddExperience(System.String,System.String)">
+  AddExperience(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddExperience(string name, string specialDesc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>specialDesc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_AddFeature_" data-uid="XiaWorld.NpcPropertyMgr.AddFeature*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_AddFeature_System_String_" data-uid="XiaWorld.NpcPropertyMgr.AddFeature(System.String)">
+  AddFeature(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddFeature(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_AddMaxAge_" data-uid="XiaWorld.NpcPropertyMgr.AddMaxAge*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_AddMaxAge_System_Single_" data-uid="XiaWorld.NpcPropertyMgr.AddMaxAge(System.Single)">
+  AddMaxAge(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddMaxAge(float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_AddModifier_" data-uid="XiaWorld.NpcPropertyMgr.AddModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_AddModifier_System_String_System_Single_System_Boolean_System_Int32_System_Boolean_System_Int32_" data-uid="XiaWorld.NpcPropertyMgr.AddModifier(System.String,System.Single,System.Boolean,System.Int32,System.Boolean,System.Int32)">
+  AddModifier(string, float, bool, int, bool, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModifierBase AddModifier(string name, float scale = 1, bool makedesc = false, int stack = 1, bool once = false, int version = -1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>makedesc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>stack</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>once</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>version</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_AddModifier_" data-uid="XiaWorld.NpcPropertyMgr.AddModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_AddModifier_XiaWorld_Modifier_ModifierBase_System_Single_System_Boolean_System_Int32_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.AddModifier(XiaWorld.Modifier.ModifierBase,System.Single,System.Boolean,System.Int32,System.Boolean)">
+  AddModifier(ModifierBase, float, bool, int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModifierBase AddModifier(ModifierBase m, float scale = 1, bool makedesc = false, int stack = 1, bool once = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>m</code> <a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>makedesc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>stack</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>once</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_AfterLoad_" data-uid="XiaWorld.NpcPropertyMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_AfterLoad_XiaWorld_Npc_XiaWorld_RaceDef_" data-uid="XiaWorld.NpcPropertyMgr.AfterLoad(XiaWorld.Npc,XiaWorld.RaceDef)">
+  AfterLoad(Npc, RaceDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterLoad(Npc npc, RaceDef race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="XiaWorld.RaceDef.html">RaceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_BanJob_" data-uid="XiaWorld.NpcPropertyMgr.BanJob*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_BanJob_XiaWorld_g_emBehaviourWorkKind_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.BanJob(XiaWorld.g_emBehaviourWorkKind,System.Boolean)">
+  BanJob(g_emBehaviourWorkKind, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool BanJob(g_emBehaviourWorkKind job, bool ban = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>job</code> <a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+    <dt><code>ban</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_BeOverride_" data-uid="XiaWorld.NpcPropertyMgr.BeOverride*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_BeOverride_XiaWorld_NpcPropertyMgr_System_Collections_Generic_List_XiaWorld_Modifier_ModifierBase__" data-uid="XiaWorld.NpcPropertyMgr.BeOverride(XiaWorld.NpcPropertyMgr,System.Collections.Generic.List{XiaWorld.Modifier.ModifierBase})">
+  BeOverride(NpcPropertyMgr, List&lt;ModifierBase&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BeOverride(NpcPropertyMgr from, List&lt;ModifierBase&gt; modifiers)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>from</code> <a class="xref" href="XiaWorld.NpcPropertyMgr.html">NpcPropertyMgr</a></dt>
+    <dd></dd>
+    <dt><code>modifiers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_BeRobBody_" data-uid="XiaWorld.NpcPropertyMgr.BeRobBody*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_BeRobBody_XiaWorld_NpcPropertyMgr_" data-uid="XiaWorld.NpcPropertyMgr.BeRobBody(XiaWorld.NpcPropertyMgr)">
+  BeRobBody(NpcPropertyMgr)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BeRobBody(NpcPropertyMgr from)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>from</code> <a class="xref" href="XiaWorld.NpcPropertyMgr.html">NpcPropertyMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_ChangeName_" data-uid="XiaWorld.NpcPropertyMgr.ChangeName*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ChangeName_System_String_System_String_" data-uid="XiaWorld.NpcPropertyMgr.ChangeName(System.String,System.String)">
+  ChangeName(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ChangeName(string pname, string sname)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_CheckExperienceVaild_" data-uid="XiaWorld.NpcPropertyMgr.CheckExperienceVaild*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_CheckExperienceVaild_System_String_" data-uid="XiaWorld.NpcPropertyMgr.CheckExperienceVaild(System.String)">
+  CheckExperienceVaild(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckExperienceVaild(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_CheckFeature_" data-uid="XiaWorld.NpcPropertyMgr.CheckFeature*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_CheckFeature_System_String_" data-uid="XiaWorld.NpcPropertyMgr.CheckFeature(System.String)">
+  CheckFeature(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckFeature(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_CleanModifierProperty_" data-uid="XiaWorld.NpcPropertyMgr.CleanModifierProperty*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_CleanModifierProperty_System_Int32_" data-uid="XiaWorld.NpcPropertyMgr.CleanModifierProperty(System.Int32)">
+  CleanModifierProperty(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CleanModifierProperty(int name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_CleanModifierProperty_" data-uid="XiaWorld.NpcPropertyMgr.CleanModifierProperty*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_CleanModifierProperty_System_String_" data-uid="XiaWorld.NpcPropertyMgr.CleanModifierProperty(System.String)">
+  CleanModifierProperty(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CleanModifierProperty(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_ClearFightModifier_" data-uid="XiaWorld.NpcPropertyMgr.ClearFightModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ClearFightModifier_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.ClearFightModifier(System.Boolean)">
+  ClearFightModifier(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearFightModifier(bool im = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>im</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_ClearNoSyncModifier_" data-uid="XiaWorld.NpcPropertyMgr.ClearNoSyncModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ClearNoSyncModifier" data-uid="XiaWorld.NpcPropertyMgr.ClearNoSyncModifier">
+  ClearNoSyncModifier()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearNoSyncModifier()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_ClearNormalModifier_" data-uid="XiaWorld.NpcPropertyMgr.ClearNormalModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ClearNormalModifier_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.ClearNormalModifier(System.Boolean)">
+  ClearNormalModifier(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearNormalModifier(bool noendeffect = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>noendeffect</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_ClearNormalTimeModifier_" data-uid="XiaWorld.NpcPropertyMgr.ClearNormalTimeModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ClearNormalTimeModifier_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.ClearNormalTimeModifier(System.Boolean)">
+  ClearNormalTimeModifier(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearNormalTimeModifier(bool noendeffect = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>noendeffect</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_EffectStory_" data-uid="XiaWorld.NpcPropertyMgr.EffectStory*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_EffectStory_XiaWorld_NpcBackstoryData_System_Boolean_System_String_" data-uid="XiaWorld.NpcPropertyMgr.EffectStory(XiaWorld.NpcBackstoryData,System.Boolean,System.String)">
+  EffectStory(NpcBackstoryData, bool, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void EffectStory(NpcBackstoryData story, bool oncreate = false, string specDesc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>story</code> <a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a></dt>
+    <dd></dd>
+    <dt><code>oncreate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>specDesc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_FindModifier_" data-uid="XiaWorld.NpcPropertyMgr.FindModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_FindModifier_System_String_System_Func_XiaWorld_Modifier_ModifierBase_System_Boolean__" data-uid="XiaWorld.NpcPropertyMgr.FindModifier(System.String,System.Func{XiaWorld.Modifier.ModifierBase,System.Boolean})">
+  FindModifier(string, Func&lt;ModifierBase, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModifierBase FindModifier(string name, Func&lt;ModifierBase, bool&gt; Func = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>Func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetBaseProperty_" data-uid="XiaWorld.NpcPropertyMgr.GetBaseProperty*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetBaseProperty_System_String_" data-uid="XiaWorld.NpcPropertyMgr.GetBaseProperty(System.String)">
+  GetBaseProperty(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取基属性基础数值</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetBaseProperty(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetBodyFunction_" data-uid="XiaWorld.NpcPropertyMgr.GetBodyFunction*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetBodyFunction_XiaWorld_g_emNpcBasePropertyType_" data-uid="XiaWorld.NpcPropertyMgr.GetBodyFunction(XiaWorld.g_emNpcBasePropertyType)">
+  GetBodyFunction(g_emNpcBasePropertyType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取身体机能数值</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetBodyFunction(g_emNpcBasePropertyType type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="XiaWorld.g_emNpcBasePropertyType.html">g_emNpcBasePropertyType</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetExperinceDesc_" data-uid="XiaWorld.NpcPropertyMgr.GetExperinceDesc*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetExperinceDesc_XiaWorld_NpcExperienceDef_" data-uid="XiaWorld.NpcPropertyMgr.GetExperinceDesc(XiaWorld.NpcExperienceDef)">
+  GetExperinceDesc(NpcExperienceDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetExperinceDesc(NpcExperienceDef edef)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>edef</code> <a class="xref" href="XiaWorld.NpcExperienceDef.html">NpcExperienceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetFlagProperty_" data-uid="XiaWorld.NpcPropertyMgr.GetFlagProperty*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetFlagProperty_System_String_XiaWorld_PropertyMgr_NoCalcProperty_" data-uid="XiaWorld.NpcPropertyMgr.GetFlagProperty(System.String,XiaWorld.PropertyMgr.NoCalcProperty)">
+  GetFlagProperty(string, NoCalcProperty)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetFlagProperty(string sname, PropertyMgr.NoCalcProperty noCalcProperty)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>noCalcProperty</code> <a class="xref" href="XiaWorld.PropertyMgr.html">PropertyMgr</a>.<a class="xref" href="XiaWorld.PropertyMgr.NoCalcProperty.html">NoCalcProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetGetPropertyData_" data-uid="XiaWorld.NpcPropertyMgr.GetGetPropertyData*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetGetPropertyData_System_Int32_" data-uid="XiaWorld.NpcPropertyMgr.GetGetPropertyData(System.Int32)">
+  GetGetPropertyData(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PropertyExData GetGetPropertyData(int name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.PropertyExData.html">PropertyExData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetGetPropertyData_" data-uid="XiaWorld.NpcPropertyMgr.GetGetPropertyData*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetGetPropertyData_System_String_" data-uid="XiaWorld.NpcPropertyMgr.GetGetPropertyData(System.String)">
+  GetGetPropertyData(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PropertyExData GetGetPropertyData(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.PropertyExData.html">PropertyExData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetProperty_" data-uid="XiaWorld.NpcPropertyMgr.GetProperty*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetProperty_System_Int32_System_Boolean_System_Boolean_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.GetProperty(System.Int32,System.Boolean,System.Boolean,System.Boolean)">
+  GetProperty(int, bool, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetProperty(int name, bool noow = false, bool noadd = false, bool real = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>noow</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>noadd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>real</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetProperty_" data-uid="XiaWorld.NpcPropertyMgr.GetProperty*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetProperty_System_String_System_Boolean_System_Boolean_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.GetProperty(System.String,System.Boolean,System.Boolean,System.Boolean)">
+  GetProperty(string, bool, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetProperty(string name, bool noow = false, bool noadd = false, bool real = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>noow</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>noadd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>real</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetProperty_NoOverride_" data-uid="XiaWorld.NpcPropertyMgr.GetProperty_NoOverride*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetProperty_NoOverride_System_Int32_" data-uid="XiaWorld.NpcPropertyMgr.GetProperty_NoOverride(System.Int32)">
+  GetProperty_NoOverride(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetProperty_NoOverride(int name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetSaveData_" data-uid="XiaWorld.NpcPropertyMgr.GetSaveData*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetSaveData" data-uid="XiaWorld.NpcPropertyMgr.GetSaveData">
+  GetSaveData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override SL_NpcPropertyMgr GetSaveData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SaveLoad.SL_NpcPropertyMgr.html">SL_NpcPropertyMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_GetStoryDesc_" data-uid="XiaWorld.NpcPropertyMgr.GetStoryDesc*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_GetStoryDesc_XiaWorld_NpcBackstoryData_" data-uid="XiaWorld.NpcPropertyMgr.GetStoryDesc(XiaWorld.NpcBackstoryData)">
+  GetStoryDesc(NpcBackstoryData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetStoryDesc(NpcBackstoryData story)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>story</code> <a class="xref" href="XiaWorld.NpcBackstoryData.html">NpcBackstoryData</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_HasModifier_" data-uid="XiaWorld.NpcPropertyMgr.HasModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_HasModifier_System_String_" data-uid="XiaWorld.NpcPropertyMgr.HasModifier(System.String)">
+  HasModifier(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasModifier(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_IsJobBan_" data-uid="XiaWorld.NpcPropertyMgr.IsJobBan*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_IsJobBan_XiaWorld_g_emBehaviourWorkKind_" data-uid="XiaWorld.NpcPropertyMgr.IsJobBan(XiaWorld.g_emBehaviourWorkKind)">
+  IsJobBan(g_emBehaviourWorkKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsJobBan(g_emBehaviourWorkKind kind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_LoadSaveData_" data-uid="XiaWorld.NpcPropertyMgr.LoadSaveData*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_LoadSaveData_XiaWorld_SaveLoad_SL_NpcPropertyMgr_" data-uid="XiaWorld.NpcPropertyMgr.LoadSaveData(XiaWorld.SaveLoad.SL_NpcPropertyMgr)">
+  LoadSaveData(SL_NpcPropertyMgr)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void LoadSaveData(SL_NpcPropertyMgr data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_NpcPropertyMgr.html">SL_NpcPropertyMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_ModifierProperty_" data-uid="XiaWorld.NpcPropertyMgr.ModifierProperty*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ModifierProperty_System_Int32_System_Single_System_Single_System_Single_System_Single_" data-uid="XiaWorld.NpcPropertyMgr.ModifierProperty(System.Int32,System.Single,System.Single,System.Single,System.Single)">
+  ModifierProperty(int, float, float, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ModifierProperty(int name, float addv, float addp, float basev = 0, float basep = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>addv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>addp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>basev</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>basep</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_ModifierProperty_" data-uid="XiaWorld.NpcPropertyMgr.ModifierProperty*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_ModifierProperty_System_String_System_Single_System_Single_System_Single_System_Single_" data-uid="XiaWorld.NpcPropertyMgr.ModifierProperty(System.String,System.Single,System.Single,System.Single,System.Single)">
+  ModifierProperty(string, float, float, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>影响属性数值</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ModifierProperty(string name, float addv, float addp, float basev = 0, float basep = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>addv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>addp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>basev</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>basep</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_OnDestroy_" data-uid="XiaWorld.NpcPropertyMgr.OnDestroy*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_OnDestroy" data-uid="XiaWorld.NpcPropertyMgr.OnDestroy">
+  OnDestroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnDestroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_OnNpcPickUp_" data-uid="XiaWorld.NpcPropertyMgr.OnNpcPickUp*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_OnNpcPickUp" data-uid="XiaWorld.NpcPropertyMgr.OnNpcPickUp">
+  OnNpcPickUp()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnNpcPickUp()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_OnNpcPutDown_" data-uid="XiaWorld.NpcPropertyMgr.OnNpcPutDown*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_OnNpcPutDown" data-uid="XiaWorld.NpcPropertyMgr.OnNpcPutDown">
+  OnNpcPutDown()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnNpcPutDown()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_OnPutDown_" data-uid="XiaWorld.NpcPropertyMgr.OnPutDown*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_OnPutDown" data-uid="XiaWorld.NpcPropertyMgr.OnPutDown">
+  OnPutDown()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnPutDown()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_OverrideAfterLoad_" data-uid="XiaWorld.NpcPropertyMgr.OverrideAfterLoad*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_OverrideAfterLoad_XiaWorld_Npc_XiaWorld_RaceDef_" data-uid="XiaWorld.NpcPropertyMgr.OverrideAfterLoad(XiaWorld.Npc,XiaWorld.RaceDef)">
+  OverrideAfterLoad(Npc, RaceDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OverrideAfterLoad(Npc n, RaceDef race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>n</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="XiaWorld.RaceDef.html">RaceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RandomAgeSexAndName_" data-uid="XiaWorld.NpcPropertyMgr.RandomAgeSexAndName*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RandomAgeSexAndName_XiaWorld_g_emNpcSex_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.RandomAgeSexAndName(XiaWorld.g_emNpcSex,System.Boolean)">
+  RandomAgeSexAndName(g_emNpcSex, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RandomAgeSexAndName(g_emNpcSex sex = g_emNpcSex.None, bool randomname = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+    <dt><code>randomname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RealCloneAfterLoad_" data-uid="XiaWorld.NpcPropertyMgr.RealCloneAfterLoad*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RealCloneAfterLoad_XiaWorld_Npc_XiaWorld_RaceDef_" data-uid="XiaWorld.NpcPropertyMgr.RealCloneAfterLoad(XiaWorld.Npc,XiaWorld.RaceDef)">
+  RealCloneAfterLoad(Npc, RaceDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RealCloneAfterLoad(Npc npc, RaceDef race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="XiaWorld.RaceDef.html">RaceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Reborn_" data-uid="XiaWorld.NpcPropertyMgr.Reborn*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Reborn_XiaWorld_Npc_" data-uid="XiaWorld.NpcPropertyMgr.Reborn(XiaWorld.Npc)">
+  Reborn(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Reborn(Npc from)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>from</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveAllModifier_" data-uid="XiaWorld.NpcPropertyMgr.RemoveAllModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveAllModifier" data-uid="XiaWorld.NpcPropertyMgr.RemoveAllModifier">
+  RemoveAllModifier()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveAllModifier()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveExperience_" data-uid="XiaWorld.NpcPropertyMgr.RemoveExperience*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveExperience_System_String_" data-uid="XiaWorld.NpcPropertyMgr.RemoveExperience(System.String)">
+  RemoveExperience(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveExperience(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveExperience_" data-uid="XiaWorld.NpcPropertyMgr.RemoveExperience*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveExperience_XiaWorld_NpcExperienceDef_" data-uid="XiaWorld.NpcPropertyMgr.RemoveExperience(XiaWorld.NpcExperienceDef)">
+  RemoveExperience(NpcExperienceDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveExperience(NpcExperienceDef def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.NpcExperienceDef.html">NpcExperienceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveFeature_" data-uid="XiaWorld.NpcPropertyMgr.RemoveFeature*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveFeature_System_String_" data-uid="XiaWorld.NpcPropertyMgr.RemoveFeature(System.String)">
+  RemoveFeature(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveFeature(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveModifier_" data-uid="XiaWorld.NpcPropertyMgr.RemoveModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveModifier_System_Int32_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.RemoveModifier(System.Int32,System.Boolean)">
+  RemoveModifier(int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveModifier(int id, bool im = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>im</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveModifier_" data-uid="XiaWorld.NpcPropertyMgr.RemoveModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveModifier_System_String_System_Boolean_" data-uid="XiaWorld.NpcPropertyMgr.RemoveModifier(System.String,System.Boolean)">
+  RemoveModifier(string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveModifier(string name, bool im = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>im</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveModifier_" data-uid="XiaWorld.NpcPropertyMgr.RemoveModifier*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveModifier_XiaWorld_Modifier_ModifierBase_" data-uid="XiaWorld.NpcPropertyMgr.RemoveModifier(XiaWorld.Modifier.ModifierBase)">
+  RemoveModifier(ModifierBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveModifier(ModifierBase m)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>m</code> <a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveModifierEffect_" data-uid="XiaWorld.NpcPropertyMgr.RemoveModifierEffect*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveModifierEffect" data-uid="XiaWorld.NpcPropertyMgr.RemoveModifierEffect">
+  RemoveModifierEffect()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveModifierEffect()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemoveNotVaild_" data-uid="XiaWorld.NpcPropertyMgr.RemoveNotVaild*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemoveNotVaild_System_Single_" data-uid="XiaWorld.NpcPropertyMgr.RemoveNotVaild(System.Single)">
+  RemoveNotVaild(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveNotVaild(float dt = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemovePropertyOverwrite_" data-uid="XiaWorld.NpcPropertyMgr.RemovePropertyOverwrite*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemovePropertyOverwrite_System_Int32_" data-uid="XiaWorld.NpcPropertyMgr.RemovePropertyOverwrite(System.Int32)">
+  RemovePropertyOverwrite(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemovePropertyOverwrite(int name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RemovePropertyOverwrite_" data-uid="XiaWorld.NpcPropertyMgr.RemovePropertyOverwrite*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RemovePropertyOverwrite_System_String_" data-uid="XiaWorld.NpcPropertyMgr.RemovePropertyOverwrite(System.String)">
+  RemovePropertyOverwrite(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemovePropertyOverwrite(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RevemoFeature_" data-uid="XiaWorld.NpcPropertyMgr.RevemoFeature*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RevemoFeature_XiaWorld_NpcFeatureDef_" data-uid="XiaWorld.NpcPropertyMgr.RevemoFeature(XiaWorld.NpcFeatureDef)">
+  RevemoFeature(NpcFeatureDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RevemoFeature(NpcFeatureDef f)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>f</code> <a class="xref" href="XiaWorld.NpcFeatureDef.html">NpcFeatureDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_RewriteTempModifierId_" data-uid="XiaWorld.NpcPropertyMgr.RewriteTempModifierId*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_RewriteTempModifierId_System_Collections_Generic_List_System_Int32__" data-uid="XiaWorld.NpcPropertyMgr.RewriteTempModifierId(System.Collections.Generic.List{System.Int32})">
+  RewriteTempModifierId(List&lt;int&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RewriteTempModifierId(List&lt;int&gt; mids)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mids</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_SetPropertyOverwrite_" data-uid="XiaWorld.NpcPropertyMgr.SetPropertyOverwrite*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_SetPropertyOverwrite_System_Int32_System_Single_" data-uid="XiaWorld.NpcPropertyMgr.SetPropertyOverwrite(System.Int32,System.Single)">
+  SetPropertyOverwrite(int, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetPropertyOverwrite(int name, float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_SetPropertyOverwrite_" data-uid="XiaWorld.NpcPropertyMgr.SetPropertyOverwrite*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_SetPropertyOverwrite_System_String_System_Single_" data-uid="XiaWorld.NpcPropertyMgr.SetPropertyOverwrite(System.String,System.Single)">
+  SetPropertyOverwrite(string, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetPropertyOverwrite(string name, float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_SetSex_" data-uid="XiaWorld.NpcPropertyMgr.SetSex*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_SetSex_XiaWorld_g_emNpcSex_" data-uid="XiaWorld.NpcPropertyMgr.SetSex(XiaWorld.g_emNpcSex)">
+  SetSex(g_emNpcSex)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetSex(g_emNpcSex emNpcSex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>emNpcSex</code> <a class="xref" href="XiaWorld.g_emNpcSex.html">g_emNpcSex</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcPropertyMgr_Step_" data-uid="XiaWorld.NpcPropertyMgr.Step*"></a>
+
+  <h3 id="XiaWorld_NpcPropertyMgr_Step_System_Single_" data-uid="XiaWorld.NpcPropertyMgr.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

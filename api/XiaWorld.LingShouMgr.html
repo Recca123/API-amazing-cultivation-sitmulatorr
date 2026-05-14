@@ -1,0 +1,2728 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class LingShouMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class LingShouMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.LingShouMgr">
+
+
+
+  <h1 id="XiaWorld_LingShouMgr" data-uid="XiaWorld.LingShouMgr" class="text-break">
+Class LingShouMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class LingShouMgr : IManagerModule_LoopInterval&lt;LingShouMgr&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval.html">IManagerModule_LoopInterval</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval-1.html">IManagerModule_LoopInterval</a>&lt;<a class="xref" href="XiaWorld.LingShouMgr.html">LingShouMgr</a>&gt;</div>
+      <div><span class="xref">LingShouMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_LingShouMgr_CLAER_T_IF_CHANGE_BUILD" data-uid="XiaWorld.LingShouMgr.CLAER_T_IF_CHANGE_BUILD">
+  CLAER_T_IF_CHANGE_BUILD
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const bool CLAER_T_IF_CHANGE_BUILD = false</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_LingShouMgr_RacePossibleV" data-uid="XiaWorld.LingShouMgr.RacePossibleV">
+  RacePossibleV
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DefLoaderT&lt;LsRaceInfoDefs, LsRaceInfoDef, string&gt; RacePossibleV</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.LsRaceInfoDefs.html">LsRaceInfoDefs</a>, <a class="xref" href="XiaWorld.LsRaceInfoDef.html">LsRaceInfoDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_LingShouMgr_SortedRunningLss" data-uid="XiaWorld.LingShouMgr.SortedRunningLss">
+  SortedRunningLss
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Npc&gt; SortedRunningLss</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_LingShouMgr_LoopInterval_" data-uid="XiaWorld.LingShouMgr.LoopInterval*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_LoopInterval" data-uid="XiaWorld.LingShouMgr.LoopInterval">
+  LoopInterval
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override float LoopInterval { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_NoRPG_" data-uid="XiaWorld.LingShouMgr.NoRPG*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_NoRPG" data-uid="XiaWorld.LingShouMgr.NoRPG">
+  NoRPG
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool NoRPG { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_PreInit_" data-uid="XiaWorld.LingShouMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_PreInit" data-uid="XiaWorld.LingShouMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_runningLs_" data-uid="XiaWorld.LingShouMgr.runningLs*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_runningLs" data-uid="XiaWorld.LingShouMgr.runningLs">
+  runningLs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc runningLs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_waitBornNpc_" data-uid="XiaWorld.LingShouMgr.waitBornNpc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_waitBornNpc" data-uid="XiaWorld.LingShouMgr.waitBornNpc">
+  waitBornNpc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsStoneData waitBornNpc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsStoneData.html">LsStoneData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_LingShouMgr_ActiveLcBuild_" data-uid="XiaWorld.LingShouMgr.ActiveLcBuild*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_ActiveLcBuild_XiaWorld_Thing_" data-uid="XiaWorld.LingShouMgr.ActiveLcBuild(XiaWorld.Thing)">
+  ActiveLcBuild(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ActiveLcBuild(Thing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_AddActionWeight_" data-uid="XiaWorld.LingShouMgr.AddActionWeight*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_AddActionWeight_XiaWorld_Npc_System_String_System_Single_" data-uid="XiaWorld.LingShouMgr.AddActionWeight(XiaWorld.Npc,System.String,System.Single)">
+  AddActionWeight(Npc, string, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddActionWeight(Npc npc, string aw, float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>aw</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_AddEvent_" data-uid="XiaWorld.LingShouMgr.AddEvent*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_AddEvent_System_String_XiaWorld_Npc_System_String_" data-uid="XiaWorld.LingShouMgr.AddEvent(System.String,XiaWorld.Npc,System.String)">
+  AddEvent(string, Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddEvent(string eventk, Npc npc, string ek = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>eventk</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>ek</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_AddEvent_" data-uid="XiaWorld.LingShouMgr.AddEvent*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_AddEvent_XiaWorld_Npc_System_String_XiaWorld_Npc_System_String_" data-uid="XiaWorld.LingShouMgr.AddEvent(XiaWorld.Npc,System.String,XiaWorld.Npc,System.String)">
+  AddEvent(Npc, string, Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddEvent(Npc ls, string eventk, Npc npc, string ek = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>ls</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>eventk</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>ek</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_AddFoodNutrition_" data-uid="XiaWorld.LingShouMgr.AddFoodNutrition*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_AddFoodNutrition_System_String_" data-uid="XiaWorld.LingShouMgr.AddFoodNutrition(System.String)">
+  AddFoodNutrition(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddFoodNutrition(string food)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>food</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_AddLsNpc_" data-uid="XiaWorld.LingShouMgr.AddLsNpc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_AddLsNpc_XiaWorld_Npc_System_Boolean_" data-uid="XiaWorld.LingShouMgr.AddLsNpc(XiaWorld.Npc,System.Boolean)">
+  AddLsNpc(Npc, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddLsNpc(Npc npc, bool addToStone = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>addToStone</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_AfterLoad_" data-uid="XiaWorld.LingShouMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_AfterLoad_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.LingShouMgr.AfterLoad(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_BdThing2SearchBdId_" data-uid="XiaWorld.LingShouMgr.BdThing2SearchBdId*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_BdThing2SearchBdId_XiaWorld_Thing_" data-uid="XiaWorld.LingShouMgr.BdThing2SearchBdId(XiaWorld.Thing)">
+  BdThing2SearchBdId(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int BdThing2SearchBdId(Thing bd)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>bd</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_BuildNpcTree_" data-uid="XiaWorld.LingShouMgr.BuildNpcTree*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_BuildNpcTree_System_String_" data-uid="XiaWorld.LingShouMgr.BuildNpcTree(System.String)">
+  BuildNpcTree(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Tree BuildNpcTree(string treeName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>treeName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_BuildTreeToNpc_" data-uid="XiaWorld.LingShouMgr.BuildTreeToNpc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_BuildTreeToNpc_XiaWorld_Npc_System_Boolean_System_String_" data-uid="XiaWorld.LingShouMgr.BuildTreeToNpc(XiaWorld.Npc,System.Boolean,System.String)">
+  BuildTreeToNpc(Npc, bool, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BuildTreeToNpc(Npc npc, bool tryToStone = false, string treeName = &quot;Tree2&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>tryToStone</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>treeName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_CanToLs_" data-uid="XiaWorld.LingShouMgr.CanToLs*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_CanToLs_System_String_" data-uid="XiaWorld.LingShouMgr.CanToLs(System.String)">
+  CanToLs(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanToLs(string race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_CanToLs_" data-uid="XiaWorld.LingShouMgr.CanToLs*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_CanToLs_XiaWorld_Npc_" data-uid="XiaWorld.LingShouMgr.CanToLs(XiaWorld.Npc)">
+  CanToLs(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanToLs(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_CheckSetting_" data-uid="XiaWorld.LingShouMgr.CheckSetting*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_CheckSetting" data-uid="XiaWorld.LingShouMgr.CheckSetting">
+  CheckSetting()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void CheckSetting()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_Destroy_" data-uid="XiaWorld.LingShouMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_Destroy" data-uid="XiaWorld.LingShouMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_ExistBdNpc_" data-uid="XiaWorld.LingShouMgr.ExistBdNpc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_ExistBdNpc_System_Int32_" data-uid="XiaWorld.LingShouMgr.ExistBdNpc(System.Int32)">
+  ExistBdNpc(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ExistBdNpc(int bdid)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>bdid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_ExistBdNpc_" data-uid="XiaWorld.LingShouMgr.ExistBdNpc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_ExistBdNpc_XiaWorld_Thing_" data-uid="XiaWorld.LingShouMgr.ExistBdNpc(XiaWorld.Thing)">
+  ExistBdNpc(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ExistBdNpc(Thing bd)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>bd</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_FindExtra_" data-uid="XiaWorld.LingShouMgr.FindExtra*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_FindExtra_System_String_System_Int32_System_String_" data-uid="XiaWorld.LingShouMgr.FindExtra(System.String,System.Int32,System.String)">
+  FindExtra(string, int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsPropertyExtraLv FindExtra(string k, int value, string race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsPropertyExtraLv.html">LsPropertyExtraLv</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_ForeachAction_" data-uid="XiaWorld.LingShouMgr.ForeachAction*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_ForeachAction_System_Action_System_String__" data-uid="XiaWorld.LingShouMgr.ForeachAction(System.Action{System.String})">
+  ForeachAction(Action&lt;string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ForeachAction(Action&lt;string&gt; doAct)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>doAct</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionByFlag_" data-uid="XiaWorld.LingShouMgr.GetActionByFlag*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionByFlag_System_String_" data-uid="XiaWorld.LingShouMgr.GetActionByFlag(System.String)">
+  GetActionByFlag(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetActionByFlag(string flag)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>flag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionDef_" data-uid="XiaWorld.LingShouMgr.GetActionDef*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionDef_System_String_" data-uid="XiaWorld.LingShouMgr.GetActionDef(System.String)">
+  GetActionDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsActionDef GetActionDef(string action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsActionDef.html">LsActionDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionExp_" data-uid="XiaWorld.LingShouMgr.GetActionExp*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionExp_XiaWorld_Npc_System_String_" data-uid="XiaWorld.LingShouMgr.GetActionExp(XiaWorld.Npc,System.String)">
+  GetActionExp(Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetActionExp(Npc npc, string action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>action</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionExtraDesc_" data-uid="XiaWorld.LingShouMgr.GetActionExtraDesc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionExtraDesc_System_String_System_Int32_" data-uid="XiaWorld.LingShouMgr.GetActionExtraDesc(System.String,System.Int32)">
+  GetActionExtraDesc(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetActionExtraDesc(string action, int lv)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>lv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionFlag_" data-uid="XiaWorld.LingShouMgr.GetActionFlag*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionFlag_System_String_" data-uid="XiaWorld.LingShouMgr.GetActionFlag(System.String)">
+  GetActionFlag(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetActionFlag(string action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionLevel_" data-uid="XiaWorld.LingShouMgr.GetActionLevel*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionLevel_XiaWorld_Npc_System_String_" data-uid="XiaWorld.LingShouMgr.GetActionLevel(XiaWorld.Npc,System.String)">
+  GetActionLevel(Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetActionLevel(Npc npc, string action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>action</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionListOfType_" data-uid="XiaWorld.LingShouMgr.GetActionListOfType*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionListOfType_System_String_" data-uid="XiaWorld.LingShouMgr.GetActionListOfType(System.String)">
+  GetActionListOfType(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetActionListOfType(string type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionType_" data-uid="XiaWorld.LingShouMgr.GetActionType*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionType_System_String_" data-uid="XiaWorld.LingShouMgr.GetActionType(System.String)">
+  GetActionType(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsActionTypeDef GetActionType(string actionType)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>actionType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsActionTypeDef.html">LsActionTypeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetActionTypeList_" data-uid="XiaWorld.LingShouMgr.GetActionTypeList*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetActionTypeList" data-uid="XiaWorld.LingShouMgr.GetActionTypeList">
+  GetActionTypeList()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetActionTypeList()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetAllFoodType_" data-uid="XiaWorld.LingShouMgr.GetAllFoodType*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetAllFoodType" data-uid="XiaWorld.LingShouMgr.GetAllFoodType">
+  GetAllFoodType()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetAllFoodType()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetEatSortK_" data-uid="XiaWorld.LingShouMgr.GetEatSortK*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetEatSortK_System_Int32_" data-uid="XiaWorld.LingShouMgr.GetEatSortK(System.Int32)">
+  GetEatSortK(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int[] GetEatSortK(int eatSort)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>eatSort</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetEventInfo_" data-uid="XiaWorld.LingShouMgr.GetEventInfo*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetEventInfo_System_String_" data-uid="XiaWorld.LingShouMgr.GetEventInfo(System.String)">
+  GetEventInfo(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsEventInfo GetEventInfo(string eventName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>eventName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsEventInfo.html">LsEventInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetFoodTypeDetailDesc_" data-uid="XiaWorld.LingShouMgr.GetFoodTypeDetailDesc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetFoodTypeDetailDesc_System_String_" data-uid="XiaWorld.LingShouMgr.GetFoodTypeDetailDesc(System.String)">
+  GetFoodTypeDetailDesc(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetFoodTypeDetailDesc(string foodType)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>foodType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetFoodTypeName_" data-uid="XiaWorld.LingShouMgr.GetFoodTypeName*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetFoodTypeName_System_String_" data-uid="XiaWorld.LingShouMgr.GetFoodTypeName(System.String)">
+  GetFoodTypeName(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetFoodTypeName(string foodType)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>foodType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetFunTypeInfo_" data-uid="XiaWorld.LingShouMgr.GetFunTypeInfo*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetFunTypeInfo_System_String_XiaWorld_Npc_" data-uid="XiaWorld.LingShouMgr.GetFunTypeInfo(System.String,XiaWorld.Npc)">
+  GetFunTypeInfo(string, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsFunTypeInfo GetFunTypeInfo(string funType, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>funType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsFunTypeInfo.html">LsFunTypeInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetJobLuaFunc_" data-uid="XiaWorld.LingShouMgr.GetJobLuaFunc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetJobLuaFunc_System_String_" data-uid="XiaWorld.LingShouMgr.GetJobLuaFunc(System.String)">
+  GetJobLuaFunc(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public XLua.LuaFunction GetJobLuaFunc(string func)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">LuaFunction</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetJobpAction_" data-uid="XiaWorld.LingShouMgr.GetJobpAction*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetJobpAction_System_String_" data-uid="XiaWorld.LingShouMgr.GetJobpAction(System.String)">
+  GetJobpAction(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetJobpAction(string jobp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>jobp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetJustice_" data-uid="XiaWorld.LingShouMgr.GetJustice*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetJustice_XiaWorld_Npc_" data-uid="XiaWorld.LingShouMgr.GetJustice(XiaWorld.Npc)">
+  GetJustice(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetJustice(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetKnowFood_" data-uid="XiaWorld.LingShouMgr.GetKnowFood*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetKnowFood" data-uid="XiaWorld.LingShouMgr.GetKnowFood">
+  GetKnowFood()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetKnowFood()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetLSGSaveK_" data-uid="XiaWorld.LingShouMgr.GetLSGSaveK*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetLSGSaveK_System_String_" data-uid="XiaWorld.LingShouMgr.GetLSGSaveK(System.String)">
+  GetLSGSaveK(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetLSGSaveK(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetLsActionJustice_" data-uid="XiaWorld.LingShouMgr.GetLsActionJustice*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetLsActionJustice_System_String_" data-uid="XiaWorld.LingShouMgr.GetLsActionJustice(System.String)">
+  GetLsActionJustice(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsActionJustice GetLsActionJustice(string action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsActionJustice.html">LsActionJustice</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetLsActionProp_" data-uid="XiaWorld.LingShouMgr.GetLsActionProp*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetLsActionProp_System_String_" data-uid="XiaWorld.LingShouMgr.GetLsActionProp(System.String)">
+  GetLsActionProp(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsJobProperty GetLsActionProp(string jobp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>jobp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsJobProperty.html">LsJobProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetLsCD_" data-uid="XiaWorld.LingShouMgr.GetLsCD*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetLsCD_System_String_" data-uid="XiaWorld.LingShouMgr.GetLsCD(System.String)">
+  GetLsCD(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsCD GetLsCD(string cdName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cdName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsCD.html">LsCD</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetLsData_" data-uid="XiaWorld.LingShouMgr.GetLsData*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetLsData_XiaWorld_Npc_" data-uid="XiaWorld.LingShouMgr.GetLsData(XiaWorld.Npc)">
+  GetLsData(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsData GetLsData(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsData.html">LsData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetLsFoodNutrition_" data-uid="XiaWorld.LingShouMgr.GetLsFoodNutrition*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetLsFoodNutrition_System_String_" data-uid="XiaWorld.LingShouMgr.GetLsFoodNutrition(System.String)">
+  GetLsFoodNutrition(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsFoodNutrition GetLsFoodNutrition(string food)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>food</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsFoodNutrition.html">LsFoodNutrition</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetLsProperty_" data-uid="XiaWorld.LingShouMgr.GetLsProperty*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetLsProperty_System_String_XiaWorld_Npc_" data-uid="XiaWorld.LingShouMgr.GetLsProperty(System.String,XiaWorld.Npc)">
+  GetLsProperty(string, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetLsProperty(string property, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>property</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetLsRaceInfo_" data-uid="XiaWorld.LingShouMgr.GetLsRaceInfo*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetLsRaceInfo_System_String_" data-uid="XiaWorld.LingShouMgr.GetLsRaceInfo(System.String)">
+  GetLsRaceInfo(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsRaceInfo GetLsRaceInfo(string race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsRaceInfo.html">LsRaceInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetPName_" data-uid="XiaWorld.LingShouMgr.GetPName*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetPName_System_String_" data-uid="XiaWorld.LingShouMgr.GetPName(System.String)">
+  GetPName(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string GetPName(string p)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetPNuName_" data-uid="XiaWorld.LingShouMgr.GetPNuName*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetPNuName_System_String_" data-uid="XiaWorld.LingShouMgr.GetPNuName(System.String)">
+  GetPNuName(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string GetPNuName(string p)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetRaceBdTag_" data-uid="XiaWorld.LingShouMgr.GetRaceBdTag*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetRaceBdTag_System_String_" data-uid="XiaWorld.LingShouMgr.GetRaceBdTag(System.String)">
+  GetRaceBdTag(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetRaceBdTag(string race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetRaceLs_" data-uid="XiaWorld.LingShouMgr.GetRaceLs*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetRaceLs_System_String_" data-uid="XiaWorld.LingShouMgr.GetRaceLs(System.String)">
+  GetRaceLs(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc GetRaceLs(string race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetRealJobp_" data-uid="XiaWorld.LingShouMgr.GetRealJobp*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetRealJobp_System_String_" data-uid="XiaWorld.LingShouMgr.GetRealJobp(System.String)">
+  GetRealJobp(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetRealJobp(string jobp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>jobp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetStateInfo_" data-uid="XiaWorld.LingShouMgr.GetStateInfo*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetStateInfo_System_String_" data-uid="XiaWorld.LingShouMgr.GetStateInfo(System.String)">
+  GetStateInfo(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsStateInfo GetStateInfo(string stateName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>stateName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsStateInfo.html">LsStateInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetTalkDef_" data-uid="XiaWorld.LingShouMgr.GetTalkDef*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetTalkDef_System_String_" data-uid="XiaWorld.LingShouMgr.GetTalkDef(System.String)">
+  GetTalkDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsTalkInfo GetTalkDef(string talk)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>talk</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsTalkInfo.html">LsTalkInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetTreeInfo_" data-uid="XiaWorld.LingShouMgr.GetTreeInfo*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetTreeInfo_System_String_" data-uid="XiaWorld.LingShouMgr.GetTreeInfo(System.String)">
+  GetTreeInfo(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LsTreeInfo GetTreeInfo(string treeName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>treeName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LsTreeInfo.html">LsTreeInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_GetTypeFood_" data-uid="XiaWorld.LingShouMgr.GetTypeFood*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_GetTypeFood_System_String_" data-uid="XiaWorld.LingShouMgr.GetTypeFood(System.String)">
+  GetTypeFood(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, List&lt;string&gt;&gt; GetTypeFood(string foodType)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>foodType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_IsNpcNeedCarry_" data-uid="XiaWorld.LingShouMgr.IsNpcNeedCarry*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_IsNpcNeedCarry_XiaWorld_Npc_XiaWorld_Thing_" data-uid="XiaWorld.LingShouMgr.IsNpcNeedCarry(XiaWorld.Npc,XiaWorld.Thing)">
+  IsNpcNeedCarry(Npc, Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsNpcNeedCarry(Npc npc, Thing dest = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>dest</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_Load_" data-uid="XiaWorld.LingShouMgr.Load*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.LingShouMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_LoadSetting_" data-uid="XiaWorld.LingShouMgr.LoadSetting*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_LoadSetting" data-uid="XiaWorld.LingShouMgr.LoadSetting">
+  LoadSetting()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void LoadSetting()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_OnStep_" data-uid="XiaWorld.LingShouMgr.OnStep*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_OnStep_System_Single_" data-uid="XiaWorld.LingShouMgr.OnStep(System.Single)">
+  OnStep(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnStep(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_RebornFromStone_" data-uid="XiaWorld.LingShouMgr.RebornFromStone*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_RebornFromStone_XiaWorld_LsStoneData_" data-uid="XiaWorld.LingShouMgr.RebornFromStone(XiaWorld.LsStoneData)">
+  RebornFromStone(LsStoneData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RebornFromStone(LsStoneData lsStoneData)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lsStoneData</code> <a class="xref" href="XiaWorld.LsStoneData.html">LsStoneData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_RemoveLsNpc_" data-uid="XiaWorld.LingShouMgr.RemoveLsNpc*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_RemoveLsNpc_XiaWorld_Npc_" data-uid="XiaWorld.LingShouMgr.RemoveLsNpc(XiaWorld.Npc)">
+  RemoveLsNpc(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveLsNpc(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_ResetLingShouJustice_" data-uid="XiaWorld.LingShouMgr.ResetLingShouJustice*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_ResetLingShouJustice_XiaWorld_Npc_" data-uid="XiaWorld.LingShouMgr.ResetLingShouJustice(XiaWorld.Npc)">
+  ResetLingShouJustice(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ResetLingShouJustice(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_Save_" data-uid="XiaWorld.LingShouMgr.Save*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.LingShouMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_SetActionWeight_" data-uid="XiaWorld.LingShouMgr.SetActionWeight*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_SetActionWeight_XiaWorld_Npc_System_String_System_Single_" data-uid="XiaWorld.LingShouMgr.SetActionWeight(XiaWorld.Npc,System.String,System.Single)">
+  SetActionWeight(Npc, string, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetActionWeight(Npc npc, string aw, float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>aw</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_SetBuildWorkable_" data-uid="XiaWorld.LingShouMgr.SetBuildWorkable*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_SetBuildWorkable_XiaWorld_BuildingThing_System_Boolean_" data-uid="XiaWorld.LingShouMgr.SetBuildWorkable(XiaWorld.BuildingThing,System.Boolean)">
+  SetBuildWorkable(BuildingThing, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetBuildWorkable(BuildingThing bd, bool workable)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>bd</code> <a class="xref" href="XiaWorld.BuildingThing.html">BuildingThing</a></dt>
+    <dd></dd>
+    <dt><code>workable</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_SetLSGSaveK_" data-uid="XiaWorld.LingShouMgr.SetLSGSaveK*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_SetLSGSaveK_System_String_System_Int32_" data-uid="XiaWorld.LingShouMgr.SetLSGSaveK(System.String,System.Int32)">
+  SetLSGSaveK(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetLSGSaveK(string k, int v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_SetLsToStone_" data-uid="XiaWorld.LingShouMgr.SetLsToStone*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_SetLsToStone_XiaWorld_Npc_System_Boolean_" data-uid="XiaWorld.LingShouMgr.SetLsToStone(XiaWorld.Npc,System.Boolean)">
+  SetLsToStone(Npc, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetLsToStone(Npc npc, bool effect = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>effect</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LingShouMgr_SwitchBornLsStone_" data-uid="XiaWorld.LingShouMgr.SwitchBornLsStone*"></a>
+
+  <h3 id="XiaWorld_LingShouMgr_SwitchBornLsStone_XiaWorld_BuildingThing_" data-uid="XiaWorld.LingShouMgr.SwitchBornLsStone(XiaWorld.BuildingThing)">
+  SwitchBornLsStone(BuildingThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SwitchBornLsStone(BuildingThing bd)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>bd</code> <a class="xref" href="XiaWorld.BuildingThing.html">BuildingThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

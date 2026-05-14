@@ -1,0 +1,1309 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class FightMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class FightMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.Fight.FightMgr">
+
+
+
+  <h1 id="XiaWorld_Fight_FightMgr" data-uid="XiaWorld.Fight.FightMgr" class="text-break">
+Class FightMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a>.<a class="xref" href="XiaWorld.Fight.html">Fight</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class FightMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">FightMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_Fight_FightMgr_FabaoMgr" data-uid="XiaWorld.Fight.FightMgr.FabaoMgr">
+  FabaoMgr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FabaoMgr FabaoMgr</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Fight.FabaoMgr.html">FabaoMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Fight_FightMgr_MissileMgr" data-uid="XiaWorld.Fight.FightMgr.MissileMgr">
+  MissileMgr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MissileMgr MissileMgr</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Fight.MissileMgr.html">MissileMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Fight_FightMgr_SkillTemplate" data-uid="XiaWorld.Fight.FightMgr.SkillTemplate">
+  SkillTemplate
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FightSkilTemplate SkillTemplate</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Fight.FightSkilTemplate.html">FightSkilTemplate</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_Fight_FightMgr_Desc_" data-uid="XiaWorld.Fight.FightMgr.Desc*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_Desc" data-uid="XiaWorld.Fight.FightMgr.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string Desc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_Instance_" data-uid="XiaWorld.Fight.FightMgr.Instance*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_Instance" data-uid="XiaWorld.Fight.FightMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static FightMgr Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Fight.FightMgr.html">FightMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_PreInit_" data-uid="XiaWorld.Fight.FightMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_PreInit" data-uid="XiaWorld.Fight.FightMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_Fight_FightMgr_AddFightBody_" data-uid="XiaWorld.Fight.FightMgr.AddFightBody*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_AddFightBody_XiaWorld_Fight_FightBody_" data-uid="XiaWorld.Fight.FightMgr.AddFightBody(XiaWorld.Fight.FightBody)">
+  AddFightBody(FightBody)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddFightBody(FightBody body)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>body</code> <a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_AfterLoad_" data-uid="XiaWorld.Fight.FightMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_AfterLoad_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.Fight.FightMgr.AfterLoad(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_ChangeCamp_" data-uid="XiaWorld.Fight.FightMgr.ChangeCamp*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_ChangeCamp_XiaWorld_Fight_FightBody_XiaWorld_Fight_g_emFightCamp_" data-uid="XiaWorld.Fight.FightMgr.ChangeCamp(XiaWorld.Fight.FightBody,XiaWorld.Fight.g_emFightCamp)">
+  ChangeCamp(FightBody, g_emFightCamp)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ChangeCamp(FightBody body, g_emFightCamp oldcamp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>body</code> <a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a></dt>
+    <dd></dd>
+    <dt><code>oldcamp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_CheckFightBody_" data-uid="XiaWorld.Fight.FightMgr.CheckFightBody*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_CheckFightBody_XiaWorld_Fight_FightBody_" data-uid="XiaWorld.Fight.FightMgr.CheckFightBody(XiaWorld.Fight.FightBody)">
+  CheckFightBody(FightBody)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckFightBody(FightBody body)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>body</code> <a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_Destroy_" data-uid="XiaWorld.Fight.FightMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_Destroy" data-uid="XiaWorld.Fight.FightMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GeSortFightBody_" data-uid="XiaWorld.Fight.FightMgr.GeSortFightBody*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GeSortFightBody_XiaWorld_Npc_XiaWorld_Fight_g_emFightCamp_XiaWorld_Fight_g_emFightBodyType_System_Func_XiaWorld_Thing_System_Single__XLua_LuaFunction_" data-uid="XiaWorld.Fight.FightMgr.GeSortFightBody(XiaWorld.Npc,XiaWorld.Fight.g_emFightCamp,XiaWorld.Fight.g_emFightBodyType,System.Func{XiaWorld.Thing,System.Single},XLua.LuaFunction)">
+  GeSortFightBody(Npc, g_emFightCamp, g_emFightBodyType, Func&lt;Thing, float&gt;, LuaFunction)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Thing GeSortFightBody(Npc npc, g_emFightCamp camp, g_emFightBodyType type, Func&lt;Thing, float&gt; func = null, XLua.LuaFunction luafunc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+    <dt><code>type</code> <a class="xref" href="XiaWorld.Fight.g_emFightBodyType.html">g_emFightBodyType</a></dt>
+    <dd></dd>
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.Thing.html">Thing</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>luafunc</code> <span class="xref">LuaFunction</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetDamagesPack_" data-uid="XiaWorld.Fight.FightMgr.GetDamagesPack*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetDamagesPack_System_String_" data-uid="XiaWorld.Fight.FightMgr.GetDamagesPack(System.String)">
+  GetDamagesPack(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;NpcDamagePackUnit&gt; GetDamagesPack(string damagetype)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>damagetype</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcDamagePackUnit.html">NpcDamagePackUnit</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetFightBody_" data-uid="XiaWorld.Fight.FightMgr.GetFightBody*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetFightBody_XiaWorld_Npc_XiaWorld_Fight_g_emFightCamp_XiaWorld_Fight_g_emFightBodyType_System_Func_XiaWorld_Thing_System_Boolean__XLua_LuaFunction_" data-uid="XiaWorld.Fight.FightMgr.GetFightBody(XiaWorld.Npc,XiaWorld.Fight.g_emFightCamp,XiaWorld.Fight.g_emFightBodyType,System.Func{XiaWorld.Thing,System.Boolean},XLua.LuaFunction)">
+  GetFightBody(Npc, g_emFightCamp, g_emFightBodyType, Func&lt;Thing, bool&gt;, LuaFunction)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Thing&gt; GetFightBody(Npc npc, g_emFightCamp camp, g_emFightBodyType type, Func&lt;Thing, bool&gt; func = null, XLua.LuaFunction luafunc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+    <dt><code>type</code> <a class="xref" href="XiaWorld.Fight.g_emFightBodyType.html">g_emFightBodyType</a></dt>
+    <dd></dd>
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.Thing.html">Thing</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>luafunc</code> <span class="xref">LuaFunction</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Thing.html">Thing</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetFightBodyByRadius_" data-uid="XiaWorld.Fight.FightMgr.GetFightBodyByRadius*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetFightBodyByRadius_XiaWorld_Fight_g_emFightCamp_Vector3_System_Single_" data-uid="XiaWorld.Fight.FightMgr.GetFightBodyByRadius(XiaWorld.Fight.g_emFightCamp,Vector3,System.Single)">
+  GetFightBodyByRadius(g_emFightCamp, Vector3, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;FightBody&gt; GetFightBodyByRadius(g_emFightCamp camp, Vector3 pos, float r)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+    <dt><code>pos</code> <span class="xref">Vector3</span></dt>
+    <dd></dd>
+    <dt><code>r</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetFightBodyByRadius_" data-uid="XiaWorld.Fight.FightMgr.GetFightBodyByRadius*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetFightBodyByRadius_XiaWorld_Fight_g_emFightCamp_XiaWorld_Fight_g_emFightSkillTargetTeam_Vector3_System_Single_" data-uid="XiaWorld.Fight.FightMgr.GetFightBodyByRadius(XiaWorld.Fight.g_emFightCamp,XiaWorld.Fight.g_emFightSkillTargetTeam,Vector3,System.Single)">
+  GetFightBodyByRadius(g_emFightCamp, g_emFightSkillTargetTeam, Vector3, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;FightBody&gt; GetFightBodyByRadius(g_emFightCamp npccamp, g_emFightSkillTargetTeam targetcamp, Vector3 pos, float r)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npccamp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+    <dt><code>targetcamp</code> <a class="xref" href="XiaWorld.Fight.g_emFightSkillTargetTeam.html">g_emFightSkillTargetTeam</a></dt>
+    <dd></dd>
+    <dt><code>pos</code> <span class="xref">Vector3</span></dt>
+    <dd></dd>
+    <dt><code>r</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetFightBodys_" data-uid="XiaWorld.Fight.FightMgr.GetFightBodys*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetFightBodys_XiaWorld_Fight_g_emFightCamp_" data-uid="XiaWorld.Fight.FightMgr.GetFightBodys(XiaWorld.Fight.g_emFightCamp)">
+  GetFightBodys(g_emFightCamp)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;FightBody&gt; GetFightBodys(g_emFightCamp camp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetFightDamages_Element_" data-uid="XiaWorld.Fight.FightMgr.GetFightDamages_Element*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetFightDamages_Element_XiaWorld_g_emElementKind_" data-uid="XiaWorld.Fight.FightMgr.GetFightDamages_Element(XiaWorld.g_emElementKind)">
+  GetFightDamages_Element(g_emElementKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;NpcDamagePackUnit&gt; GetFightDamages_Element(g_emElementKind kind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emElementKind.html">g_emElementKind</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcDamagePackUnit.html">NpcDamagePackUnit</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetFightDamages_Fabao_" data-uid="XiaWorld.Fight.FightMgr.GetFightDamages_Fabao*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetFightDamages_Fabao" data-uid="XiaWorld.Fight.FightMgr.GetFightDamages_Fabao">
+  GetFightDamages_Fabao()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;NpcDamagePackUnit&gt; GetFightDamages_Fabao()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcDamagePackUnit.html">NpcDamagePackUnit</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetFightDamages_Skill_" data-uid="XiaWorld.Fight.FightMgr.GetFightDamages_Skill*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetFightDamages_Skill" data-uid="XiaWorld.Fight.FightMgr.GetFightDamages_Skill">
+  GetFightDamages_Skill()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;NpcDamagePackUnit&gt; GetFightDamages_Skill()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcDamagePackUnit.html">NpcDamagePackUnit</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetRandomFightBody_" data-uid="XiaWorld.Fight.FightMgr.GetRandomFightBody*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetRandomFightBody_XiaWorld_Npc_XiaWorld_Fight_g_emFightCamp_XiaWorld_Fight_g_emFightBodyType_System_Func_XiaWorld_Thing_System_Boolean__XLua_LuaFunction_" data-uid="XiaWorld.Fight.FightMgr.GetRandomFightBody(XiaWorld.Npc,XiaWorld.Fight.g_emFightCamp,XiaWorld.Fight.g_emFightBodyType,System.Func{XiaWorld.Thing,System.Boolean},XLua.LuaFunction)">
+  GetRandomFightBody(Npc, g_emFightCamp, g_emFightBodyType, Func&lt;Thing, bool&gt;, LuaFunction)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Thing GetRandomFightBody(Npc npc, g_emFightCamp camp, g_emFightBodyType type, Func&lt;Thing, bool&gt; func = null, XLua.LuaFunction luafunc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+    <dt><code>type</code> <a class="xref" href="XiaWorld.Fight.g_emFightBodyType.html">g_emFightBodyType</a></dt>
+    <dd></dd>
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.Thing.html">Thing</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>luafunc</code> <span class="xref">LuaFunction</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetSkillCD_" data-uid="XiaWorld.Fight.FightMgr.GetSkillCD*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetSkillCD_System_String_XiaWorld_Npc_" data-uid="XiaWorld.Fight.FightMgr.GetSkillCD(System.String,XiaWorld.Npc)">
+  GetSkillCD(string, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetSkillCD(string name, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetSkillCD_" data-uid="XiaWorld.Fight.FightMgr.GetSkillCD*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetSkillCD_XiaWorld_Fight_FightSkillDef_XiaWorld_Npc_" data-uid="XiaWorld.Fight.FightMgr.GetSkillCD(XiaWorld.Fight.FightSkillDef,XiaWorld.Npc)">
+  GetSkillCD(FightSkillDef, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetSkillCD(FightSkillDef def, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.Fight.FightSkillDef.html">FightSkillDef</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetSkillCastTime_" data-uid="XiaWorld.Fight.FightMgr.GetSkillCastTime*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetSkillCastTime_System_String_XiaWorld_Npc_" data-uid="XiaWorld.Fight.FightMgr.GetSkillCastTime(System.String,XiaWorld.Npc)">
+  GetSkillCastTime(string, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetSkillCastTime(string name, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetSkillDef_" data-uid="XiaWorld.Fight.FightMgr.GetSkillDef*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetSkillDef_System_String_" data-uid="XiaWorld.Fight.FightMgr.GetSkillDef(System.String)">
+  GetSkillDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FightSkillDef GetSkillDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Fight.FightSkillDef.html">FightSkillDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_GetSkillScript_" data-uid="XiaWorld.Fight.FightMgr.GetSkillScript*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_GetSkillScript_System_String_" data-uid="XiaWorld.Fight.FightMgr.GetSkillScript(System.String)">
+  GetSkillScript(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SkillHelper GetSkillScript(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Fight.SkillHelper.html">SkillHelper</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_Init_" data-uid="XiaWorld.Fight.FightMgr.Init*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_Init" data-uid="XiaWorld.Fight.FightMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_Load_" data-uid="XiaWorld.Fight.FightMgr.Load*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.Fight.FightMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_MeleeDamage_" data-uid="XiaWorld.Fight.FightMgr.MeleeDamage*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_MeleeDamage_XiaWorld_Fight_FightBody_XiaWorld_Npc_XiaWorld_Fight_FightSkillDef_System_Boolean_System_Single_" data-uid="XiaWorld.Fight.FightMgr.MeleeDamage(XiaWorld.Fight.FightBody,XiaWorld.Npc,XiaWorld.Fight.FightSkillDef,System.Boolean,System.Single)">
+  MeleeDamage(FightBody, Npc, FightSkillDef, bool, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>物理伤害</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MeleeDamage(FightBody Target, Npc npc, FightSkillDef skilldef, bool noEffect = false, float addv = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>Target</code> <a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>skilldef</code> <a class="xref" href="XiaWorld.Fight.FightSkillDef.html">FightSkillDef</a></dt>
+    <dd></dd>
+    <dt><code>noEffect</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>addv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_RemoveFightBody_" data-uid="XiaWorld.Fight.FightMgr.RemoveFightBody*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_RemoveFightBody_XiaWorld_Fight_FightBody_" data-uid="XiaWorld.Fight.FightMgr.RemoveFightBody(XiaWorld.Fight.FightBody)">
+  RemoveFightBody(FightBody)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveFightBody(FightBody body)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>body</code> <a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_Save_" data-uid="XiaWorld.Fight.FightMgr.Save*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.Fight.FightMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_SkillDamageApply_" data-uid="XiaWorld.Fight.FightMgr.SkillDamageApply*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_SkillDamageApply_XiaWorld_Fight_FightBody_XiaWorld_Npc_XiaWorld_Fight_FightSkillDef_System_Boolean_System_Single_System_Single_" data-uid="XiaWorld.Fight.FightMgr.SkillDamageApply(XiaWorld.Fight.FightBody,XiaWorld.Npc,XiaWorld.Fight.FightSkillDef,System.Boolean,System.Single,System.Single)">
+  SkillDamageApply(FightBody, Npc, FightSkillDef, bool, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SkillDamageApply(FightBody Target, Npc npc, FightSkillDef skilldef, bool noEffect = false, float addv = 0, float powerk = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>Target</code> <a class="xref" href="XiaWorld.Fight.FightBody.html">FightBody</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>skilldef</code> <a class="xref" href="XiaWorld.Fight.FightSkillDef.html">FightSkillDef</a></dt>
+    <dd></dd>
+    <dt><code>noEffect</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>addv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>powerk</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_FightMgr_Step_" data-uid="XiaWorld.Fight.FightMgr.Step*"></a>
+
+  <h3 id="XiaWorld_Fight_FightMgr_Step_System_Single_" data-uid="XiaWorld.Fight.FightMgr.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

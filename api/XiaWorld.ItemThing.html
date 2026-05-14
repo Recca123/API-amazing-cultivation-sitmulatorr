@@ -1,0 +1,4837 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ItemThing | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ItemThing | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.ItemThing">
+
+
+
+  <h1 id="XiaWorld_ItemThing" data-uid="XiaWorld.ItemThing" class="text-break">
+Class ItemThing  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class ItemThing : Thing, ILockUnit</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_Thing.html">SL_Thing</a>&gt;</div>
+      <div><a class="xref" href="XiaWorld.Thing.html">Thing</a></div>
+      <div><span class="xref">ItemThing</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.ILockUnit.html">ILockUnit</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ToString">Thing.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_map">Thing.map</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_world">Thing.world</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_TagData">Thing.TagData</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ColliderData">Thing.ColliderData</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsDeath">Thing.IsDeath</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_HotKey">Thing.HotKey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ID">Thing.ID</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Count">Thing.Count</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Pos">Thing.Pos</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Key">Thing.Key</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ThingType">Thing.ThingType</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_def">Thing.def</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsValid">Thing.IsValid</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AtG">Thing.AtG</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Dir">Thing.Dir</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Hp">Thing.Hp</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RoofDef">Thing.RoofDef</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_SpaceID">Thing.m_SpaceID</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LastWalkable">Thing.LastWalkable</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_D">Thing.D</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RoofStuff">Thing.RoofStuff</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_BurningPoint">Thing.BurningPoint</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Bag">Thing.Bag</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Author">Thing.Author</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Lock">Thing.Lock</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CMDLock">Thing.CMDLock</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing__LockS">Thing._LockS</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing__CMDLockS">Thing._CMDLockS</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsSelected">Thing.IsSelected</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DynamicLing">Thing.DynamicLing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Camp">Thing.Camp</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FightBody">Thing.FightBody</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ActDisable">Thing.ActDisable</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ActLogicDisable">Thing.ActLogicDisable</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_sDesc">Thing.m_sDesc</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_sMod">Thing.m_sMod</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_sEqMod">Thing.m_sEqMod</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_StoryCMD">Thing.StoryCMD</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Hide">Thing.Hide</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Priority">Thing.Priority</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AccommodateAddv">Thing.AccommodateAddv</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CreateTime">Thing.CreateTime</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_mElementKind">Thing.m_mElementKind</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_NoStackFlag">Thing.NoStackFlag</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FromMod">Thing.FromMod</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_spell">Thing.m_spell</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RentFrom">Thing.RentFrom</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LostFriendPoint">Thing.LostFriendPoint</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LostRelation">Thing.LostRelation</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsRent">Thing.IsRent</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_JGBack">Thing.JGBack</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_rpgIdentity">Thing.rpgIdentity</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GroupHatred">Thing.GroupHatred</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsRPGObject">Thing.IsRPGObject</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_HideHUD">Thing.HideHUD</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DontFire">Thing.DontFire</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_luaclass">Thing.luaclass</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_listStep">Thing.m_listStep</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_sort">Thing.sort</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RpgStepEvent">Thing.RpgStepEvent</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RpgRenderEvent">Thing.RpgRenderEvent</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RpgParam1">Thing.RpgParam1</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RpgParam2">Thing.RpgParam2</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FrameStep">Thing.FrameStep</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CanZhen">Thing.CanZhen</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AtRoom">Thing.AtRoom</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsInAreaLife">Thing.IsInAreaLife</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsThingsDataAdd">Thing.IsThingsDataAdd</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ViewHitPos">Thing.ViewHitPos</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsArt">Thing.IsArt</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsSelectAble">Thing.IsSelectAble</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsSelectByPlayer">Thing.IsSelectByPlayer</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Attenuation">Thing.Attenuation</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Absorption">Thing.Absorption</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Accommodate">Thing.Accommodate</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ForbidLing">Thing.ForbidLing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DestoryNextStep">Thing.DestoryNextStep()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_StopDestoryNextStep">Thing.StopDestoryNextStep()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetHide_System_Boolean_">Thing.SetHide(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsHide">Thing.IsHide</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ShowInfoInHide">Thing.ShowInfoInHide</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetNoStackFlag_System_Int32_">Thing.SetNoStackFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearNoStackFlag_System_Int32_">Thing.ClearNoStackFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckNoStackFlag_System_Int32_">Thing.CheckNoStackFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetRPGIdentity_System_String_System_String_">Thing.SetRPGIdentity(string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SpaceThing">Thing.SpaceThing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LastRenderKey">Thing.LastRenderKey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LightColor">Thing.LightColor</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FrishRender">Thing.FrishRender</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_lisLastObstacle">Thing.m_lisLastObstacle</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_EventOnDestroy">Thing.EventOnDestroy</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_EventOnCountChange">Thing.EventOnCountChange</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SelectObj">Thing.SelectObj</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RecordLingIncrease">Thing.RecordLingIncrease</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LingV">Thing.LingV</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Quality">Thing.Quality</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_fFlammability">Thing.m_fFlammability</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_nBeauty">Thing.m_nBeauty</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_nMaxHp">Thing.m_nMaxHp</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_szName">Thing.m_szName</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_StuffDef">Thing.StuffDef</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_NewStuffDef">Thing.NewStuffDef</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_StuffCount">Thing.StuffCount</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LingOffsetS">Thing.LingOffsetS</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetQuality">Thing.GetQuality()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetActable_System_Boolean_">Thing.SetActable(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetActLogicable_System_Boolean_">Thing.SetActLogicable(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPriority_System_Int32_">Thing.SetPriority(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetName_System_String_">Thing.SetName(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetDesc_System_String_">Thing.SetDesc(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetMod_System_String_">Thing.SetMod(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetEquptMod_System_String_">Thing.SetEquptMod(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Flammability">Thing.Flammability</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Beauty">Thing.Beauty</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_MaxHp">Thing.MaxHp</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_InLight">Thing.InLight</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_InDark">Thing.InDark</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ElementPower">Thing.ElementPower</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsPlayerThing">Thing.IsPlayerThing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsEnemyThing">Thing.IsEnemyThing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsAlly">Thing.IsAlly</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_TempRate">Thing.TempRate</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Rate">Thing.Rate</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RedeceDamage_System_Single_XiaWorld_DamageInfo_System_Single__">Thing.RedeceDamage(float, DamageInfo, ref float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ReduceDamage_System_Single_XiaWorld_Npc_XiaWorld_g_emElementKind_XiaWorld_g_emDamageSource_System_Nullable_Vector3__System_Single_System_String_XiaWorld_Fight_FabaoBase_">Thing.ReduceDamage(float, Npc, g_emElementKind, g_emDamageSource, Vector3?, float, string, FabaoBase)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetAutoDestroy_System_Single_">Thing.SetAutoDestroy(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ReduceDamage_XiaWorld_Fight_FightSkillDef_XiaWorld_Npc_System_Single_System_String_System_Single_System_Single_">Thing.ReduceDamage(FightSkillDef, Npc, float, string, float, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Rot_XiaWorld_g_emThingDir_">Thing.Rot(g_emThingDir)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ChangeBeauty_System_Int32_">Thing.ChangeBeauty(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetCamp_XiaWorld_Fight_g_emFightCamp_">Thing.SetCamp(g_emFightCamp)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnChangeCamp">Thing.OnChangeCamp()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_EnterRoom_XiaWorld_AreaRoom_">Thing.EnterRoom(AreaRoom)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LeaveRoom">Thing.LeaveRoom()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetObstacleKeys">Thing.GetObstacleKeys()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SubCount_System_Int32_">Thing.SubCount(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddHealth_System_Single_XiaWorld_g_emDamageSource_">Thing.AddHealth(float, g_emDamageSource)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckBlockFog">Thing.CheckBlockFog()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckBlockMissile">Thing.CheckBlockMissile()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetLightObstacle_System_Boolean_">Thing.SetLightObstacle(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetFogObstacle_System_Boolean_">Thing.SetFogObstacle(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetMissileObstacle_System_Boolean_">Thing.SetMissileObstacle(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DynamicAddLing_System_Single_">Thing.DynamicAddLing(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddLingCallback">Thing.AddLingCallback</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddLing_System_Single_System_Int32_">Thing.AddLing(float, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RecordAddLingByLingMap_System_Single_System_Int32_">Thing.RecordAddLingByLingMap(float, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetAddLingSpeed">Thing.GetAddLingSpeed()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ChangeCount_System_Int32_System_Boolean_">Thing.ChangeCount(int, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ChangeDef_XiaWorld_ThingDef_">Thing.ChangeDef(ThingDef)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Init_XiaWorld_ThingDef_System_Boolean_">Thing.Init(ThingDef, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetRoomCheckKeys">Thing.GetRoomCheckKeys()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_InitCollider_XiaWorld_ThingColliderData_">Thing.InitCollider(ThingColliderData)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetObstacle">Thing.GetObstacle()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveObstacleGridArea_System_Int32_">Thing.RemoveObstacleGridArea(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearRoomAtObstacle">Thing.ClearRoomAtObstacle()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearThingAtObstacle_XiaWorld_g_emThingType___">Thing.ClearThingAtObstacle(params g_emThingType[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetBaseName">Thing.GetBaseName()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetModPath">Thing.GetModPath()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetEquptMod">Thing.GetEquptMod()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveObstacle">Thing.RemoveObstacle()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetupObstacle">Thing.SetupObstacle()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetElement_System_Boolean_System_Single_">Thing.SetElement(bool, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Destroy_System_Boolean_">Thing.Destroy(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_acttime">Thing.acttime</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Step_System_Single_">Thing.Step(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OverFire">Thing.OverFire()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetWalkAbleTouchGrid_System_Int32_XiaWorld_g_emPathEndMode_System_Boolean_System_Boolean_">Thing.GetWalkAbleTouchGrid(int, g_emPathEndMode, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetWalkAbleTouchGrid_System_Int32_System_Boolean_System_Boolean_System_Boolean_">Thing.GetWalkAbleTouchGrid(int, bool, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetWalkAbleTouchGrid_XiaWorld_Thing_XiaWorld_g_emPathEndMode_System_Boolean_System_Boolean_">Thing.GetWalkAbleTouchGrid(Thing, g_emPathEndMode, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetWalkAbleTouchGrid_XiaWorld_Thing_System_Boolean_System_Boolean_System_Boolean_">Thing.GetWalkAbleTouchGrid(Thing, bool, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddStep_XiaWorld_ThingStep_ThingStepBase_System_Object___">Thing.AddStep(ThingStepBase, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveStep__1">Thing.RemoveStep&lt;T&gt;()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveAllStep">Thing.RemoveAllStep()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetAllStep__1">Thing.GetAllStep&lt;T&gt;()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetStep__1">Thing.GetStep&lt;T&gt;()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FixPosition">Thing.FixPosition()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPostion_Vector3_System_Boolean_">Thing.SetPostion(Vector3, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AfterLoad2">Thing.AfterLoad2()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_runAfterLoad">Thing.runAfterLoad</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AfterLoad">Thing.AfterLoad()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnAfterLoad0_XiaWorld_SaveLoad_SL_Thing_">Thing.OnAfterLoad0(SL_Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnAfterLoad2">Thing.OnAfterLoad2()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPostionOnly_System_Int32_">Thing.SetPostionOnly(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_TeleportNextStep_System_Int32_">Thing.TeleportNextStep(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPostion_System_Int32_System_Boolean_System_Boolean_System_Boolean_System_Boolean_">Thing.SetPostion(int, bool, bool, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_PickUp">Thing.PickUp()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnChangePos">Thing.OnChangePos()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnChangeKey_System_Int32_">Thing.OnChangeKey(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Draw">Thing.Draw()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearDraw">Thing.ClearDraw()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddCommandIfNotExist_System_String_System_Object___">Thing.AddCommandIfNotExist(string, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveCommand_System_String_System_Boolean_">Thing.RemoveCommand(string, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddRPGCommand_XiaWorld_Npc_System_String_System_Object___">Thing.AddRPGCommand(Npc, string, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddCommand_System_String_System_Object___">Thing.AddCommand(string, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckCommand_System_String_System_Boolean_">Thing.CheckCommand(string, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddSimpleActionCommand_System_Single_System_String_System_String_System_String_System_Single_XiaWorld_Command_System_Int32_System_String_System_String_">Thing.AddSimpleActionCommand(float, string, string, string, float, Command, int, string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckCommandSingle_System_String_System_Boolean_">Thing.CheckCommandSingle(string, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckWorkingAfterPutdown">Thing.CheckWorkingAfterPutdown()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DoPreWorking">Thing.DoPreWorking()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CanAddThingMapEffect">Thing.CanAddThingMapEffect()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddThingMapEffect">Thing.AddThingMapEffect()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DoStopWorking">Thing.DoStopWorking()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPropertyByDefAndStuff_XiaWorld_ThingDef_XiaWorld_ThingDef_System_Int32_System_Boolean_">Thing.SetPropertyByDefAndStuff(ThingDef, ThingDef, int, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_InheritDataFromMade_XiaWorld_ThingDef_System_Int32_System_Single_System_Collections_Generic_List_XiaWorld_ItemGroup__System_Single_">Thing.InheritDataFromMade(ThingDef, int, float, List&lt;ItemGroup&gt;, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ShowRoof">Thing.ShowRoof()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Selected_System_Boolean_">Thing.Selected(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnMoved">Thing.OnMoved()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnRot_XiaWorld_g_emThingDir_">Thing.OnRot(g_emThingDir)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnShowRoof_System_Boolean_">Thing.OnShowRoof(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LockSelf">Thing.LockSelf</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Render_System_Single_">Thing.Render(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnAddHp_System_Single_">Thing.OnAddHp(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnEnterRoom_XiaWorld_AreaRoom_">Thing.OnEnterRoom(AreaRoom)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnLeaveRoom">Thing.OnLeaveRoom()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CastOrCleanShadow_System_Boolean_">Thing.CastOrCleanShadow(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnGetSaveData_XiaWorld_SaveLoad_SL_Thing_">Thing.OnGetSaveData(SL_Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnLoadSaveData_XiaWorld_SaveLoad_SL_Thing_">Thing.OnLoadSaveData(SL_Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetSaveData">Thing.GetSaveData()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_tempdata">Thing.tempdata</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LoadSaveData_XiaWorld_SaveLoad_SL_Thing_">Thing.LoadSaveData(SL_Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ReadForSave_ElementKind">Thing.ReadForSave_ElementKind</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ElementSource">Thing.ElementSource</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LightSource">Thing.LightSource</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddExtraEffectSource_XiaWorld_g_emMapEffectKind_System_Single_System_Single_System_Int32_System_Int32_System_Single_System_Boolean_">Thing.AddExtraEffectSource(g_emMapEffectKind, float, float, int, int, float, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetEffectSourceValue_XiaWorld_g_emMapEffectKind_System_Single_">Thing.GetEffectSourceValue(g_emMapEffectKind, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddEffectSource_System_Int32_XiaWorld_g_emMapEffectKind_System_Single_System_Single_System_Int32_System_Int32_System_Single_System_Boolean_">Thing.AddEffectSource(int, g_emMapEffectKind, float, float, int, int, float, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetMapEffectAura_NoElement_System_Boolean_">Thing.SetMapEffectAura_NoElement(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ResetMapEffectAura_XiaWorld_g_emMapEffectKind___">Thing.ResetMapEffectAura(params g_emMapEffectKind[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ResetMapEffectAura_System_Int32_">Thing.ResetMapEffectAura(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetFertility_System_Boolean_">Thing.SetFertility(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetHeat_System_Boolean_">Thing.SetHeat(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetLight_System_Boolean_XiaWorld_LightData_">Thing.SetLight(bool, LightData)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetLing_System_Boolean_">Thing.SetLing(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsInRemote">Thing.IsInRemote</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SpecialFlag">Thing.SpecialFlag</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckSpecialFlag_XiaWorld_g_emNpcSpecailFlag_">Thing.CheckSpecialFlag(g_emNpcSpecailFlag)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckSpecialFlag_System_Int32_">Thing.CheckSpecialFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_HasSpecialFlag_XiaWorld_g_emNpcSpecailFlag_">Thing.HasSpecialFlag(g_emNpcSpecailFlag)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_HasSpecialFlag_System_Int32_">Thing.HasSpecialFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddSpecialFlag_XiaWorld_g_emNpcSpecailFlag_System_Int32_">Thing.AddSpecialFlag(g_emNpcSpecailFlag, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetSpecialFlag_System_Int32_System_Int32_">Thing.SetSpecialFlag(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddSpecialFlag_System_Int32_System_Int32_">Thing.AddSpecialFlag(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetSpecialFlag_XiaWorld_g_emNpcSpecailFlag_System_Int32_">Thing.SetSpecialFlag(g_emNpcSpecailFlag, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SubSpecialFlag_XiaWorld_g_emNpcSpecailFlag_System_Int32_">Thing.SubSpecialFlag(g_emNpcSpecailFlag, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SubSpecialFlag_System_Int32_System_Int32_">Thing.SubSpecialFlag(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveSpecialFlag_System_Int32_">Thing.RemoveSpecialFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveSpecialFlag_XiaWorld_g_emNpcSpecailFlag_">Thing.RemoveSpecialFlag(g_emNpcSpecailFlag)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsForbidFabao">Thing.IsForbidFabao()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsForbidSkill">Thing.IsForbidSkill()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsNoRecovery">Thing.IsNoRecovery()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsNoRecoverLing">Thing.IsNoRecoverLing()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_savebtns">Thing.savebtns</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_nosavebtns">Thing.nosavebtns</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_btns">Thing.btns</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_EventOnDestroy_Lua">Thing.EventOnDestroy_Lua</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetLuaBtnCount">Thing.GetLuaBtnCount()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetLuaBtnData_System_Int32_">Thing.GetLuaBtnData(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddSaveBtnData_System_String_System_String_System_String_System_String_System_String_">Thing.AddSaveBtnData(string, string, string, string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddBtnData_System_String_System_String_System_String_System_String_System_String_">Thing.AddBtnData(string, string, string, string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveBtnData_System_String_">Thing.RemoveBtnData(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearBtnData">Thing.ClearBtnData()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddListenOnDestroy_System_String_XLua_LuaFunction_">Thing.AddListenOnDestroy(string, XLua.LuaFunction)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveListenOnDestroy_System_String_">Thing.RemoveListenOnDestroy(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CallOnDestory_Lua">Thing.CallOnDestory_Lua()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_NoDeathDrop">Thing.NoDeathDrop</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_ItemThing__ctor_" data-uid="XiaWorld.ItemThing.#ctor*"></a>
+
+  <h3 id="XiaWorld_ItemThing__ctor" data-uid="XiaWorld.ItemThing.#ctor">
+  ItemThing()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing__ctor_" data-uid="XiaWorld.ItemThing.#ctor*"></a>
+
+  <h3 id="XiaWorld_ItemThing__ctor_XiaWorld_Map_System_Int32_" data-uid="XiaWorld.ItemThing.#ctor(XiaWorld.Map,System.Int32)">
+  ItemThing(Map, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing(Map _map, int count = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>_map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_ItemThing_Bind2NpcName" data-uid="XiaWorld.ItemThing.Bind2NpcName">
+  Bind2NpcName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Bind2NpcName</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_CapeData" data-uid="XiaWorld.ItemThing.CapeData">
+  CapeData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CapeData CapeData</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CapeData.html">CapeData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_DaoPower" data-uid="XiaWorld.ItemThing.DaoPower">
+  DaoPower
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int DaoPower</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_EquipByWho" data-uid="XiaWorld.ItemThing.EquipByWho">
+  EquipByWho
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>被谁装备</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int EquipByWho</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_EquipVision" data-uid="XiaWorld.ItemThing.EquipVision">
+  EquipVision
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float EquipVision</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_EquptData" data-uid="XiaWorld.ItemThing.EquptData">
+  EquptData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;ItemEquptData&gt; EquptData</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ItemEquptData.html">ItemEquptData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_FengshuiActiveState" data-uid="XiaWorld.ItemThing.FengshuiActiveState">
+  FengshuiActiveState
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int FengshuiActiveState</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_FishScale" data-uid="XiaWorld.ItemThing.FishScale">
+  FishScale
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float FishScale</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_HorseData" data-uid="XiaWorld.ItemThing.HorseData">
+  HorseData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HorseData HorseData</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HorseData.html">HorseData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_InWhoseBag" data-uid="XiaWorld.ItemThing.InWhoseBag">
+  InWhoseBag
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>在谁的包里</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int InWhoseBag</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_InWhoseHand" data-uid="XiaWorld.ItemThing.InWhoseHand">
+  InWhoseHand
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>在谁的手里</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int InWhoseHand</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_IsLockInBag" data-uid="XiaWorld.ItemThing.IsLockInBag">
+  IsLockInBag
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>锁在背包中</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int IsLockInBag</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_IsNormalWeapon" data-uid="XiaWorld.ItemThing.IsNormalWeapon">
+  IsNormalWeapon
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsNormalWeapon</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_ItemCarryDic" data-uid="XiaWorld.ItemThing.ItemCarryDic">
+  ItemCarryDic
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, ItemCarryTime&gt; ItemCarryDic</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.ItemCarryTime.html">ItemCarryTime</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_JHNpcCarryIndex" data-uid="XiaWorld.ItemThing.JHNpcCarryIndex">
+  JHNpcCarryIndex
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int JHNpcCarryIndex</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_LingPower" data-uid="XiaWorld.ItemThing.LingPower">
+  LingPower
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int LingPower</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_RPGLinkNormalItemID" data-uid="XiaWorld.ItemThing.RPGLinkNormalItemID">
+  RPGLinkNormalItemID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RPGLinkNormalItemID</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_RPGSourceItemID" data-uid="XiaWorld.ItemThing.RPGSourceItemID">
+  RPGSourceItemID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RPGSourceItemID</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_SuperPart" data-uid="XiaWorld.ItemThing.SuperPart">
+  SuperPart
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string SuperPart</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_TexPath" data-uid="XiaWorld.ItemThing.TexPath">
+  TexPath
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string TexPath</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_YouPower" data-uid="XiaWorld.ItemThing.YouPower">
+  YouPower
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int YouPower</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_nodropanim" data-uid="XiaWorld.ItemThing.nodropanim">
+  nodropanim
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool nodropanim</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ItemThing_pAnimal" data-uid="XiaWorld.ItemThing.pAnimal">
+  pAnimal
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HumanoidEvolutionMgr.PackAnimal pAnimal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.PackAnimal.html">PackAnimal</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_ItemThing_Actable_" data-uid="XiaWorld.ItemThing.Actable*"></a>
+
+  <h3 id="XiaWorld_ItemThing_Actable" data-uid="XiaWorld.ItemThing.Actable">
+  Actable
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool Actable { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_Add2Warehouse_" data-uid="XiaWorld.ItemThing.Add2Warehouse*"></a>
+
+  <h3 id="XiaWorld_ItemThing_Add2Warehouse" data-uid="XiaWorld.ItemThing.Add2Warehouse">
+  Add2Warehouse
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Add2Warehouse { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_AttackSpeed_" data-uid="XiaWorld.ItemThing.AttackSpeed*"></a>
+
+  <h3 id="XiaWorld_ItemThing_AttackSpeed" data-uid="XiaWorld.ItemThing.AttackSpeed">
+  AttackSpeed
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float AttackSpeed { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_BeFound_" data-uid="XiaWorld.ItemThing.BeFound*"></a>
+
+  <h3 id="XiaWorld_ItemThing_BeFound" data-uid="XiaWorld.ItemThing.BeFound">
+  BeFound
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool BeFound { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_Bind2Npc_" data-uid="XiaWorld.ItemThing.Bind2Npc*"></a>
+
+  <h3 id="XiaWorld_ItemThing_Bind2Npc" data-uid="XiaWorld.ItemThing.Bind2Npc">
+  Bind2Npc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Bind2Npc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_CanStack_" data-uid="XiaWorld.ItemThing.CanStack*"></a>
+
+  <h3 id="XiaWorld_ItemThing_CanStack" data-uid="XiaWorld.ItemThing.CanStack">
+  CanStack
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool CanStack { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_ElementKind_" data-uid="XiaWorld.ItemThing.ElementKind*"></a>
+
+  <h3 id="XiaWorld_ItemThing_ElementKind" data-uid="XiaWorld.ItemThing.ElementKind">
+  ElementKind
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override g_emElementKind ElementKind { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emElementKind.html">g_emElementKind</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_EsotericaID_" data-uid="XiaWorld.ItemThing.EsotericaID*"></a>
+
+  <h3 id="XiaWorld_ItemThing_EsotericaID" data-uid="XiaWorld.ItemThing.EsotericaID">
+  EsotericaID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string EsotericaID { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_FSItemState_" data-uid="XiaWorld.ItemThing.FSItemState*"></a>
+
+  <h3 id="XiaWorld_ItemThing_FSItemState" data-uid="XiaWorld.ItemThing.FSItemState">
+  FSItemState
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>镇物数据类型 0未知 -1无 1有未鉴定 2有已鉴定 3最普通的那一种被创建但是还没赋值的镇物</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int FSItemState { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_Fabao_" data-uid="XiaWorld.ItemThing.Fabao*"></a>
+
+  <h3 id="XiaWorld_ItemThing_Fabao" data-uid="XiaWorld.ItemThing.Fabao">
+  Fabao
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>法宝数据</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FabaoData Fabao { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FabaoData.html">FabaoData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_FabaoAcriveData_" data-uid="XiaWorld.ItemThing.FabaoAcriveData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_FabaoAcriveData" data-uid="XiaWorld.ItemThing.FabaoAcriveData">
+  FabaoAcriveData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FabaoEmbryo FabaoAcriveData { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FabaoEmbryo.html">FabaoEmbryo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_FengshuiActive_" data-uid="XiaWorld.ItemThing.FengshuiActive*"></a>
+
+  <h3 id="XiaWorld_ItemThing_FengshuiActive" data-uid="XiaWorld.ItemThing.FengshuiActive">
+  FengshuiActive
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>风水镇物激活</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool FengshuiActive { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_FengshuiItem_" data-uid="XiaWorld.ItemThing.FengshuiItem*"></a>
+
+  <h3 id="XiaWorld_ItemThing_FengshuiItem" data-uid="XiaWorld.ItemThing.FengshuiItem">
+  FengshuiItem
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FengshuiItemData FengshuiItem { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.FengshuiItemData.html">FengshuiItemData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_FreeCount_" data-uid="XiaWorld.ItemThing.FreeCount*"></a>
+
+  <h3 id="XiaWorld_ItemThing_FreeCount" data-uid="XiaWorld.ItemThing.FreeCount">
+  FreeCount
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int FreeCount { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetFishBaseWeight_" data-uid="XiaWorld.ItemThing.GetFishBaseWeight*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetFishBaseWeight" data-uid="XiaWorld.ItemThing.GetFishBaseWeight">
+  GetFishBaseWeight
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetFishBaseWeight { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GongName_" data-uid="XiaWorld.ItemThing.GongName*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GongName" data-uid="XiaWorld.ItemThing.GongName">
+  GongName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GongName { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_HelianValue_" data-uid="XiaWorld.ItemThing.HelianValue*"></a>
+
+  <h3 id="XiaWorld_ItemThing_HelianValue" data-uid="XiaWorld.ItemThing.HelianValue">
+  HelianValue
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HelianValue HelianValue { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HelianValue.html">HelianValue</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsEditRPGItem_" data-uid="XiaWorld.ItemThing.IsEditRPGItem*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsEditRPGItem" data-uid="XiaWorld.ItemThing.IsEditRPGItem">
+  IsEditRPGItem
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsEditRPGItem { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsEsoterica_" data-uid="XiaWorld.ItemThing.IsEsoterica*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsEsoterica" data-uid="XiaWorld.ItemThing.IsEsoterica">
+  IsEsoterica
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsEsoterica { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsFaBao_" data-uid="XiaWorld.ItemThing.IsFaBao*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsFaBao" data-uid="XiaWorld.ItemThing.IsFaBao">
+  IsFaBao
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsFaBao { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsFabaoEmbryo_" data-uid="XiaWorld.ItemThing.IsFabaoEmbryo*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsFabaoEmbryo" data-uid="XiaWorld.ItemThing.IsFabaoEmbryo">
+  IsFabaoEmbryo
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsFabaoEmbryo { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsFish_" data-uid="XiaWorld.ItemThing.IsFish*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsFish" data-uid="XiaWorld.ItemThing.IsFish">
+  IsFish
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsFish { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsGodFabao_" data-uid="XiaWorld.ItemThing.IsGodFabao*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsGodFabao" data-uid="XiaWorld.ItemThing.IsGodFabao">
+  IsGodFabao
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否为圣物</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsGodFabao { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsHelianitem_" data-uid="XiaWorld.ItemThing.IsHelianitem*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsHelianitem" data-uid="XiaWorld.ItemThing.IsHelianitem">
+  IsHelianitem
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否已经合练</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsHelianitem { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsMiBao_" data-uid="XiaWorld.ItemThing.IsMiBao*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsMiBao" data-uid="XiaWorld.ItemThing.IsMiBao">
+  IsMiBao
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsMiBao { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_IsPreciousFish_" data-uid="XiaWorld.ItemThing.IsPreciousFish*"></a>
+
+  <h3 id="XiaWorld_ItemThing_IsPreciousFish" data-uid="XiaWorld.ItemThing.IsPreciousFish">
+  IsPreciousFish
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsPreciousFish { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_LingShield_" data-uid="XiaWorld.ItemThing.LingShield*"></a>
+
+  <h3 id="XiaWorld_ItemThing_LingShield" data-uid="XiaWorld.ItemThing.LingShield">
+  LingShield
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float LingShield { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_MaxLing_" data-uid="XiaWorld.ItemThing.MaxLing*"></a>
+
+  <h3 id="XiaWorld_ItemThing_MaxLing" data-uid="XiaWorld.ItemThing.MaxLing">
+  MaxLing
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override float MaxLing { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_NeedClick_" data-uid="XiaWorld.ItemThing.NeedClick*"></a>
+
+  <h3 id="XiaWorld_ItemThing_NeedClick" data-uid="XiaWorld.ItemThing.NeedClick">
+  NeedClick
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool NeedClick { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_PackBuilding_" data-uid="XiaWorld.ItemThing.PackBuilding*"></a>
+
+  <h3 id="XiaWorld_ItemThing_PackBuilding" data-uid="XiaWorld.ItemThing.PackBuilding">
+  PackBuilding
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int PackBuilding { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_RotSpeed_" data-uid="XiaWorld.ItemThing.RotSpeed*"></a>
+
+  <h3 id="XiaWorld_ItemThing_RotSpeed" data-uid="XiaWorld.ItemThing.RotSpeed">
+  RotSpeed
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>腐烂速度</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float RotSpeed { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_RotStartDay_" data-uid="XiaWorld.ItemThing.RotStartDay*"></a>
+
+  <h3 id="XiaWorld_ItemThing_RotStartDay" data-uid="XiaWorld.ItemThing.RotStartDay">
+  RotStartDay
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float RotStartDay { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_SArt_" data-uid="XiaWorld.ItemThing.SArt*"></a>
+
+  <h3 id="XiaWorld_ItemThing_SArt" data-uid="XiaWorld.ItemThing.SArt">
+  SArt
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool SArt { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_TaskFlag_" data-uid="XiaWorld.ItemThing.TaskFlag*"></a>
+
+  <h3 id="XiaWorld_ItemThing_TaskFlag" data-uid="XiaWorld.ItemThing.TaskFlag">
+  TaskFlag
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int TaskFlag { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_TempMaxAdd_" data-uid="XiaWorld.ItemThing.TempMaxAdd*"></a>
+
+  <h3 id="XiaWorld_ItemThing_TempMaxAdd" data-uid="XiaWorld.ItemThing.TempMaxAdd">
+  TempMaxAdd
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float TempMaxAdd { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_TempMinAdd_" data-uid="XiaWorld.ItemThing.TempMinAdd*"></a>
+
+  <h3 id="XiaWorld_ItemThing_TempMinAdd" data-uid="XiaWorld.ItemThing.TempMinAdd">
+  TempMinAdd
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float TempMinAdd { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_View_" data-uid="XiaWorld.ItemThing.View*"></a>
+
+  <h3 id="XiaWorld_ItemThing_View" data-uid="XiaWorld.ItemThing.View">
+  View
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemView View { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="ItemView.html">ItemView</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_ViewPos_" data-uid="XiaWorld.ItemThing.ViewPos*"></a>
+
+  <h3 id="XiaWorld_ItemThing_ViewPos" data-uid="XiaWorld.ItemThing.ViewPos">
+  ViewPos
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override Vector3 ViewPos { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_YouAddDaoPower_" data-uid="XiaWorld.ItemThing.YouAddDaoPower*"></a>
+
+  <h3 id="XiaWorld_ItemThing_YouAddDaoPower" data-uid="XiaWorld.ItemThing.YouAddDaoPower">
+  YouAddDaoPower
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int YouAddDaoPower { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_ItemThing_ActiveFabaoEmbryo_" data-uid="XiaWorld.ItemThing.ActiveFabaoEmbryo*"></a>
+
+  <h3 id="XiaWorld_ItemThing_ActiveFabaoEmbryo" data-uid="XiaWorld.ItemThing.ActiveFabaoEmbryo">
+  ActiveFabaoEmbryo()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>激活法宝胚胎</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing ActiveFabaoEmbryo()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_AddEquiptData_" data-uid="XiaWorld.ItemThing.AddEquiptData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_AddEquiptData_System_String_System_Single_System_Single_System_Single_System_Single_XiaWorld_g_emNpcSpecailFlag_System_String_System_Boolean_" data-uid="XiaWorld.ItemThing.AddEquiptData(System.String,System.Single,System.Single,System.Single,System.Single,XiaWorld.g_emNpcSpecailFlag,System.String,System.Boolean)">
+  AddEquiptData(string, float, float, float, float, g_emNpcSpecailFlag, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>为物体增加装备词条</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddEquiptData(string name, float addv, float addp, float baddv = 0, float baddp = 0, g_emNpcSpecailFlag flag = g_emNpcSpecailFlag.None, string modifier = null, bool hide = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>属性名字</p>
+</dd>
+    <dt><code>addv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>加值</p>
+</dd>
+    <dt><code>addp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>乘值</p>
+</dd>
+    <dt><code>baddv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>baddp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>flag</code> <a class="xref" href="XiaWorld.g_emNpcSpecailFlag.html">g_emNpcSpecailFlag</a></dt>
+    <dd><p>特殊标记</p>
+</dd>
+    <dt><code>modifier</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>hide</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_AddEquiptData_" data-uid="XiaWorld.ItemThing.AddEquiptData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_AddEquiptData_XiaWorld_ItemEquptData_" data-uid="XiaWorld.ItemThing.AddEquiptData(XiaWorld.ItemEquptData)">
+  AddEquiptData(ItemEquptData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>为物体增加装备词条</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddEquiptData(ItemEquptData data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.ItemEquptData.html">ItemEquptData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_AddEquiptSkillData_" data-uid="XiaWorld.ItemThing.AddEquiptSkillData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_AddEquiptSkillData_XiaWorld_g_emNpcSkillType_System_Single_System_Single_" data-uid="XiaWorld.ItemThing.AddEquiptSkillData(XiaWorld.g_emNpcSkillType,System.Single,System.Single)">
+  AddEquiptSkillData(g_emNpcSkillType, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddEquiptSkillData(g_emNpcSkillType skill, float level, float levelover = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>skill</code> <a class="xref" href="XiaWorld.g_emNpcSkillType.html">g_emNpcSkillType</a></dt>
+    <dd></dd>
+    <dt><code>level</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>levelover</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_BindItem2Npc_" data-uid="XiaWorld.ItemThing.BindItem2Npc*"></a>
+
+  <h3 id="XiaWorld_ItemThing_BindItem2Npc_XiaWorld_Npc_" data-uid="XiaWorld.ItemThing.BindItem2Npc(XiaWorld.Npc)">
+  BindItem2Npc(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>绑定给NPC</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BindItem2Npc(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_CheckCanUse_" data-uid="XiaWorld.ItemThing.CheckCanUse*"></a>
+
+  <h3 id="XiaWorld_ItemThing_CheckCanUse_XiaWorld_Npc_" data-uid="XiaWorld.ItemThing.CheckCanUse(XiaWorld.Npc)">
+  CheckCanUse(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckCanUse(Npc npc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_CopyFSItemData_" data-uid="XiaWorld.ItemThing.CopyFSItemData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_CopyFSItemData_XiaWorld_ItemThing_" data-uid="XiaWorld.ItemThing.CopyFSItemData(XiaWorld.ItemThing)">
+  CopyFSItemData(ItemThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CopyFSItemData(ItemThing oitem)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>oitem</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_DoDropFromBag_" data-uid="XiaWorld.ItemThing.DoDropFromBag*"></a>
+
+  <h3 id="XiaWorld_ItemThing_DoDropFromBag" data-uid="XiaWorld.ItemThing.DoDropFromBag">
+  DoDropFromBag()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>如果在背包中,扔下自己</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DoDropFromBag()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_DoSoulCrystalLingPowerUp_" data-uid="XiaWorld.ItemThing.DoSoulCrystalLingPowerUp*"></a>
+
+  <h3 id="XiaWorld_ItemThing_DoSoulCrystalLingPowerUp_XiaWorld_ItemThing__System_Single_System_Single_System_Single_" data-uid="XiaWorld.ItemThing.DoSoulCrystalLingPowerUp(XiaWorld.ItemThing@,System.Single,System.Single,System.Single)">
+  DoSoulCrystalLingPowerUp(ref ItemThing, float, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DoSoulCrystalLingPowerUp(ref ItemThing newitem, float badd = 0, float padd = 1, float irate = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>newitem</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+    <dt><code>badd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>padd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>irate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_DoSoulCrystalYouPowerUp_" data-uid="XiaWorld.ItemThing.DoSoulCrystalYouPowerUp*"></a>
+
+  <h3 id="XiaWorld_ItemThing_DoSoulCrystalYouPowerUp_XiaWorld_ItemThing__System_Single_System_Single_System_Int32_System_Single_System_Int32_" data-uid="XiaWorld.ItemThing.DoSoulCrystalYouPowerUp(XiaWorld.ItemThing@,System.Single,System.Single,System.Int32,System.Single,System.Int32)">
+  DoSoulCrystalYouPowerUp(ref ItemThing, float, float, int, float, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DoSoulCrystalYouPowerUp(ref ItemThing newitem, float badd = 0, float irate = 0, int v = 1, float padd = 1, int youType = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>newitem</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+    <dt><code>badd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>irate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>padd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>youType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0，幽淬，1，道淬</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_EatAble_" data-uid="XiaWorld.ItemThing.EatAble*"></a>
+
+  <h3 id="XiaWorld_ItemThing_EatAble" data-uid="XiaWorld.ItemThing.EatAble">
+  EatAble()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool EatAble()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_FixItem_" data-uid="XiaWorld.ItemThing.FixItem*"></a>
+
+  <h3 id="XiaWorld_ItemThing_FixItem" data-uid="XiaWorld.ItemThing.FixItem">
+  FixItem()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FixItem()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_FoundMe_" data-uid="XiaWorld.ItemThing.FoundMe*"></a>
+
+  <h3 id="XiaWorld_ItemThing_FoundMe" data-uid="XiaWorld.ItemThing.FoundMe">
+  FoundMe()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FoundMe()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_FreePackAnimal_" data-uid="XiaWorld.ItemThing.FreePackAnimal*"></a>
+
+  <h3 id="XiaWorld_ItemThing_FreePackAnimal" data-uid="XiaWorld.ItemThing.FreePackAnimal">
+  FreePackAnimal()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FreePackAnimal()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetCapeData_" data-uid="XiaWorld.ItemThing.GetCapeData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetCapeData" data-uid="XiaWorld.ItemThing.GetCapeData">
+  GetCapeData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CapeData GetCapeData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CapeData.html">CapeData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetCarryTime_" data-uid="XiaWorld.ItemThing.GetCarryTime*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetCarryTime_System_Int32_" data-uid="XiaWorld.ItemThing.GetCarryTime(System.Int32)">
+  GetCarryTime(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取携带时间</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetCarryTime(int npcid)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npcid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetDebugLog_" data-uid="XiaWorld.ItemThing.GetDebugLog*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetDebugLog" data-uid="XiaWorld.ItemThing.GetDebugLog">
+  GetDebugLog()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string GetDebugLog()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetDesc_" data-uid="XiaWorld.ItemThing.GetDesc*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetDesc" data-uid="XiaWorld.ItemThing.GetDesc">
+  GetDesc()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string GetDesc()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetEquptColor_" data-uid="XiaWorld.ItemThing.GetEquptColor*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetEquptColor" data-uid="XiaWorld.ItemThing.GetEquptColor">
+  GetEquptColor()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Color? GetEquptColor()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Color</span>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetFengshuiItemDesc_" data-uid="XiaWorld.ItemThing.GetFengshuiItemDesc*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetFengshuiItemDesc" data-uid="XiaWorld.ItemThing.GetFengshuiItemDesc">
+  GetFengshuiItemDesc()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取镇物的介绍</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetFengshuiItemDesc()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetFishScaleStr_" data-uid="XiaWorld.ItemThing.GetFishScaleStr*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetFishScaleStr" data-uid="XiaWorld.ItemThing.GetFishScaleStr">
+  GetFishScaleStr()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetFishScaleStr()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetHorseData_" data-uid="XiaWorld.ItemThing.GetHorseData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetHorseData" data-uid="XiaWorld.ItemThing.GetHorseData">
+  GetHorseData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HorseData GetHorseData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HorseData.html">HorseData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetName_" data-uid="XiaWorld.ItemThing.GetName*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetName" data-uid="XiaWorld.ItemThing.GetName">
+  GetName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string GetName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetNameSuffix_" data-uid="XiaWorld.ItemThing.GetNameSuffix*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetNameSuffix" data-uid="XiaWorld.ItemThing.GetNameSuffix">
+  GetNameSuffix()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string GetNameSuffix()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetQualityEquipValue_" data-uid="XiaWorld.ItemThing.GetQualityEquipValue*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetQualityEquipValue_System_Boolean_" data-uid="XiaWorld.ItemThing.GetQualityEquipValue(System.Boolean)">
+  GetQualityEquipValue(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>品质对装备属性的影响</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetQualityEquipValue(bool oldvision = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>oldvision</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetQualityEquipValue_" data-uid="XiaWorld.ItemThing.GetQualityEquipValue*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetQualityEquipValue_System_Single_" data-uid="XiaWorld.ItemThing.GetQualityEquipValue(System.Single)">
+  GetQualityEquipValue(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetQualityEquipValue(float version)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>version</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetRPGNormalItem_" data-uid="XiaWorld.ItemThing.GetRPGNormalItem*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetRPGNormalItem_XiaWorld_Thing_" data-uid="XiaWorld.ItemThing.GetRPGNormalItem(XiaWorld.Thing)">
+  GetRPGNormalItem(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing GetRPGNormalItem(Thing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_GetRPGSourceItem_" data-uid="XiaWorld.ItemThing.GetRPGSourceItem*"></a>
+
+  <h3 id="XiaWorld_ItemThing_GetRPGSourceItem_XiaWorld_Thing_" data-uid="XiaWorld.ItemThing.GetRPGSourceItem(XiaWorld.Thing)">
+  GetRPGSourceItem(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing GetRPGSourceItem(Thing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_InitEsoterica_" data-uid="XiaWorld.ItemThing.InitEsoterica*"></a>
+
+  <h3 id="XiaWorld_ItemThing_InitEsoterica_XiaWorld_EsotericaData_System_Boolean_" data-uid="XiaWorld.ItemThing.InitEsoterica(XiaWorld.EsotericaData,System.Boolean)">
+  InitEsoterica(EsotericaData, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitEsoterica(EsotericaData e, bool justData = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.EsotericaData.html">EsotericaData</a></dt>
+    <dd></dd>
+    <dt><code>justData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_InitFabao_" data-uid="XiaWorld.ItemThing.InitFabao*"></a>
+
+  <h3 id="XiaWorld_ItemThing_InitFabao_System_Int32_XiaWorld_ThingDef_System_String_System_String_XiaWorld_g_emItemLable_System_Single_System_String_XiaWorld_g_emElementKind_System_Boolean_System_Boolean_System_Single_" data-uid="XiaWorld.ItemThing.InitFabao(System.Int32,XiaWorld.ThingDef,System.String,System.String,XiaWorld.g_emItemLable,System.Single,System.String,XiaWorld.g_emElementKind,System.Boolean,System.Boolean,System.Single)">
+  InitFabao(int, ThingDef, string, string, g_emItemLable, float, string, g_emElementKind, bool, bool, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitFabao(int rate, ThingDef odef, string stuffname, string oname, g_emItemLable kind, float Qualityadd = 0, string mod = null, g_emElementKind elementkind = g_emElementKind.None, bool fabaoEmbryo = false, bool godfabao = false, float fixScale = -1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>rate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>odef</code> <a class="xref" href="XiaWorld.ThingDef.html">ThingDef</a></dt>
+    <dd></dd>
+    <dt><code>stuffname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>oname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emItemLable.html">g_emItemLable</a></dt>
+    <dd></dd>
+    <dt><code>Qualityadd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>mod</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>elementkind</code> <a class="xref" href="XiaWorld.g_emElementKind.html">g_emElementKind</a></dt>
+    <dd></dd>
+    <dt><code>fabaoEmbryo</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>godfabao</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>fixScale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_InitFabao_" data-uid="XiaWorld.ItemThing.InitFabao*"></a>
+
+  <h3 id="XiaWorld_ItemThing_InitFabao_XiaWorld_ItemThing_XiaWorld_g_emItemLable_System_Single_System_Single_System_Single_System_Boolean_System_Boolean_System_Single_" data-uid="XiaWorld.ItemThing.InitFabao(XiaWorld.ItemThing,XiaWorld.g_emItemLable,System.Single,System.Single,System.Single,System.Boolean,System.Boolean,System.Single)">
+  InitFabao(ItemThing, g_emItemLable, float, float, float, bool, bool, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitFabao(ItemThing oitem, g_emItemLable kind, float lingfix = 1, float Qualityadd = 0, float godrate = 1, bool fabaoEmbryo = false, bool godfabao = false, float fixScale = -1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>oitem</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emItemLable.html">g_emItemLable</a></dt>
+    <dd></dd>
+    <dt><code>lingfix</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>Qualityadd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>godrate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>fabaoEmbryo</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>godfabao</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>fixScale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_InitGong_" data-uid="XiaWorld.ItemThing.InitGong*"></a>
+
+  <h3 id="XiaWorld_ItemThing_InitGong_System_String_" data-uid="XiaWorld.ItemThing.InitGong(System.String)">
+  InitGong(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitGong(string GongName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>GongName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_InitHelian_" data-uid="XiaWorld.ItemThing.InitHelian*"></a>
+
+  <h3 id="XiaWorld_ItemThing_InitHelian_XiaWorld_Npc_XiaWorld_FabaoHelianData_System_String_" data-uid="XiaWorld.ItemThing.InitHelian(XiaWorld.Npc,XiaWorld.FabaoHelianData,System.String)">
+  InitHelian(Npc, FabaoHelianData, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitHelian(Npc npc, FabaoHelianData heliandef, string sParam)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>heliandef</code> <a class="xref" href="XiaWorld.FabaoHelianData.html">FabaoHelianData</a></dt>
+    <dd></dd>
+    <dt><code>sParam</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_MakeFengshuiItemData_" data-uid="XiaWorld.ItemThing.MakeFengshuiItemData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_MakeFengshuiItemData" data-uid="XiaWorld.ItemThing.MakeFengshuiItemData">
+  MakeFengshuiItemData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>生成风水镇物数据</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MakeFengshuiItemData()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_MakePackAnimal_" data-uid="XiaWorld.ItemThing.MakePackAnimal*"></a>
+
+  <h3 id="XiaWorld_ItemThing_MakePackAnimal_XiaWorld_TradeAnimal_" data-uid="XiaWorld.ItemThing.MakePackAnimal(XiaWorld.TradeAnimal)">
+  MakePackAnimal(TradeAnimal)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MakePackAnimal(TradeAnimal tradeAnimal)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tradeAnimal</code> <a class="xref" href="XiaWorld.TradeAnimal.html">TradeAnimal</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnAfterLoad_" data-uid="XiaWorld.ItemThing.OnAfterLoad*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnAfterLoad_XiaWorld_SaveLoad_SL_Thing_" data-uid="XiaWorld.ItemThing.OnAfterLoad(XiaWorld.SaveLoad.SL_Thing)">
+  OnAfterLoad(SL_Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnAfterLoad(SL_Thing data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Thing.html">SL_Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnChangeCount_" data-uid="XiaWorld.ItemThing.OnChangeCount*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnChangeCount_System_Int32_" data-uid="XiaWorld.ItemThing.OnChangeCount(System.Int32)">
+  OnChangeCount(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnChangeCount(int add)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnClearDraw_" data-uid="XiaWorld.ItemThing.OnClearDraw*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnClearDraw" data-uid="XiaWorld.ItemThing.OnClearDraw">
+  OnClearDraw()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnClearDraw()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnDeath_" data-uid="XiaWorld.ItemThing.OnDeath*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnDeath_XiaWorld_g_emDamageSource_" data-uid="XiaWorld.ItemThing.OnDeath(XiaWorld.g_emDamageSource)">
+  OnDeath(g_emDamageSource)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnDeath(g_emDamageSource source)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="XiaWorld.g_emDamageSource.html">g_emDamageSource</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnDestroy_" data-uid="XiaWorld.ItemThing.OnDestroy*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnDestroy" data-uid="XiaWorld.ItemThing.OnDestroy">
+  OnDestroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnDestroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnDraw_" data-uid="XiaWorld.ItemThing.OnDraw*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnDraw_System_Boolean_" data-uid="XiaWorld.ItemThing.OnDraw(System.Boolean)">
+  OnDraw(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnDraw(bool frist)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>frist</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnInheritFromStuff_" data-uid="XiaWorld.ItemThing.OnInheritFromStuff*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnInheritFromStuff_XiaWorld_ThingDef_System_Int32_System_Collections_Generic_List_XiaWorld_ItemGroup__System_Boolean_" data-uid="XiaWorld.ItemThing.OnInheritFromStuff(XiaWorld.ThingDef,System.Int32,System.Collections.Generic.List{XiaWorld.ItemGroup},System.Boolean)">
+  OnInheritFromStuff(ThingDef, int, List&lt;ItemGroup&gt;, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnInheritFromStuff(ThingDef stuff, int stuffcount, List&lt;ItemGroup&gt; costitem, bool makeart = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>stuff</code> <a class="xref" href="XiaWorld.ThingDef.html">ThingDef</a></dt>
+    <dd></dd>
+    <dt><code>stuffcount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>costitem</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ItemGroup.html">ItemGroup</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>makeart</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnInit_" data-uid="XiaWorld.ItemThing.OnInit*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnInit_XiaWorld_ThingDef_System_Boolean_" data-uid="XiaWorld.ItemThing.OnInit(XiaWorld.ThingDef,System.Boolean)">
+  OnInit(ThingDef, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnInit(ThingDef def, bool load = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.ThingDef.html">ThingDef</a></dt>
+    <dd></dd>
+    <dt><code>load</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnPickUp_" data-uid="XiaWorld.ItemThing.OnPickUp*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnPickUp" data-uid="XiaWorld.ItemThing.OnPickUp">
+  OnPickUp()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnPickUp()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnPutToGround_" data-uid="XiaWorld.ItemThing.OnPutToGround*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnPutToGround" data-uid="XiaWorld.ItemThing.OnPutToGround">
+  OnPutToGround()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnPutToGround()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnSelected_" data-uid="XiaWorld.ItemThing.OnSelected*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnSelected_System_Boolean_" data-uid="XiaWorld.ItemThing.OnSelected(System.Boolean)">
+  OnSelected(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnSelected(bool select = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>select</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnSetActable_" data-uid="XiaWorld.ItemThing.OnSetActable*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnSetActable_System_Boolean_" data-uid="XiaWorld.ItemThing.OnSetActable(System.Boolean)">
+  OnSetActable(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnSetActable(bool b)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>b</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_OnStep_" data-uid="XiaWorld.ItemThing.OnStep*"></a>
+
+  <h3 id="XiaWorld_ItemThing_OnStep_System_Single_" data-uid="XiaWorld.ItemThing.OnStep(System.Single)">
+  OnStep(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnStep(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_ResetEsotericaName_" data-uid="XiaWorld.ItemThing.ResetEsotericaName*"></a>
+
+  <h3 id="XiaWorld_ItemThing_ResetEsotericaName_System_String_" data-uid="XiaWorld.ItemThing.ResetEsotericaName(System.String)">
+  ResetEsotericaName(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>设置id，特殊情况调用（onbackschool）</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ResetEsotericaName(string esoname)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>esoname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_SetArtData_" data-uid="XiaWorld.ItemThing.SetArtData*"></a>
+
+  <h3 id="XiaWorld_ItemThing_SetArtData_XiaWorld_ArtItemDef_ArtItemData_" data-uid="XiaWorld.ItemThing.SetArtData(XiaWorld.ArtItemDef.ArtItemData)">
+  SetArtData(ArtItemData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetArtData(ArtItemDef.ArtItemData artdata)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>artdata</code> <a class="xref" href="XiaWorld.ArtItemDef.html">ArtItemDef</a>.<a class="xref" href="XiaWorld.ArtItemDef.ArtItemData.html">ArtItemData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_SetCarryTime_" data-uid="XiaWorld.ItemThing.SetCarryTime*"></a>
+
+  <h3 id="XiaWorld_ItemThing_SetCarryTime_System_Int32_System_Single_System_Single_" data-uid="XiaWorld.ItemThing.SetCarryTime(System.Int32,System.Single,System.Single)">
+  SetCarryTime(int, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>设置携带时间</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetCarryTime(int npcid, float normaltime, float closedoortime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npcid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>normaltime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>closedoortime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_SetElementKind_" data-uid="XiaWorld.ItemThing.SetElementKind*"></a>
+
+  <h3 id="XiaWorld_ItemThing_SetElementKind_XiaWorld_g_emElementKind_" data-uid="XiaWorld.ItemThing.SetElementKind(XiaWorld.g_emElementKind)">
+  SetElementKind(g_emElementKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetElementKind(g_emElementKind kind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emElementKind.html">g_emElementKind</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_SetQuality_" data-uid="XiaWorld.ItemThing.SetQuality*"></a>
+
+  <h3 id="XiaWorld_ItemThing_SetQuality_System_Single_" data-uid="XiaWorld.ItemThing.SetQuality(System.Single)">
+  SetQuality(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetQuality(float q)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>q</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_SoulCrystalLingPowerUp_" data-uid="XiaWorld.ItemThing.SoulCrystalLingPowerUp*"></a>
+
+  <h3 id="XiaWorld_ItemThing_SoulCrystalLingPowerUp_System_Single_System_Single_System_Single_" data-uid="XiaWorld.ItemThing.SoulCrystalLingPowerUp(System.Single,System.Single,System.Single)">
+  SoulCrystalLingPowerUp(float, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool SoulCrystalLingPowerUp(float badd = 0, float padd = 1, float irate = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>badd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>padd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>irate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_SoulCrystalYouPowerUp_" data-uid="XiaWorld.ItemThing.SoulCrystalYouPowerUp*"></a>
+
+  <h3 id="XiaWorld_ItemThing_SoulCrystalYouPowerUp_System_Single_System_Single_System_Int32_System_Single_" data-uid="XiaWorld.ItemThing.SoulCrystalYouPowerUp(System.Single,System.Single,System.Int32,System.Single)">
+  SoulCrystalYouPowerUp(float, float, int, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool SoulCrystalYouPowerUp(float badd = 0, float irate = 0, int v = 1, float padd = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>badd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>irate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>padd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_Split_" data-uid="XiaWorld.ItemThing.Split*"></a>
+
+  <h3 id="XiaWorld_ItemThing_Split_System_Int32_System_Boolean_" data-uid="XiaWorld.ItemThing.Split(System.Int32,System.Boolean)">
+  Split(int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing Split(int count, bool changecmd = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>changecmd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ItemThing_UseItem_" data-uid="XiaWorld.ItemThing.UseItem*"></a>
+
+  <h3 id="XiaWorld_ItemThing_UseItem_XiaWorld_Npc_" data-uid="XiaWorld.ItemThing.UseItem(XiaWorld.Npc)">
+  UseItem(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool UseItem(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

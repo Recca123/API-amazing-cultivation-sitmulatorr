@@ -1,0 +1,2285 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class JianghuMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class JianghuMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.JianghuMgr">
+
+
+
+  <h1 id="XiaWorld_JianghuMgr" data-uid="XiaWorld.JianghuMgr" class="text-break">
+Class JianghuMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class JianghuMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">JianghuMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_JianghuMgr_KnowNpcData" data-uid="XiaWorld.JianghuMgr.KnowNpcData">
+  KnowNpcData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, JianghuMgr.JHNpcData&gt; KnowNpcData</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JHNpcData.html">JHNpcData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JianghuMgr_NewStory" data-uid="XiaWorld.JianghuMgr.NewStory">
+  NewStory
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool NewStory</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JianghuMgr_UnLockClues" data-uid="XiaWorld.JianghuMgr.UnLockClues">
+  UnLockClues
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; UnLockClues</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JianghuMgr_UnLockSecrets" data-uid="XiaWorld.JianghuMgr.UnLockSecrets">
+  UnLockSecrets
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;JianghuMgr.JianghuSecretUnlockData&gt; UnLockSecrets</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuSecretUnlockData.html">JianghuSecretUnlockData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JianghuMgr_sSchool2JHNpcs" data-uid="XiaWorld.JianghuMgr.sSchool2JHNpcs">
+  sSchool2JHNpcs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;int, List&lt;string&gt;&gt; sSchool2JHNpcs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_JianghuMgr_Desc_" data-uid="XiaWorld.JianghuMgr.Desc*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_Desc" data-uid="XiaWorld.JianghuMgr.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string Desc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_Instance_" data-uid="XiaWorld.JianghuMgr.Instance*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_Instance" data-uid="XiaWorld.JianghuMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static JianghuMgr Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_PreInit_" data-uid="XiaWorld.JianghuMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_PreInit" data-uid="XiaWorld.JianghuMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_JianghuMgr_AddKnowNpcData_" data-uid="XiaWorld.JianghuMgr.AddKnowNpcData*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_AddKnowNpcData_System_Int32_XiaWorld_g_emJHNpcDataType_System_Single_System_String_" data-uid="XiaWorld.JianghuMgr.AddKnowNpcData(System.Int32,XiaWorld.g_emJHNpcDataType,System.Single,System.String)">
+  AddKnowNpcData(int, g_emJHNpcDataType, float, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddKnowNpcData(int lseed, g_emJHNpcDataType t = g_emJHNpcDataType.None, float f = 0, string p = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+    <dt><code>f</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_CheckNpcInterestOther_" data-uid="XiaWorld.JianghuMgr.CheckNpcInterestOther*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_CheckNpcInterestOther_System_Int32_System_Int32_" data-uid="XiaWorld.JianghuMgr.CheckNpcInterestOther(System.Int32,System.Int32)">
+  CheckNpcInterestOther(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>who对other是否感兴趣</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckNpcInterestOther(int who, int other)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>who</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_CheckNpcKnowOther_" data-uid="XiaWorld.JianghuMgr.CheckNpcKnowOther*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_CheckNpcKnowOther_System_Int32_System_Int32_XiaWorld_g_emJHNpcDataType_" data-uid="XiaWorld.JianghuMgr.CheckNpcKnowOther(System.Int32,System.Int32,XiaWorld.g_emJHNpcDataType)">
+  CheckNpcKnowOther(int, int, g_emJHNpcDataType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>判断是否知道信息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckNpcKnowOther(int who, int other, g_emJHNpcDataType t = g_emJHNpcDataType.None)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>who</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_CheckNpcKnowOtherOnly_" data-uid="XiaWorld.JianghuMgr.CheckNpcKnowOtherOnly*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_CheckNpcKnowOtherOnly_System_Int32_System_Int32_XiaWorld_g_emJHNpcDataType_XiaWorld_g_emJHNpcDataType_" data-uid="XiaWorld.JianghuMgr.CheckNpcKnowOtherOnly(System.Int32,System.Int32,XiaWorld.g_emJHNpcDataType,XiaWorld.g_emJHNpcDataType)">
+  CheckNpcKnowOtherOnly(int, int, g_emJHNpcDataType, g_emJHNpcDataType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>who是否有other的消息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emJHNpcDataType CheckNpcKnowOtherOnly(int who, int other, g_emJHNpcDataType from = g_emJHNpcDataType.Feature, g_emJHNpcDataType to = g_emJHNpcDataType.Secret3)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>who</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>from</code> <a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+    <dt><code>to</code> <a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_CheckRelationEvidence_" data-uid="XiaWorld.JianghuMgr.CheckRelationEvidence*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_CheckRelationEvidence_System_Int32_System_Int32_" data-uid="XiaWorld.JianghuMgr.CheckRelationEvidence(System.Int32,System.Int32)">
+  CheckRelationEvidence(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckRelationEvidence(int Eid, int to)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>Eid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>to</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_CheckSecretTruth_" data-uid="XiaWorld.JianghuMgr.CheckSecretTruth*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_CheckSecretTruth_System_Int32_System_Collections_Generic_List_System_Int32__System_Collections_Generic_List_System_Int32__System_Collections_Generic_List_System_Int32__" data-uid="XiaWorld.JianghuMgr.CheckSecretTruth(System.Int32,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32})">
+  CheckSecretTruth(int, List&lt;int&gt;, List&lt;int&gt;, List&lt;int&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JianghuSecretData.Branch CheckSecretTruth(int id, List&lt;int&gt; Motivation, List&lt;int&gt; Participant, List&lt;int&gt; Evidence)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>Motivation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>Participant</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>Evidence</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuSecretData.html">JianghuSecretData</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuSecretData.Branch.html">Branch</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_Destroy_" data-uid="XiaWorld.JianghuMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_Destroy" data-uid="XiaWorld.JianghuMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_FindNearlBranch_" data-uid="XiaWorld.JianghuMgr.FindNearlBranch*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_FindNearlBranch_System_Int32_System_Collections_Generic_List_System_Int32__" data-uid="XiaWorld.JianghuMgr.FindNearlBranch(System.Int32,System.Collections.Generic.List{System.Int32})">
+  FindNearlBranch(int, List&lt;int&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JianghuSecretData.Branch FindNearlBranch(int id, List&lt;int&gt; Participant)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>Participant</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuSecretData.html">JianghuSecretData</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuSecretData.Branch.html">Branch</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetClueData_" data-uid="XiaWorld.JianghuMgr.GetClueData*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetClueData_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetClueData(System.Int32)">
+  GetClueData(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JianghuClueData GetClueData(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuClueData.html">JianghuClueData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetClueTitle_" data-uid="XiaWorld.JianghuMgr.GetClueTitle*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetClueTitle_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetClueTitle(System.Int32)">
+  GetClueTitle(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetClueTitle(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetClueTypeName_" data-uid="XiaWorld.JianghuMgr.GetClueTypeName*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetClueTypeName_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetClueTypeName(System.Int32)">
+  GetClueTypeName(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetClueTypeName(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetFateBetween_" data-uid="XiaWorld.JianghuMgr.GetFateBetween*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetFateBetween_XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.JianghuMgr.GetFateBetween(XiaWorld.Npc,XiaWorld.Npc)">
+  GetFateBetween(Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>缘分计算</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetFateBetween(Npc npc1, Npc npc2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc1</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>npc2</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetHobby_" data-uid="XiaWorld.JianghuMgr.GetHobby*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetHobby_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetHobby(System.Int32)">
+  GetHobby(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.HobbyData GetHobby(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.HobbyData.html">HobbyData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetJHNpcDataByRandomSeed_" data-uid="XiaWorld.JianghuMgr.GetJHNpcDataByRandomSeed*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetJHNpcDataByRandomSeed_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetJHNpcDataByRandomSeed(System.Int32)">
+  GetJHNpcDataByRandomSeed(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuNpcDef GetJHNpcDataByRandomSeed(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuNpcDef.html">JianghuNpcDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetJHNpcDataBySeed_" data-uid="XiaWorld.JianghuMgr.GetJHNpcDataBySeed*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetJHNpcDataBySeed_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetJHNpcDataBySeed(System.Int32)">
+  GetJHNpcDataBySeed(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuNpcDef GetJHNpcDataBySeed(int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuNpcDef.html">JianghuNpcDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetJHNpcName_" data-uid="XiaWorld.JianghuMgr.GetJHNpcName*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetJHNpcName_System_Int32_System_Boolean_System_Boolean_" data-uid="XiaWorld.JianghuMgr.GetJHNpcName(System.Int32,System.Boolean,System.Boolean)">
+  GetJHNpcName(int, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取江湖NPC名字</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetJHNpcName(int lseed, bool school = false, bool noschooljustname = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>noschooljustname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetJianghuNpcDef_" data-uid="XiaWorld.JianghuMgr.GetJianghuNpcDef*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetJianghuNpcDef_System_String_" data-uid="XiaWorld.JianghuMgr.GetJianghuNpcDef(System.String)">
+  GetJianghuNpcDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuNpcDef GetJianghuNpcDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuNpcDef.html">JianghuNpcDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetKnowNpcData_" data-uid="XiaWorld.JianghuMgr.GetKnowNpcData*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetKnowNpcData_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetKnowNpcData(System.Int32)">
+  GetKnowNpcData(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JHNpcData GetKnowNpcData(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JHNpcData.html">JHNpcData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetKnowNpcDataCount_" data-uid="XiaWorld.JianghuMgr.GetKnowNpcDataCount*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetKnowNpcDataCount_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetKnowNpcDataCount(System.Int32)">
+  GetKnowNpcDataCount(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetKnowNpcDataCount(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetNpc_" data-uid="XiaWorld.JianghuMgr.GetNpc*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetNpc_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetNpc(System.Int32)">
+  GetNpc(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc GetNpc(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetNpc_" data-uid="XiaWorld.JianghuMgr.GetNpc*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetNpc_System_Int32_XiaWorld_g_emGongStageLevel_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetNpc(System.Int32,XiaWorld.g_emGongStageLevel,System.Int32)">
+  GetNpc(int, g_emGongStageLevel, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc GetNpc(int school, g_emGongStageLevel rlevel, int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>rlevel</code> <a class="xref" href="XiaWorld.g_emGongStageLevel.html">g_emGongStageLevel</a></dt>
+    <dd><p>0</p>
+</dd>
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetNpcKnowByOtherMainType_" data-uid="XiaWorld.JianghuMgr.GetNpcKnowByOtherMainType*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetNpcKnowByOtherMainType_System_Int32_System_Int32_XiaWorld_g_emJHNpcDataType_" data-uid="XiaWorld.JianghuMgr.GetNpcKnowByOtherMainType(System.Int32,System.Int32,XiaWorld.g_emJHNpcDataType)">
+  GetNpcKnowByOtherMainType(int, int, g_emJHNpcDataType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emJHNpcDataType GetNpcKnowByOtherMainType(int who, int target, g_emJHNpcDataType type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>who</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>target</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>type</code> <a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetNpcKnowDataDesc_" data-uid="XiaWorld.JianghuMgr.GetNpcKnowDataDesc*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetNpcKnowDataDesc_System_Int32_XiaWorld_g_emJHNpcDataType_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetNpcKnowDataDesc(System.Int32,XiaWorld.g_emJHNpcDataType,System.Int32)">
+  GetNpcKnowDataDesc(int, g_emJHNpcDataType, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetNpcKnowDataDesc(int seed, g_emJHNpcDataType t, int index = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetRandomSchoolNpcLSeeds_" data-uid="XiaWorld.JianghuMgr.GetRandomSchoolNpcLSeeds*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetRandomSchoolNpcLSeeds_System_Int32_System_Int32_XiaWorld_g_emGongStageLevel_XiaWorld_g_emGongStageLevel_System_Func_System_Int32_System_Boolean__System_Int32_System_Boolean_System_Boolean_" data-uid="XiaWorld.JianghuMgr.GetRandomSchoolNpcLSeeds(System.Int32,System.Int32,XiaWorld.g_emGongStageLevel,XiaWorld.g_emGongStageLevel,System.Func{System.Int32,System.Boolean},System.Int32,System.Boolean,System.Boolean)">
+  GetRandomSchoolNpcLSeeds(int, int, g_emGongStageLevel, g_emGongStageLevel, Func&lt;int, bool&gt;, int, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取N个对于门派的未死亡角色的江湖SEED 一定有值</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; GetRandomSchoolNpcLSeeds(int school, int count, g_emGongStageLevel min, g_emGongStageLevel max, Func&lt;int, bool&gt; Con = null, int startindex = 0, bool checkleave = false, bool norandom = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>门派ID 大于500为村庄使用</p>
+</dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>数量</p>
+</dd>
+    <dt><code>min</code> <a class="xref" href="XiaWorld.g_emGongStageLevel.html">g_emGongStageLevel</a></dt>
+    <dd><p>最小境界 god2为大能</p>
+</dd>
+    <dt><code>max</code> <a class="xref" href="XiaWorld.g_emGongStageLevel.html">g_emGongStageLevel</a></dt>
+    <dd><p>最大境界 god2为大能</p>
+</dd>
+    <dt><code>Con</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>startindex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>开始序号，可以用于跳过一定的熟人</p>
+</dd>
+    <dt><code>checkleave</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>检查这个NPC是不是在家，不在家为已经出去了</p>
+</dd>
+    <dt><code>norandom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetRandomTalk_" data-uid="XiaWorld.JianghuMgr.GetRandomTalk*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetRandomTalk_System_Collections_Generic_List_System_String__System_Int32_System_String_" data-uid="XiaWorld.JianghuMgr.GetRandomTalk(System.Collections.Generic.List{System.String},System.Int32,System.String)">
+  GetRandomTalk(List&lt;string&gt;, int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JianghuTalkData GetRandomTalk(List&lt;string&gt; tags, int type = 0, string bannpc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tags</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>bannpc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuTalkData.html">JianghuTalkData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetRandomTalk_" data-uid="XiaWorld.JianghuMgr.GetRandomTalk*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetRandomTalk_System_Collections_Generic_List_System_String__XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.JianghuMgr.GetRandomTalk(System.Collections.Generic.List{System.String},XiaWorld.Npc,XiaWorld.Npc)">
+  GetRandomTalk(List&lt;string&gt;, Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JianghuTalkData GetRandomTalk(List&lt;string&gt; tags, Npc player, Npc target)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tags</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>player</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>target</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuTalkData.html">JianghuTalkData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetRandomTalk_" data-uid="XiaWorld.JianghuMgr.GetRandomTalk*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetRandomTalk_System_String_" data-uid="XiaWorld.JianghuMgr.GetRandomTalk(System.String)">
+  GetRandomTalk(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JianghuTalkData GetRandomTalk(string tag)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuTalkData.html">JianghuTalkData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetRandomTalk_" data-uid="XiaWorld.JianghuMgr.GetRandomTalk*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetRandomTalk_System_String_XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.JianghuMgr.GetRandomTalk(System.String,XiaWorld.Npc,XiaWorld.Npc)">
+  GetRandomTalk(string, Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JianghuTalkData GetRandomTalk(string tag, Npc player, Npc target)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>player</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>target</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuTalkData.html">JianghuTalkData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetSecretData_" data-uid="XiaWorld.JianghuMgr.GetSecretData*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetSecretData_System_Int32_" data-uid="XiaWorld.JianghuMgr.GetSecretData(System.Int32)">
+  GetSecretData(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JianghuMgr.JianghuSecretData GetSecretData(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuSecretData.html">JianghuSecretData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetTalkActionClass_" data-uid="XiaWorld.JianghuMgr.GetTalkActionClass*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetTalkActionClass_System_String_" data-uid="XiaWorld.JianghuMgr.GetTalkActionClass(System.String)">
+  GetTalkActionClass(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GLuaTable GetTalkActionClass(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.GLuaTable.html">GLuaTable</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_GetTalkActionList_" data-uid="XiaWorld.JianghuMgr.GetTalkActionList*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_GetTalkActionList_XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.JianghuMgr.GetTalkActionList(XiaWorld.Npc,XiaWorld.Npc)">
+  GetTalkActionList(Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetTalkActionList(Npc player, Npc target)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>player</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>target</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_Init_" data-uid="XiaWorld.JianghuMgr.Init*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_Init" data-uid="XiaWorld.JianghuMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_IsClueUnLocked_" data-uid="XiaWorld.JianghuMgr.IsClueUnLocked*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_IsClueUnLocked_System_Int32_" data-uid="XiaWorld.JianghuMgr.IsClueUnLocked(System.Int32)">
+  IsClueUnLocked(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsClueUnLocked(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_IsKnowNpc_" data-uid="XiaWorld.JianghuMgr.IsKnowNpc*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_IsKnowNpc_System_Int32_XiaWorld_g_emJHNpcDataType_" data-uid="XiaWorld.JianghuMgr.IsKnowNpc(System.Int32,XiaWorld.g_emJHNpcDataType)">
+  IsKnowNpc(int, g_emJHNpcDataType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsKnowNpc(int lseed, g_emJHNpcDataType t = g_emJHNpcDataType.None)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_IsSecretUnLocked_" data-uid="XiaWorld.JianghuMgr.IsSecretUnLocked*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_IsSecretUnLocked_System_Int32_" data-uid="XiaWorld.JianghuMgr.IsSecretUnLocked(System.Int32)">
+  IsSecretUnLocked(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsSecretUnLocked(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_JHNpcData2LocaltionSeed_" data-uid="XiaWorld.JianghuMgr.JHNpcData2LocaltionSeed*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_JHNpcData2LocaltionSeed_System_Int32_XiaWorld_g_emGongStageLevel_System_Int32_" data-uid="XiaWorld.JianghuMgr.JHNpcData2LocaltionSeed(System.Int32,XiaWorld.g_emGongStageLevel,System.Int32)">
+  JHNpcData2LocaltionSeed(int, g_emGongStageLevel, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>NPC特征转为SEED</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int JHNpcData2LocaltionSeed(int school, g_emGongStageLevel rlevel, int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>rlevel</code> <a class="xref" href="XiaWorld.g_emGongStageLevel.html">g_emGongStageLevel</a></dt>
+    <dd></dd>
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_JHNpcLocaltionSeed2Data_" data-uid="XiaWorld.JianghuMgr.JHNpcLocaltionSeed2Data*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_JHNpcLocaltionSeed2Data_System_Int32_" data-uid="XiaWorld.JianghuMgr.JHNpcLocaltionSeed2Data(System.Int32)">
+  JHNpcLocaltionSeed2Data(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>seed转为NPC特征数据</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static JianghuNpcSeed JHNpcLocaltionSeed2Data(int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JianghuNpcSeed.html">JianghuNpcSeed</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_JHNpcLocaltionSeed2School_" data-uid="XiaWorld.JianghuMgr.JHNpcLocaltionSeed2School*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_JHNpcLocaltionSeed2School_System_Int32_" data-uid="XiaWorld.JianghuMgr.JHNpcLocaltionSeed2School(System.Int32)">
+  JHNpcLocaltionSeed2School(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int JHNpcLocaltionSeed2School(int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_KnowNpcAllData_" data-uid="XiaWorld.JianghuMgr.KnowNpcAllData*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_KnowNpcAllData_System_Int32_System_Boolean_" data-uid="XiaWorld.JianghuMgr.KnowNpcAllData(System.Int32,System.Boolean)">
+  KnowNpcAllData(int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void KnowNpcAllData(int seed, bool msg = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>msg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_KnowNpcAllData_" data-uid="XiaWorld.JianghuMgr.KnowNpcAllData*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_KnowNpcAllData_XiaWorld_Npc_System_Boolean_" data-uid="XiaWorld.JianghuMgr.KnowNpcAllData(XiaWorld.Npc,System.Boolean)">
+  KnowNpcAllData(Npc, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void KnowNpcAllData(Npc npc, bool msg = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>msg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_Load_" data-uid="XiaWorld.JianghuMgr.Load*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.JianghuMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_OnBeginRun_" data-uid="XiaWorld.JianghuMgr.OnBeginRun*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_OnBeginRun" data-uid="XiaWorld.JianghuMgr.OnBeginRun">
+  OnBeginRun()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnBeginRun()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_Save_" data-uid="XiaWorld.JianghuMgr.Save*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.JianghuMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_SecretChange2Branch_" data-uid="XiaWorld.JianghuMgr.SecretChange2Branch*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_SecretChange2Branch_System_Int32_XiaWorld_JianghuMgr_JianghuSecretData_Branch_" data-uid="XiaWorld.JianghuMgr.SecretChange2Branch(System.Int32,XiaWorld.JianghuMgr.JianghuSecretData.Branch)">
+  SecretChange2Branch(int, Branch)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SecretChange2Branch(int id, JianghuMgr.JianghuSecretData.Branch branch)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>branch</code> <a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuSecretData.html">JianghuSecretData</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuSecretData.Branch.html">Branch</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_Step_" data-uid="XiaWorld.JianghuMgr.Step*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_Step_System_Single_" data-uid="XiaWorld.JianghuMgr.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_TalkFinish_" data-uid="XiaWorld.JianghuMgr.TalkFinish*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_TalkFinish_XiaWorld_JianghuMgr_JianghuTalkData_XiaWorld_Npc_XiaWorld_Npc_" data-uid="XiaWorld.JianghuMgr.TalkFinish(XiaWorld.JianghuMgr.JianghuTalkData,XiaWorld.Npc,XiaWorld.Npc)">
+  TalkFinish(JianghuTalkData, Npc, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string TalkFinish(JianghuMgr.JianghuTalkData data, Npc target, Npc player)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.JianghuMgr.html">JianghuMgr</a>.<a class="xref" href="XiaWorld.JianghuMgr.JianghuTalkData.html">JianghuTalkData</a></dt>
+    <dd></dd>
+    <dt><code>target</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>player</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_TalkTagExist_" data-uid="XiaWorld.JianghuMgr.TalkTagExist*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_TalkTagExist_System_String_" data-uid="XiaWorld.JianghuMgr.TalkTagExist(System.String)">
+  TalkTagExist(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool TalkTagExist(string tag)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_UnLockClue_" data-uid="XiaWorld.JianghuMgr.UnLockClue*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_UnLockClue_System_Int32_System_Boolean_" data-uid="XiaWorld.JianghuMgr.UnLockClue(System.Int32,System.Boolean)">
+  UnLockClue(int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnLockClue(int id, bool msg = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>msg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_UnLockJiangHuNpc_" data-uid="XiaWorld.JianghuMgr.UnLockJiangHuNpc*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_UnLockJiangHuNpc_System_String_" data-uid="XiaWorld.JianghuMgr.UnLockJiangHuNpc(System.String)">
+  UnLockJiangHuNpc(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int UnLockJiangHuNpc(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_UnLockNpcDataKnow_" data-uid="XiaWorld.JianghuMgr.UnLockNpcDataKnow*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_UnLockNpcDataKnow_System_Int32_XiaWorld_g_emJHNpcDataType_System_Boolean_" data-uid="XiaWorld.JianghuMgr.UnLockNpcDataKnow(System.Int32,XiaWorld.g_emJHNpcDataType,System.Boolean)">
+  UnLockNpcDataKnow(int, g_emJHNpcDataType, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool UnLockNpcDataKnow(int seed, g_emJHNpcDataType t, bool check = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.g_emJHNpcDataType.html">g_emJHNpcDataType</a></dt>
+    <dd></dd>
+    <dt><code>check</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JianghuMgr_UnlockSecrect_" data-uid="XiaWorld.JianghuMgr.UnlockSecrect*"></a>
+
+  <h3 id="XiaWorld_JianghuMgr_UnlockSecrect_System_Int32_System_Boolean_" data-uid="XiaWorld.JianghuMgr.UnlockSecrect(System.Int32,System.Boolean)">
+  UnlockSecrect(int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnlockSecrect(int id, bool msg = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>msg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

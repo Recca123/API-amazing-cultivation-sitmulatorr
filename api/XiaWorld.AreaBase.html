@@ -1,0 +1,2544 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AreaBase | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AreaBase | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.AreaBase">
+
+
+
+  <h1 id="XiaWorld_AreaBase" data-uid="XiaWorld.AreaBase" class="text-break">
+Class AreaBase  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class AreaBase : SLClassDataAddion&lt;SL_AreaBase&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_AreaBase.html">SL_AreaBase</a>&gt;</div>
+      <div><span class="xref">AreaBase</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.AreaAura.html">AreaAura</a></div>
+      <div><a class="xref" href="XiaWorld.AreaBreeding.html">AreaBreeding</a></div>
+      <div><a class="xref" href="XiaWorld.AreaBuildingWorkSpace.html">AreaBuildingWorkSpace</a></div>
+      <div><a class="xref" href="XiaWorld.AreaFlag.html">AreaFlag</a></div>
+      <div><a class="xref" href="XiaWorld.AreaGuard.html">AreaGuard</a></div>
+      <div><a class="xref" href="XiaWorld.AreaLife.html">AreaLife</a></div>
+      <div><a class="xref" href="XiaWorld.AreaLingPlant.html">AreaLingPlant</a></div>
+      <div><a class="xref" href="XiaWorld.AreaModifier.html">AreaModifier</a></div>
+      <div><a class="xref" href="XiaWorld.AreaPlant.html">AreaPlant</a></div>
+      <div><a class="xref" href="XiaWorld.AreaRoom.html">AreaRoom</a></div>
+      <div><a class="xref" href="XiaWorld.AreaSheild.html">AreaSheild</a></div>
+      <div><a class="xref" href="XiaWorld.AreaStorage.html">AreaStorage</a></div>
+      <div><a class="xref" href="XiaWorld.AreaTang.html">AreaTang</a></div>
+      <div><a class="xref" href="XiaWorld.AreaTrade.html">AreaTrade</a></div>
+      <div><a class="xref" href="XiaWorld.AreaTrap.html">AreaTrap</a></div>
+      <div><a class="xref" href="XiaWorld.AreaWarning.html">AreaWarning</a></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_AreaBase__ctor_" data-uid="XiaWorld.AreaBase.#ctor*"></a>
+
+  <h3 id="XiaWorld_AreaBase__ctor" data-uid="XiaWorld.AreaBase.#ctor">
+  AreaBase()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AreaBase()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase__ctor_" data-uid="XiaWorld.AreaBase.#ctor*"></a>
+
+  <h3 id="XiaWorld_AreaBase__ctor_System_String_" data-uid="XiaWorld.AreaBase.#ctor(System.String)">
+  AreaBase(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AreaBase(string spacename)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>spacename</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_AreaBase_Camp" data-uid="XiaWorld.AreaBase.Camp">
+  Camp
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emFightCamp Camp</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase_EventAddGrid" data-uid="XiaWorld.AreaBase.EventAddGrid">
+  EventAddGrid
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Action&lt;AreaBase, int&gt; EventAddGrid</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-2">Action</a>&lt;<a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase_EventRemoveGrid" data-uid="XiaWorld.AreaBase.EventRemoveGrid">
+  EventRemoveGrid
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Action&lt;AreaBase, int, bool&gt; EventRemoveGrid</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-3">Action</a>&lt;<a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase_HasHUD" data-uid="XiaWorld.AreaBase.HasHUD">
+  HasHUD
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected bool HasHUD</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase_ShowColor" data-uid="XiaWorld.AreaBase.ShowColor">
+  ShowColor
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>显示颜色 随机的</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Color ShowColor</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Color</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase__gridsave" data-uid="XiaWorld.AreaBase._gridsave">
+  _gridsave
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SL_IntList _gridsave</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SaveLoad.SL_IntList.html">SL_IntList</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase_foreaching" data-uid="XiaWorld.AreaBase.foreaching">
+  foreaching
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool foreaching</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase_m_lisFreeSpace" data-uid="XiaWorld.AreaBase.m_lisFreeSpace">
+  m_lisFreeSpace
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SpaceThing&gt; m_lisFreeSpace</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase_m_lisGrids" data-uid="XiaWorld.AreaBase.m_lisGrids">
+  m_lisGrids
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; m_lisGrids</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_AreaBase_m_lisSpace" data-uid="XiaWorld.AreaBase.m_lisSpace">
+  m_lisSpace
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SpaceThing&gt; m_lisSpace</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_AreaBase_Center_" data-uid="XiaWorld.AreaBase.Center*"></a>
+
+  <h3 id="XiaWorld_AreaBase_Center" data-uid="XiaWorld.AreaBase.Center">
+  Center
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 Center { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_ID_" data-uid="XiaWorld.AreaBase.ID*"></a>
+
+  <h3 id="XiaWorld_AreaBase_ID" data-uid="XiaWorld.AreaBase.ID">
+  ID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ID { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_Name_" data-uid="XiaWorld.AreaBase.Name*"></a>
+
+  <h3 id="XiaWorld_AreaBase_Name" data-uid="XiaWorld.AreaBase.Name">
+  Name
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Name { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_NeedUpdate_" data-uid="XiaWorld.AreaBase.NeedUpdate*"></a>
+
+  <h3 id="XiaWorld_AreaBase_NeedUpdate" data-uid="XiaWorld.AreaBase.NeedUpdate">
+  NeedUpdate
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool NeedUpdate { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_SpaceName_" data-uid="XiaWorld.AreaBase.SpaceName*"></a>
+
+  <h3 id="XiaWorld_AreaBase_SpaceName" data-uid="XiaWorld.AreaBase.SpaceName">
+  SpaceName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string SpaceName { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_TiledColor_" data-uid="XiaWorld.AreaBase.TiledColor*"></a>
+
+  <h3 id="XiaWorld_AreaBase_TiledColor" data-uid="XiaWorld.AreaBase.TiledColor">
+  TiledColor
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual Color? TiledColor { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Color</span>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_TiledID_" data-uid="XiaWorld.AreaBase.TiledID*"></a>
+
+  <h3 id="XiaWorld_AreaBase_TiledID" data-uid="XiaWorld.AreaBase.TiledID">
+  TiledID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual int TiledID { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_def_" data-uid="XiaWorld.AreaBase.def*"></a>
+
+  <h3 id="XiaWorld_AreaBase_def" data-uid="XiaWorld.AreaBase.def">
+  def
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AreaTypeDef def { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.AreaTypeDef.html">AreaTypeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_gridShowChange_" data-uid="XiaWorld.AreaBase.gridShowChange*"></a>
+
+  <h3 id="XiaWorld_AreaBase_gridShowChange" data-uid="XiaWorld.AreaBase.gridShowChange">
+  gridShowChange
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool gridShowChange { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_map_" data-uid="XiaWorld.AreaBase.map*"></a>
+
+  <h3 id="XiaWorld_AreaBase_map" data-uid="XiaWorld.AreaBase.map">
+  map
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Map map { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_show_" data-uid="XiaWorld.AreaBase.show*"></a>
+
+  <h3 id="XiaWorld_AreaBase_show" data-uid="XiaWorld.AreaBase.show">
+  show
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool show { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_updateCenter_" data-uid="XiaWorld.AreaBase.updateCenter*"></a>
+
+  <h3 id="XiaWorld_AreaBase_updateCenter" data-uid="XiaWorld.AreaBase.updateCenter">
+  updateCenter
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool updateCenter { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_AreaBase_AddGrid_" data-uid="XiaWorld.AreaBase.AddGrid*"></a>
+
+  <h3 id="XiaWorld_AreaBase_AddGrid_System_Int32_" data-uid="XiaWorld.AreaBase.AddGrid(System.Int32)">
+  AddGrid(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddGrid(int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_AddGrid_" data-uid="XiaWorld.AreaBase.AddGrid*"></a>
+
+  <h3 id="XiaWorld_AreaBase_AddGrid_System_Int32_System_Int32_" data-uid="XiaWorld.AreaBase.AddGrid(System.Int32,System.Int32)">
+  AddGrid(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddGrid(int x, int y)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>x</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>y</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_AfterLoad_" data-uid="XiaWorld.AreaBase.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_AreaBase_AfterLoad" data-uid="XiaWorld.AreaBase.AfterLoad">
+  AfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_AfterLoad2_" data-uid="XiaWorld.AreaBase.AfterLoad2*"></a>
+
+  <h3 id="XiaWorld_AreaBase_AfterLoad2" data-uid="XiaWorld.AreaBase.AfterLoad2">
+  AfterLoad2()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterLoad2()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_AfterRemoveAllGrid_" data-uid="XiaWorld.AreaBase.AfterRemoveAllGrid*"></a>
+
+  <h3 id="XiaWorld_AreaBase_AfterRemoveAllGrid" data-uid="XiaWorld.AreaBase.AfterRemoveAllGrid">
+  AfterRemoveAllGrid()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void AfterRemoveAllGrid()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_BeforeRemoveAllGrid_" data-uid="XiaWorld.AreaBase.BeforeRemoveAllGrid*"></a>
+
+  <h3 id="XiaWorld_AreaBase_BeforeRemoveAllGrid" data-uid="XiaWorld.AreaBase.BeforeRemoveAllGrid">
+  BeforeRemoveAllGrid()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void BeforeRemoveAllGrid()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_ChangeName_" data-uid="XiaWorld.AreaBase.ChangeName*"></a>
+
+  <h3 id="XiaWorld_AreaBase_ChangeName_System_String_" data-uid="XiaWorld.AreaBase.ChangeName(System.String)">
+  ChangeName(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ChangeName(string n)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>n</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_DoForeachAdd_" data-uid="XiaWorld.AreaBase.DoForeachAdd*"></a>
+
+  <h3 id="XiaWorld_AreaBase_DoForeachAdd" data-uid="XiaWorld.AreaBase.DoForeachAdd">
+  DoForeachAdd()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DoForeachAdd()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_FixDef_" data-uid="XiaWorld.AreaBase.FixDef*"></a>
+
+  <h3 id="XiaWorld_AreaBase_FixDef" data-uid="XiaWorld.AreaBase.FixDef">
+  FixDef()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void FixDef()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_GetFreeSpaces_" data-uid="XiaWorld.AreaBase.GetFreeSpaces*"></a>
+
+  <h3 id="XiaWorld_AreaBase_GetFreeSpaces_System_String_" data-uid="XiaWorld.AreaBase.GetFreeSpaces(System.String)">
+  GetFreeSpaces(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SpaceThing&gt; GetFreeSpaces(string def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_GetSaveData_" data-uid="XiaWorld.AreaBase.GetSaveData*"></a>
+
+  <h3 id="XiaWorld_AreaBase_GetSaveData" data-uid="XiaWorld.AreaBase.GetSaveData">
+  GetSaveData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override SL_AreaBase GetSaveData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SaveLoad.SL_AreaBase.html">SL_AreaBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_GridInArea_" data-uid="XiaWorld.AreaBase.GridInArea*"></a>
+
+  <h3 id="XiaWorld_AreaBase_GridInArea_System_Int32_" data-uid="XiaWorld.AreaBase.GridInArea(System.Int32)">
+  GridInArea(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool GridInArea(int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_Init_" data-uid="XiaWorld.AreaBase.Init*"></a>
+
+  <h3 id="XiaWorld_AreaBase_Init_XiaWorld_AreaTypeDef_System_Int32_System_Action_XiaWorld_AreaBase_System_Int32__System_Action_XiaWorld_AreaBase_System_Int32_System_Boolean__" data-uid="XiaWorld.AreaBase.Init(XiaWorld.AreaTypeDef,System.Int32,System.Action{XiaWorld.AreaBase,System.Int32},System.Action{XiaWorld.AreaBase,System.Int32,System.Boolean})">
+  Init(AreaTypeDef, int, Action&lt;AreaBase, int&gt;, Action&lt;AreaBase, int, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Init(AreaTypeDef _def, int id, Action&lt;AreaBase, int&gt; addevent, Action&lt;AreaBase, int, bool&gt; removeevent)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>_def</code> <a class="xref" href="XiaWorld.AreaTypeDef.html">AreaTypeDef</a></dt>
+    <dd></dd>
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>addevent</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-2">Action</a>&lt;<a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>removeevent</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-3">Action</a>&lt;<a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_LoadInit_" data-uid="XiaWorld.AreaBase.LoadInit*"></a>
+
+  <h3 id="XiaWorld_AreaBase_LoadInit_System_Action_XiaWorld_AreaBase_System_Int32__System_Action_XiaWorld_AreaBase_System_Int32_System_Boolean__" data-uid="XiaWorld.AreaBase.LoadInit(System.Action{XiaWorld.AreaBase,System.Int32},System.Action{XiaWorld.AreaBase,System.Int32,System.Boolean})">
+  LoadInit(Action&lt;AreaBase, int&gt;, Action&lt;AreaBase, int, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LoadInit(Action&lt;AreaBase, int&gt; addevent, Action&lt;AreaBase, int, bool&gt; removeevent)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>addevent</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-2">Action</a>&lt;<a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>removeevent</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-3">Action</a>&lt;<a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_LoadSaveData_" data-uid="XiaWorld.AreaBase.LoadSaveData*"></a>
+
+  <h3 id="XiaWorld_AreaBase_LoadSaveData_XiaWorld_SaveLoad_SL_AreaBase_" data-uid="XiaWorld.AreaBase.LoadSaveData(XiaWorld.SaveLoad.SL_AreaBase)">
+  LoadSaveData(SL_AreaBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void LoadSaveData(SL_AreaBase data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_AreaBase.html">SL_AreaBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_MakeCenter_" data-uid="XiaWorld.AreaBase.MakeCenter*"></a>
+
+  <h3 id="XiaWorld_AreaBase_MakeCenter" data-uid="XiaWorld.AreaBase.MakeCenter">
+  MakeCenter()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MakeCenter()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_NpcEnterArea_" data-uid="XiaWorld.AreaBase.NpcEnterArea*"></a>
+
+  <h3 id="XiaWorld_AreaBase_NpcEnterArea_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.AreaBase.NpcEnterArea(XiaWorld.Npc,System.Int32)">
+  NpcEnterArea(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void NpcEnterArea(Npc npc, int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_NpcLeaveArea_" data-uid="XiaWorld.AreaBase.NpcLeaveArea*"></a>
+
+  <h3 id="XiaWorld_AreaBase_NpcLeaveArea_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.AreaBase.NpcLeaveArea(XiaWorld.Npc,System.Int32)">
+  NpcLeaveArea(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void NpcLeaveArea(Npc npc, int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnAddGird_" data-uid="XiaWorld.AreaBase.OnAddGird*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnAddGird_System_Int32_" data-uid="XiaWorld.AreaBase.OnAddGird(System.Int32)">
+  OnAddGird(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnAddGird(int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnAfterLoad_" data-uid="XiaWorld.AreaBase.OnAfterLoad*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnAfterLoad" data-uid="XiaWorld.AreaBase.OnAfterLoad">
+  OnAfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnAfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnAfterLoad2_" data-uid="XiaWorld.AreaBase.OnAfterLoad2*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnAfterLoad2" data-uid="XiaWorld.AreaBase.OnAfterLoad2">
+  OnAfterLoad2()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnAfterLoad2()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnBuildingEnter_" data-uid="XiaWorld.AreaBase.OnBuildingEnter*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnBuildingEnter_System_Int32_XiaWorld_BuildingThing_" data-uid="XiaWorld.AreaBase.OnBuildingEnter(System.Int32,XiaWorld.BuildingThing)">
+  OnBuildingEnter(int, BuildingThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnBuildingEnter(int key, BuildingThing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.BuildingThing.html">BuildingThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnBuildingLeave_" data-uid="XiaWorld.AreaBase.OnBuildingLeave*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnBuildingLeave_System_Int32_XiaWorld_BuildingThing_" data-uid="XiaWorld.AreaBase.OnBuildingLeave(System.Int32,XiaWorld.BuildingThing)">
+  OnBuildingLeave(int, BuildingThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnBuildingLeave(int key, BuildingThing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.BuildingThing.html">BuildingThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnInit_" data-uid="XiaWorld.AreaBase.OnInit*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnInit_XiaWorld_AreaTypeDef_" data-uid="XiaWorld.AreaBase.OnInit(XiaWorld.AreaTypeDef)">
+  OnInit(AreaTypeDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnInit(AreaTypeDef def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.AreaTypeDef.html">AreaTypeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnItemEnter_" data-uid="XiaWorld.AreaBase.OnItemEnter*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnItemEnter_System_Int32_XiaWorld_ItemThing_" data-uid="XiaWorld.AreaBase.OnItemEnter(System.Int32,XiaWorld.ItemThing)">
+  OnItemEnter(int, ItemThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnItemEnter(int key, ItemThing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnItemLeave_" data-uid="XiaWorld.AreaBase.OnItemLeave*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnItemLeave_System_Int32_XiaWorld_ItemThing_" data-uid="XiaWorld.AreaBase.OnItemLeave(System.Int32,XiaWorld.ItemThing)">
+  OnItemLeave(int, ItemThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnItemLeave(int key, ItemThing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnNpcEnter_" data-uid="XiaWorld.AreaBase.OnNpcEnter*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnNpcEnter_System_Int32_XiaWorld_Npc_" data-uid="XiaWorld.AreaBase.OnNpcEnter(System.Int32,XiaWorld.Npc)">
+  OnNpcEnter(int, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnNpcEnter(int key, Npc thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnNpcEnterArea_" data-uid="XiaWorld.AreaBase.OnNpcEnterArea*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnNpcEnterArea_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.AreaBase.OnNpcEnterArea(XiaWorld.Npc,System.Int32)">
+  OnNpcEnterArea(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnNpcEnterArea(Npc npc, int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnNpcLeave_" data-uid="XiaWorld.AreaBase.OnNpcLeave*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnNpcLeave_System_Int32_XiaWorld_Npc_" data-uid="XiaWorld.AreaBase.OnNpcLeave(System.Int32,XiaWorld.Npc)">
+  OnNpcLeave(int, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnNpcLeave(int key, Npc thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnNpcLeaveArea_" data-uid="XiaWorld.AreaBase.OnNpcLeaveArea*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnNpcLeaveArea_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.AreaBase.OnNpcLeaveArea(XiaWorld.Npc,System.Int32)">
+  OnNpcLeaveArea(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnNpcLeaveArea(Npc npc, int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnPlantEnter_" data-uid="XiaWorld.AreaBase.OnPlantEnter*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnPlantEnter_System_Int32_XiaWorld_PlantThing_" data-uid="XiaWorld.AreaBase.OnPlantEnter(System.Int32,XiaWorld.PlantThing)">
+  OnPlantEnter(int, PlantThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnPlantEnter(int key, PlantThing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.PlantThing.html">PlantThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnPlantLeave_" data-uid="XiaWorld.AreaBase.OnPlantLeave*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnPlantLeave_System_Int32_XiaWorld_PlantThing_" data-uid="XiaWorld.AreaBase.OnPlantLeave(System.Int32,XiaWorld.PlantThing)">
+  OnPlantLeave(int, PlantThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnPlantLeave(int key, PlantThing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.PlantThing.html">PlantThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnRemove_" data-uid="XiaWorld.AreaBase.OnRemove*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnRemove" data-uid="XiaWorld.AreaBase.OnRemove">
+  OnRemove()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void OnRemove()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnRemoveGird_" data-uid="XiaWorld.AreaBase.OnRemoveGird*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnRemoveGird_System_Int32_" data-uid="XiaWorld.AreaBase.OnRemoveGird(System.Int32)">
+  OnRemoveGird(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnRemoveGird(int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnThingEnter_" data-uid="XiaWorld.AreaBase.OnThingEnter*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnThingEnter_System_Int32_XiaWorld_Thing_" data-uid="XiaWorld.AreaBase.OnThingEnter(System.Int32,XiaWorld.Thing)">
+  OnThingEnter(int, Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnThingEnter(int key, Thing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_OnThingLeave_" data-uid="XiaWorld.AreaBase.OnThingLeave*"></a>
+
+  <h3 id="XiaWorld_AreaBase_OnThingLeave_System_Int32_XiaWorld_Thing_" data-uid="XiaWorld.AreaBase.OnThingLeave(System.Int32,XiaWorld.Thing)">
+  OnThingLeave(int, Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnThingLeave(int key, Thing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_RandomGrid_" data-uid="XiaWorld.AreaBase.RandomGrid*"></a>
+
+  <h3 id="XiaWorld_AreaBase_RandomGrid" data-uid="XiaWorld.AreaBase.RandomGrid">
+  RandomGrid()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RandomGrid()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_RandomGridWableAble_" data-uid="XiaWorld.AreaBase.RandomGridWableAble*"></a>
+
+  <h3 id="XiaWorld_AreaBase_RandomGridWableAble_XiaWorld_Npc_" data-uid="XiaWorld.AreaBase.RandomGridWableAble(XiaWorld.Npc)">
+  RandomGridWableAble(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RandomGridWableAble(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_RemoveAllGrid_" data-uid="XiaWorld.AreaBase.RemoveAllGrid*"></a>
+
+  <h3 id="XiaWorld_AreaBase_RemoveAllGrid" data-uid="XiaWorld.AreaBase.RemoveAllGrid">
+  RemoveAllGrid()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveAllGrid()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_RemoveGrid_" data-uid="XiaWorld.AreaBase.RemoveGrid*"></a>
+
+  <h3 id="XiaWorld_AreaBase_RemoveGrid_System_Int32_" data-uid="XiaWorld.AreaBase.RemoveGrid(System.Int32)">
+  RemoveGrid(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveGrid(int key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_RemoveGrid_" data-uid="XiaWorld.AreaBase.RemoveGrid*"></a>
+
+  <h3 id="XiaWorld_AreaBase_RemoveGrid_XiaWorld_SpaceThing_" data-uid="XiaWorld.AreaBase.RemoveGrid(XiaWorld.SpaceThing)">
+  RemoveGrid(SpaceThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveGrid(SpaceThing spacething)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>spacething</code> <a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_Show_" data-uid="XiaWorld.AreaBase.Show*"></a>
+
+  <h3 id="XiaWorld_AreaBase_Show_System_Boolean_System_Boolean_" data-uid="XiaWorld.AreaBase.Show(System.Boolean,System.Boolean)">
+  Show(bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void Show(bool show, bool clean = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>show</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>clean</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_Show_" data-uid="XiaWorld.AreaBase.Show*"></a>
+
+  <h3 id="XiaWorld_AreaBase_Show_System_Boolean_System_Boolean_XiaWorld_g_emTileMapType_" data-uid="XiaWorld.AreaBase.Show(System.Boolean,System.Boolean,XiaWorld.g_emTileMapType)">
+  Show(bool, bool, g_emTileMapType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void Show(bool show, bool clean, g_emTileMapType tileMapType)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>show</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>clean</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>tileMapType</code> <a class="xref" href="XiaWorld.g_emTileMapType.html">g_emTileMapType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_SpaceFree_" data-uid="XiaWorld.AreaBase.SpaceFree*"></a>
+
+  <h3 id="XiaWorld_AreaBase_SpaceFree_XiaWorld_SpaceThing_" data-uid="XiaWorld.AreaBase.SpaceFree(XiaWorld.SpaceThing)">
+  SpaceFree(SpaceThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SpaceFree(SpaceThing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_SpaceFull_" data-uid="XiaWorld.AreaBase.SpaceFull*"></a>
+
+  <h3 id="XiaWorld_AreaBase_SpaceFull_XiaWorld_SpaceThing_" data-uid="XiaWorld.AreaBase.SpaceFull(XiaWorld.SpaceThing)">
+  SpaceFull(SpaceThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SpaceFull(SpaceThing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_SpaceLockChange_" data-uid="XiaWorld.AreaBase.SpaceLockChange*"></a>
+
+  <h3 id="XiaWorld_AreaBase_SpaceLockChange_XiaWorld_SpaceThing_System_String_System_String_" data-uid="XiaWorld.AreaBase.SpaceLockChange(XiaWorld.SpaceThing,System.String,System.String)">
+  SpaceLockChange(SpaceThing, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SpaceLockChange(SpaceThing t, string prev, string now)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a></dt>
+    <dd></dd>
+    <dt><code>prev</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>now</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_SpaceStep_" data-uid="XiaWorld.AreaBase.SpaceStep*"></a>
+
+  <h3 id="XiaWorld_AreaBase_SpaceStep_System_Single_XiaWorld_SpaceThing_" data-uid="XiaWorld.AreaBase.SpaceStep(System.Single,XiaWorld.SpaceThing)">
+  SpaceStep(float, SpaceThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void SpaceStep(float dt, SpaceThing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_Step_" data-uid="XiaWorld.AreaBase.Step*"></a>
+
+  <h3 id="XiaWorld_AreaBase_Step_System_Single_" data-uid="XiaWorld.AreaBase.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_ThingEnter_" data-uid="XiaWorld.AreaBase.ThingEnter*"></a>
+
+  <h3 id="XiaWorld_AreaBase_ThingEnter_System_Int32_XiaWorld_Thing_" data-uid="XiaWorld.AreaBase.ThingEnter(System.Int32,XiaWorld.Thing)">
+  ThingEnter(int, Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ThingEnter(int key, Thing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase_ThingLeave_" data-uid="XiaWorld.AreaBase.ThingLeave*"></a>
+
+  <h3 id="XiaWorld_AreaBase_ThingLeave_System_Int32_XiaWorld_Thing_" data-uid="XiaWorld.AreaBase.ThingLeave(System.Int32,XiaWorld.Thing)">
+  ThingLeave(int, Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ThingLeave(int key, Thing thing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase__AddToFree_" data-uid="XiaWorld.AreaBase._AddToFree*"></a>
+
+  <h3 id="XiaWorld_AreaBase__AddToFree_XiaWorld_SpaceThing_" data-uid="XiaWorld.AreaBase._AddToFree(XiaWorld.SpaceThing)">
+  _AddToFree(SpaceThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected void _AddToFree(SpaceThing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_AreaBase__RemoveFromFree_" data-uid="XiaWorld.AreaBase._RemoveFromFree*"></a>
+
+  <h3 id="XiaWorld_AreaBase__RemoveFromFree_XiaWorld_SpaceThing_" data-uid="XiaWorld.AreaBase._RemoveFromFree(XiaWorld.SpaceThing)">
+  _RemoveFromFree(SpaceThing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected void _RemoveFromFree(SpaceThing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.SpaceThing.html">SpaceThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

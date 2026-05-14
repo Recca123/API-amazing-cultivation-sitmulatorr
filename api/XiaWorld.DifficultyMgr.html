@@ -1,0 +1,1726 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class DifficultyMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class DifficultyMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.DifficultyMgr">
+
+
+
+  <h1 id="XiaWorld_DifficultyMgr" data-uid="XiaWorld.DifficultyMgr" class="text-break">
+Class DifficultyMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class DifficultyMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">DifficultyMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_DifficultyMgr_DEBUG_ACHIEVEMENT" data-uid="XiaWorld.DifficultyMgr.DEBUG_ACHIEVEMENT">
+  DEBUG_ACHIEVEMENT
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const bool DEBUG_ACHIEVEMENT = false</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_DifficultyMgr_IAchievement" data-uid="XiaWorld.DifficultyMgr.IAchievement">
+  IAchievement
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static DefLoaderT&lt;ImmortalAchievementDefs, ImmortalAchievementDef, string&gt; IAchievement</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.ImmortalAchievementDefs.html">ImmortalAchievementDefs</a>, <a class="xref" href="XiaWorld.ImmortalAchievementDef.html">ImmortalAchievementDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_DifficultyMgr_IConstraints" data-uid="XiaWorld.DifficultyMgr.IConstraints">
+  IConstraints
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static DefLoaderT&lt;ImmortalConstraintDefs, ImmortalConstraintDef, string&gt; IConstraints</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.ImmortalConstraintDefs.html">ImmortalConstraintDefs</a>, <a class="xref" href="XiaWorld.ImmortalConstraintDef.html">ImmortalConstraintDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_DifficultyMgr_ILevel" data-uid="XiaWorld.DifficultyMgr.ILevel">
+  ILevel
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static DefLoaderT&lt;ImmortalLevelDefs, ImmortalLevelDef, string&gt; ILevel</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.ImmortalLevelDefs.html">ImmortalLevelDefs</a>, <a class="xref" href="XiaWorld.ImmortalLevelDef.html">ImmortalLevelDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_DifficultyMgr_ImmortalConstraintC" data-uid="XiaWorld.DifficultyMgr.ImmortalConstraintC">
+  ImmortalConstraintC
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static List&lt;string&gt; ImmortalConstraintC</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_DifficultyMgr_Instance" data-uid="XiaWorld.DifficultyMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static DifficultyMgr Instance</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.DifficultyMgr.html">DifficultyMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_DifficultyMgr_ConstraintLevel_" data-uid="XiaWorld.DifficultyMgr.ConstraintLevel*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_ConstraintLevel" data-uid="XiaWorld.DifficultyMgr.ConstraintLevel">
+  ConstraintLevel
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string ConstraintLevel { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_ConstraintLevelDisplayName_" data-uid="XiaWorld.DifficultyMgr.ConstraintLevelDisplayName*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_ConstraintLevelDisplayName" data-uid="XiaWorld.DifficultyMgr.ConstraintLevelDisplayName">
+  ConstraintLevelDisplayName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string ConstraintLevelDisplayName { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_ConstraintRate_" data-uid="XiaWorld.DifficultyMgr.ConstraintRate*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_ConstraintRate" data-uid="XiaWorld.DifficultyMgr.ConstraintRate">
+  ConstraintRate
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int ConstraintRate { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_Desc_" data-uid="XiaWorld.DifficultyMgr.Desc*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_Desc" data-uid="XiaWorld.DifficultyMgr.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string Desc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_PreInit_" data-uid="XiaWorld.DifficultyMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_PreInit" data-uid="XiaWorld.DifficultyMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_DifficultyMgr_AddBornYsDie_" data-uid="XiaWorld.DifficultyMgr.AddBornYsDie*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_AddBornYsDie" data-uid="XiaWorld.DifficultyMgr.AddBornYsDie">
+  AddBornYsDie()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddBornYsDie()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_AddBuild_" data-uid="XiaWorld.DifficultyMgr.AddBuild*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_AddBuild_System_String_" data-uid="XiaWorld.DifficultyMgr.AddBuild(System.String)">
+  AddBuild(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddBuild(string build)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>build</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_AddEnemyKill_" data-uid="XiaWorld.DifficultyMgr.AddEnemyKill*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_AddEnemyKill_System_String_" data-uid="XiaWorld.DifficultyMgr.AddEnemyKill(System.String)">
+  AddEnemyKill(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddEnemyKill(string enemyType)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>enemyType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_AfterLoad_" data-uid="XiaWorld.DifficultyMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_AfterLoad_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.DifficultyMgr.AfterLoad(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_AllSubmission_" data-uid="XiaWorld.DifficultyMgr.AllSubmission*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_AllSubmission" data-uid="XiaWorld.DifficultyMgr.AllSubmission">
+  AllSubmission()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AllSubmission()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_BornNpcDie_" data-uid="XiaWorld.DifficultyMgr.BornNpcDie*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_BornNpcDie" data-uid="XiaWorld.DifficultyMgr.BornNpcDie">
+  BornNpcDie()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BornNpcDie()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_BrokenNeck_" data-uid="XiaWorld.DifficultyMgr.BrokenNeck*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_BrokenNeck_System_Int32_" data-uid="XiaWorld.DifficultyMgr.BrokenNeck(System.Int32)">
+  BrokenNeck(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BrokenNeck(int l)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>l</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_CheckDay_" data-uid="XiaWorld.DifficultyMgr.CheckDay*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_CheckDay_System_Int32_" data-uid="XiaWorld.DifficultyMgr.CheckDay(System.Int32)">
+  CheckDay(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckDay(int day)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>day</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_CheckYear_" data-uid="XiaWorld.DifficultyMgr.CheckYear*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_CheckYear_System_Int32_" data-uid="XiaWorld.DifficultyMgr.CheckYear(System.Int32)">
+  CheckYear(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckYear(int year)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>year</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_Destroy_" data-uid="XiaWorld.DifficultyMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_Destroy" data-uid="XiaWorld.DifficultyMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_EliteEnemyKillByLingShou_" data-uid="XiaWorld.DifficultyMgr.EliteEnemyKillByLingShou*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_EliteEnemyKillByLingShou_System_Int32_" data-uid="XiaWorld.DifficultyMgr.EliteEnemyKillByLingShou(System.Int32)">
+  EliteEnemyKillByLingShou(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void EliteEnemyKillByLingShou(int nPowerLevel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nPowerLevel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_FengDie_" data-uid="XiaWorld.DifficultyMgr.FengDie*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_FengDie" data-uid="XiaWorld.DifficultyMgr.FengDie">
+  FengDie()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FengDie()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_FinishMainTask_" data-uid="XiaWorld.DifficultyMgr.FinishMainTask*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_FinishMainTask_System_Int32_" data-uid="XiaWorld.DifficultyMgr.FinishMainTask(System.Int32)">
+  FinishMainTask(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FinishMainTask(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_FlyGod_" data-uid="XiaWorld.DifficultyMgr.FlyGod*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_FlyGod" data-uid="XiaWorld.DifficultyMgr.FlyGod">
+  FlyGod()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FlyGod()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_GetConstraintAchievement4Single_" data-uid="XiaWorld.DifficultyMgr.GetConstraintAchievement4Single*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_GetConstraintAchievement4Single_System_String_" data-uid="XiaWorld.DifficultyMgr.GetConstraintAchievement4Single(System.String)">
+  GetConstraintAchievement4Single(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static List&lt;string&gt; GetConstraintAchievement4Single(string v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_GetDifficultyValue_" data-uid="XiaWorld.DifficultyMgr.GetDifficultyValue*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_GetDifficultyValue_System_String_XiaWorld_DifficultyMgr_DifficultyPack_System_Int32_" data-uid="XiaWorld.DifficultyMgr.GetDifficultyValue(System.String,XiaWorld.DifficultyMgr.DifficultyPack,System.Int32)">
+  GetDifficultyValue(string, DifficultyPack, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetDifficultyValue(string name, DifficultyMgr.DifficultyPack pack, int index = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>pack</code> <a class="xref" href="XiaWorld.DifficultyMgr.html">DifficultyMgr</a>.<a class="xref" href="XiaWorld.DifficultyMgr.DifficultyPack.html">DifficultyPack</a></dt>
+    <dd></dd>
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_GetFitImmortalLevel_" data-uid="XiaWorld.DifficultyMgr.GetFitImmortalLevel*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_GetFitImmortalLevel_System_Int32_" data-uid="XiaWorld.DifficultyMgr.GetFitImmortalLevel(System.Int32)">
+  GetFitImmortalLevel(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string GetFitImmortalLevel(int point)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>point</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_GetLabelDef_" data-uid="XiaWorld.DifficultyMgr.GetLabelDef*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_GetLabelDef_System_String_" data-uid="XiaWorld.DifficultyMgr.GetLabelDef(System.String)">
+  GetLabelDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DifficultyLabelDef GetLabelDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.DifficultyLabelDef.html">DifficultyLabelDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_GetMaxImmortalLevelPoint_" data-uid="XiaWorld.DifficultyMgr.GetMaxImmortalLevelPoint*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_GetMaxImmortalLevelPoint" data-uid="XiaWorld.DifficultyMgr.GetMaxImmortalLevelPoint">
+  GetMaxImmortalLevelPoint()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int GetMaxImmortalLevelPoint()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_Init_" data-uid="XiaWorld.DifficultyMgr.Init*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_Init" data-uid="XiaWorld.DifficultyMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_IsConstraintActive_" data-uid="XiaWorld.DifficultyMgr.IsConstraintActive*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_IsConstraintActive_System_String_" data-uid="XiaWorld.DifficultyMgr.IsConstraintActive(System.String)">
+  IsConstraintActive(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsConstraintActive(string constraint)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>constraint</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_IsConstraintActive_" data-uid="XiaWorld.DifficultyMgr.IsConstraintActive*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_IsConstraintActive_XiaWorld_ImmortalConstraintDef_System_Func_System_String_System_Boolean__" data-uid="XiaWorld.DifficultyMgr.IsConstraintActive(XiaWorld.ImmortalConstraintDef,System.Func{System.String,System.Boolean})">
+  IsConstraintActive(ImmortalConstraintDef, Func&lt;string, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsConstraintActive(ImmortalConstraintDef def, Func&lt;string, bool&gt; func = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.ImmortalConstraintDef.html">ImmortalConstraintDef</a></dt>
+    <dd></dd>
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_Load_" data-uid="XiaWorld.DifficultyMgr.Load*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.DifficultyMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_LongDie_" data-uid="XiaWorld.DifficultyMgr.LongDie*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_LongDie" data-uid="XiaWorld.DifficultyMgr.LongDie">
+  LongDie()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LongDie()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_MakeDriver_" data-uid="XiaWorld.DifficultyMgr.MakeDriver*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_MakeDriver_XiaWorld_DifficultyMgr_DifficultyPack_" data-uid="XiaWorld.DifficultyMgr.MakeDriver(XiaWorld.DifficultyMgr.DifficultyPack)">
+  MakeDriver(DifficultyPack)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public EventDriverDef MakeDriver(DifficultyMgr.DifficultyPack pack)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pack</code> <a class="xref" href="XiaWorld.DifficultyMgr.html">DifficultyMgr</a>.<a class="xref" href="XiaWorld.DifficultyMgr.DifficultyPack.html">DifficultyPack</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.EventDriverDef.html">EventDriverDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_OnBeginRun_" data-uid="XiaWorld.DifficultyMgr.OnBeginRun*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_OnBeginRun" data-uid="XiaWorld.DifficultyMgr.OnBeginRun">
+  OnBeginRun()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnBeginRun()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_RemovePBiemeDamage_" data-uid="XiaWorld.DifficultyMgr.RemovePBiemeDamage*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_RemovePBiemeDamage_System_String_" data-uid="XiaWorld.DifficultyMgr.RemovePBiemeDamage(System.String)">
+  RemovePBiemeDamage(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemovePBiemeDamage(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_RemoveRuntimePFlag_" data-uid="XiaWorld.DifficultyMgr.RemoveRuntimePFlag*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_RemoveRuntimePFlag_System_String_" data-uid="XiaWorld.DifficultyMgr.RemoveRuntimePFlag(System.String)">
+  RemoveRuntimePFlag(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveRuntimePFlag(string pflag)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pflag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_Save_" data-uid="XiaWorld.DifficultyMgr.Save*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.DifficultyMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_SetDragonHoleStay_" data-uid="XiaWorld.DifficultyMgr.SetDragonHoleStay*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_SetDragonHoleStay_System_Single_" data-uid="XiaWorld.DifficultyMgr.SetDragonHoleStay(System.Single)">
+  SetDragonHoleStay(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetDragonHoleStay(float sec)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sec</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_SetEnemyNeedKill_" data-uid="XiaWorld.DifficultyMgr.SetEnemyNeedKill*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_SetEnemyNeedKill_System_String_System_Int32_" data-uid="XiaWorld.DifficultyMgr.SetEnemyNeedKill(System.String,System.Int32)">
+  SetEnemyNeedKill(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetEnemyNeedKill(string enemyType, int c)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>enemyType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>c</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_SetMinFiveBase_" data-uid="XiaWorld.DifficultyMgr.SetMinFiveBase*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_SetMinFiveBase_System_Single_" data-uid="XiaWorld.DifficultyMgr.SetMinFiveBase(System.Single)">
+  SetMinFiveBase(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetMinFiveBase(float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_SetOutsMinLevel_" data-uid="XiaWorld.DifficultyMgr.SetOutsMinLevel*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_SetOutsMinLevel_System_Int32_" data-uid="XiaWorld.DifficultyMgr.SetOutsMinLevel(System.Int32)">
+  SetOutsMinLevel(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetOutsMinLevel(int lv)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_SetRuntimeVar_" data-uid="XiaWorld.DifficultyMgr.SetRuntimeVar*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_SetRuntimeVar_XiaWorld_RuntimeVar_" data-uid="XiaWorld.DifficultyMgr.SetRuntimeVar(XiaWorld.RuntimeVar)">
+  SetRuntimeVar(RuntimeVar)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetRuntimeVar(RuntimeVar v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="XiaWorld.RuntimeVar.html">RuntimeVar</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_SetSchoolBuy_" data-uid="XiaWorld.DifficultyMgr.SetSchoolBuy*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_SetSchoolBuy_System_Int32_" data-uid="XiaWorld.DifficultyMgr.SetSchoolBuy(System.Int32)">
+  SetSchoolBuy(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetSchoolBuy(int rate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>rate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_SetWalkerBuy_" data-uid="XiaWorld.DifficultyMgr.SetWalkerBuy*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_SetWalkerBuy_System_Int32_" data-uid="XiaWorld.DifficultyMgr.SetWalkerBuy(System.Int32)">
+  SetWalkerBuy(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetWalkerBuy(int rate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>rate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_UpSchoolLevel_" data-uid="XiaWorld.DifficultyMgr.UpSchoolLevel*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_UpSchoolLevel" data-uid="XiaWorld.DifficultyMgr.UpSchoolLevel">
+  UpSchoolLevel()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpSchoolLevel()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_UpdateLeaderFavour_" data-uid="XiaWorld.DifficultyMgr.UpdateLeaderFavour*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_UpdateLeaderFavour" data-uid="XiaWorld.DifficultyMgr.UpdateLeaderFavour">
+  UpdateLeaderFavour()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateLeaderFavour()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_UpdateLeaderFavour_" data-uid="XiaWorld.DifficultyMgr.UpdateLeaderFavour*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_UpdateLeaderFavour_System_Int32_" data-uid="XiaWorld.DifficultyMgr.UpdateLeaderFavour(System.Int32)">
+  UpdateLeaderFavour(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateLeaderFavour(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_DifficultyMgr_ZLDie_" data-uid="XiaWorld.DifficultyMgr.ZLDie*"></a>
+
+  <h3 id="XiaWorld_DifficultyMgr_ZLDie" data-uid="XiaWorld.DifficultyMgr.ZLDie">
+  ZLDie()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ZLDie()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,1721 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class SpaceThing | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class SpaceThing | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.SpaceThing">
+
+
+
+  <h1 id="XiaWorld_SpaceThing" data-uid="XiaWorld.SpaceThing" class="text-break">
+Class SpaceThing  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class SpaceThing : Thing, ILockUnit</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_Thing.html">SL_Thing</a>&gt;</div>
+      <div><a class="xref" href="XiaWorld.Thing.html">Thing</a></div>
+      <div><span class="xref">SpaceThing</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.ILockUnit.html">ILockUnit</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ToString">Thing.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_map">Thing.map</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_world">Thing.world</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_TagData">Thing.TagData</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ColliderData">Thing.ColliderData</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsDeath">Thing.IsDeath</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_HotKey">Thing.HotKey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ID">Thing.ID</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Count">Thing.Count</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Pos">Thing.Pos</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Key">Thing.Key</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ThingType">Thing.ThingType</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_def">Thing.def</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsValid">Thing.IsValid</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AtG">Thing.AtG</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Dir">Thing.Dir</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Hp">Thing.Hp</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RoofDef">Thing.RoofDef</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_SpaceID">Thing.m_SpaceID</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LastWalkable">Thing.LastWalkable</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_D">Thing.D</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RoofStuff">Thing.RoofStuff</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_BurningPoint">Thing.BurningPoint</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Bag">Thing.Bag</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Author">Thing.Author</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Lock">Thing.Lock</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CMDLock">Thing.CMDLock</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing__LockS">Thing._LockS</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing__CMDLockS">Thing._CMDLockS</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsSelected">Thing.IsSelected</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DynamicLing">Thing.DynamicLing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Camp">Thing.Camp</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FightBody">Thing.FightBody</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ActDisable">Thing.ActDisable</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ActLogicDisable">Thing.ActLogicDisable</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_sDesc">Thing.m_sDesc</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_sMod">Thing.m_sMod</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_sEqMod">Thing.m_sEqMod</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_StoryCMD">Thing.StoryCMD</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Hide">Thing.Hide</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Priority">Thing.Priority</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AccommodateAddv">Thing.AccommodateAddv</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CreateTime">Thing.CreateTime</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_mElementKind">Thing.m_mElementKind</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_NoStackFlag">Thing.NoStackFlag</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FromMod">Thing.FromMod</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_spell">Thing.m_spell</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RentFrom">Thing.RentFrom</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LostFriendPoint">Thing.LostFriendPoint</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LostRelation">Thing.LostRelation</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsRent">Thing.IsRent</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_JGBack">Thing.JGBack</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_rpgIdentity">Thing.rpgIdentity</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GroupHatred">Thing.GroupHatred</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsRPGObject">Thing.IsRPGObject</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_HideHUD">Thing.HideHUD</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CanStack">Thing.CanStack</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DontFire">Thing.DontFire</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_luaclass">Thing.luaclass</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_listStep">Thing.m_listStep</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_sort">Thing.sort</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RpgStepEvent">Thing.RpgStepEvent</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RpgRenderEvent">Thing.RpgRenderEvent</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RpgParam1">Thing.RpgParam1</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RpgParam2">Thing.RpgParam2</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FrameStep">Thing.FrameStep</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CanZhen">Thing.CanZhen</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Actable">Thing.Actable</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AtRoom">Thing.AtRoom</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsInAreaLife">Thing.IsInAreaLife</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsThingsDataAdd">Thing.IsThingsDataAdd</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ViewPos">Thing.ViewPos</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ViewHitPos">Thing.ViewHitPos</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsArt">Thing.IsArt</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsSelectAble">Thing.IsSelectAble</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsSelectByPlayer">Thing.IsSelectByPlayer</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Attenuation">Thing.Attenuation</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Absorption">Thing.Absorption</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Accommodate">Thing.Accommodate</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ForbidLing">Thing.ForbidLing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DestoryNextStep">Thing.DestoryNextStep()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_StopDestoryNextStep">Thing.StopDestoryNextStep()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetHide_System_Boolean_">Thing.SetHide(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsHide">Thing.IsHide</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ShowInfoInHide">Thing.ShowInfoInHide</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetNoStackFlag_System_Int32_">Thing.SetNoStackFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearNoStackFlag_System_Int32_">Thing.ClearNoStackFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckNoStackFlag_System_Int32_">Thing.CheckNoStackFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetRPGIdentity_System_String_System_String_">Thing.SetRPGIdentity(string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SpaceThing">Thing.SpaceThing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LastRenderKey">Thing.LastRenderKey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LightColor">Thing.LightColor</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FrishRender">Thing.FrishRender</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_lisLastObstacle">Thing.m_lisLastObstacle</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_EventOnDestroy">Thing.EventOnDestroy</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_EventOnCountChange">Thing.EventOnCountChange</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SelectObj">Thing.SelectObj</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RecordLingIncrease">Thing.RecordLingIncrease</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LingV">Thing.LingV</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Quality">Thing.Quality</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_fFlammability">Thing.m_fFlammability</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_nBeauty">Thing.m_nBeauty</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_nMaxHp">Thing.m_nMaxHp</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_m_szName">Thing.m_szName</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_StuffDef">Thing.StuffDef</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_NewStuffDef">Thing.NewStuffDef</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_StuffCount">Thing.StuffCount</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LingOffsetS">Thing.LingOffsetS</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetQuality">Thing.GetQuality()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetActable_System_Boolean_">Thing.SetActable(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetActLogicable_System_Boolean_">Thing.SetActLogicable(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPriority_System_Int32_">Thing.SetPriority(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnSetActable_System_Boolean_">Thing.OnSetActable(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetName_System_String_">Thing.SetName(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetDesc_System_String_">Thing.SetDesc(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetMod_System_String_">Thing.SetMod(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetEquptMod_System_String_">Thing.SetEquptMod(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Flammability">Thing.Flammability</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Beauty">Thing.Beauty</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_MaxHp">Thing.MaxHp</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_InLight">Thing.InLight</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_InDark">Thing.InDark</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_MaxLing">Thing.MaxLing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ElementPower">Thing.ElementPower</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsPlayerThing">Thing.IsPlayerThing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsEnemyThing">Thing.IsEnemyThing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsAlly">Thing.IsAlly</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_TempRate">Thing.TempRate</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Rate">Thing.Rate</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RedeceDamage_System_Single_XiaWorld_DamageInfo_System_Single__">Thing.RedeceDamage(float, DamageInfo, ref float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ReduceDamage_System_Single_XiaWorld_Npc_XiaWorld_g_emElementKind_XiaWorld_g_emDamageSource_System_Nullable_Vector3__System_Single_System_String_XiaWorld_Fight_FabaoBase_">Thing.ReduceDamage(float, Npc, g_emElementKind, g_emDamageSource, Vector3?, float, string, FabaoBase)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetAutoDestroy_System_Single_">Thing.SetAutoDestroy(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ReduceDamage_XiaWorld_Fight_FightSkillDef_XiaWorld_Npc_System_Single_System_String_System_Single_System_Single_">Thing.ReduceDamage(FightSkillDef, Npc, float, string, float, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Rot_XiaWorld_g_emThingDir_">Thing.Rot(g_emThingDir)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ChangeBeauty_System_Int32_">Thing.ChangeBeauty(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetCamp_XiaWorld_Fight_g_emFightCamp_">Thing.SetCamp(g_emFightCamp)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnChangeCamp">Thing.OnChangeCamp()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetElementKind_XiaWorld_g_emElementKind_">Thing.SetElementKind(g_emElementKind)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ElementKind">Thing.ElementKind</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_EnterRoom_XiaWorld_AreaRoom_">Thing.EnterRoom(AreaRoom)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LeaveRoom">Thing.LeaveRoom()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetObstacleKeys">Thing.GetObstacleKeys()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SubCount_System_Int32_">Thing.SubCount(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddHealth_System_Single_XiaWorld_g_emDamageSource_">Thing.AddHealth(float, g_emDamageSource)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckBlockFog">Thing.CheckBlockFog()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckBlockMissile">Thing.CheckBlockMissile()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnDeath_XiaWorld_g_emDamageSource_">Thing.OnDeath(g_emDamageSource)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetLightObstacle_System_Boolean_">Thing.SetLightObstacle(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetFogObstacle_System_Boolean_">Thing.SetFogObstacle(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetMissileObstacle_System_Boolean_">Thing.SetMissileObstacle(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DynamicAddLing_System_Single_">Thing.DynamicAddLing(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddLingCallback">Thing.AddLingCallback</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddLing_System_Single_System_Int32_">Thing.AddLing(float, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RecordAddLingByLingMap_System_Single_System_Int32_">Thing.RecordAddLingByLingMap(float, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetAddLingSpeed">Thing.GetAddLingSpeed()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ChangeCount_System_Int32_System_Boolean_">Thing.ChangeCount(int, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnChangeCount_System_Int32_">Thing.OnChangeCount(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ChangeDef_XiaWorld_ThingDef_">Thing.ChangeDef(ThingDef)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Init_XiaWorld_ThingDef_System_Boolean_">Thing.Init(ThingDef, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetRoomCheckKeys">Thing.GetRoomCheckKeys()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_InitCollider_XiaWorld_ThingColliderData_">Thing.InitCollider(ThingColliderData)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetObstacle">Thing.GetObstacle()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveObstacleGridArea_System_Int32_">Thing.RemoveObstacleGridArea(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearRoomAtObstacle">Thing.ClearRoomAtObstacle()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearThingAtObstacle_XiaWorld_g_emThingType___">Thing.ClearThingAtObstacle(params g_emThingType[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetName">Thing.GetName()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetBaseName">Thing.GetBaseName()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetNameSuffix">Thing.GetNameSuffix()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetDesc">Thing.GetDesc()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetModPath">Thing.GetModPath()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetEquptMod">Thing.GetEquptMod()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveObstacle">Thing.RemoveObstacle()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetupObstacle">Thing.SetupObstacle()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetElement_System_Boolean_System_Single_">Thing.SetElement(bool, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Destroy_System_Boolean_">Thing.Destroy(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_acttime">Thing.acttime</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Step_System_Single_">Thing.Step(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OverFire">Thing.OverFire()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetWalkAbleTouchGrid_System_Int32_XiaWorld_g_emPathEndMode_System_Boolean_System_Boolean_">Thing.GetWalkAbleTouchGrid(int, g_emPathEndMode, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetWalkAbleTouchGrid_System_Int32_System_Boolean_System_Boolean_System_Boolean_">Thing.GetWalkAbleTouchGrid(int, bool, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetWalkAbleTouchGrid_XiaWorld_Thing_XiaWorld_g_emPathEndMode_System_Boolean_System_Boolean_">Thing.GetWalkAbleTouchGrid(Thing, g_emPathEndMode, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetWalkAbleTouchGrid_XiaWorld_Thing_System_Boolean_System_Boolean_System_Boolean_">Thing.GetWalkAbleTouchGrid(Thing, bool, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddStep_XiaWorld_ThingStep_ThingStepBase_System_Object___">Thing.AddStep(ThingStepBase, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveStep__1">Thing.RemoveStep&lt;T&gt;()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveAllStep">Thing.RemoveAllStep()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetAllStep__1">Thing.GetAllStep&lt;T&gt;()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetStep__1">Thing.GetStep&lt;T&gt;()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_FixPosition">Thing.FixPosition()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPostion_Vector3_System_Boolean_">Thing.SetPostion(Vector3, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AfterLoad2">Thing.AfterLoad2()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_runAfterLoad">Thing.runAfterLoad</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AfterLoad">Thing.AfterLoad()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnAfterLoad0_XiaWorld_SaveLoad_SL_Thing_">Thing.OnAfterLoad0(SL_Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnAfterLoad2">Thing.OnAfterLoad2()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPostionOnly_System_Int32_">Thing.SetPostionOnly(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_TeleportNextStep_System_Int32_">Thing.TeleportNextStep(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPostion_System_Int32_System_Boolean_System_Boolean_System_Boolean_System_Boolean_">Thing.SetPostion(int, bool, bool, bool, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_PickUp">Thing.PickUp()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnChangePos">Thing.OnChangePos()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnChangeKey_System_Int32_">Thing.OnChangeKey(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnPickUp">Thing.OnPickUp()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Draw">Thing.Draw()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearDraw">Thing.ClearDraw()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddCommandIfNotExist_System_String_System_Object___">Thing.AddCommandIfNotExist(string, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveCommand_System_String_System_Boolean_">Thing.RemoveCommand(string, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddRPGCommand_XiaWorld_Npc_System_String_System_Object___">Thing.AddRPGCommand(Npc, string, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddCommand_System_String_System_Object___">Thing.AddCommand(string, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckCommand_System_String_System_Boolean_">Thing.CheckCommand(string, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddSimpleActionCommand_System_Single_System_String_System_String_System_String_System_Single_XiaWorld_Command_System_Int32_System_String_System_String_">Thing.AddSimpleActionCommand(float, string, string, string, float, Command, int, string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckCommandSingle_System_String_System_Boolean_">Thing.CheckCommandSingle(string, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckWorkingAfterPutdown">Thing.CheckWorkingAfterPutdown()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DoPreWorking">Thing.DoPreWorking()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CanAddThingMapEffect">Thing.CanAddThingMapEffect()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddThingMapEffect">Thing.AddThingMapEffect()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_DoStopWorking">Thing.DoStopWorking()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetPropertyByDefAndStuff_XiaWorld_ThingDef_XiaWorld_ThingDef_System_Int32_System_Boolean_">Thing.SetPropertyByDefAndStuff(ThingDef, ThingDef, int, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_InheritDataFromMade_XiaWorld_ThingDef_System_Int32_System_Single_System_Collections_Generic_List_XiaWorld_ItemGroup__System_Single_">Thing.InheritDataFromMade(ThingDef, int, float, List&lt;ItemGroup&gt;, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ShowRoof">Thing.ShowRoof()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnInheritFromStuff_XiaWorld_ThingDef_System_Int32_System_Collections_Generic_List_XiaWorld_ItemGroup__System_Boolean_">Thing.OnInheritFromStuff(ThingDef, int, List&lt;ItemGroup&gt;, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetDebugLog">Thing.GetDebugLog()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Selected_System_Boolean_">Thing.Selected(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnSelected_System_Boolean_">Thing.OnSelected(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnMoved">Thing.OnMoved()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnRot_XiaWorld_g_emThingDir_">Thing.OnRot(g_emThingDir)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnShowRoof_System_Boolean_">Thing.OnShowRoof(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LockSelf">Thing.LockSelf</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_Render_System_Single_">Thing.Render(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnAddHp_System_Single_">Thing.OnAddHp(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnEnterRoom_XiaWorld_AreaRoom_">Thing.OnEnterRoom(AreaRoom)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnLeaveRoom">Thing.OnLeaveRoom()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CastOrCleanShadow_System_Boolean_">Thing.CastOrCleanShadow(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnGetSaveData_XiaWorld_SaveLoad_SL_Thing_">Thing.OnGetSaveData(SL_Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_OnLoadSaveData_XiaWorld_SaveLoad_SL_Thing_">Thing.OnLoadSaveData(SL_Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetSaveData">Thing.GetSaveData()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_tempdata">Thing.tempdata</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LoadSaveData_XiaWorld_SaveLoad_SL_Thing_">Thing.LoadSaveData(SL_Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ReadForSave_ElementKind">Thing.ReadForSave_ElementKind</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ElementSource">Thing.ElementSource</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_LightSource">Thing.LightSource</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddExtraEffectSource_XiaWorld_g_emMapEffectKind_System_Single_System_Single_System_Int32_System_Int32_System_Single_System_Boolean_">Thing.AddExtraEffectSource(g_emMapEffectKind, float, float, int, int, float, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetEffectSourceValue_XiaWorld_g_emMapEffectKind_System_Single_">Thing.GetEffectSourceValue(g_emMapEffectKind, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddEffectSource_System_Int32_XiaWorld_g_emMapEffectKind_System_Single_System_Single_System_Int32_System_Int32_System_Single_System_Boolean_">Thing.AddEffectSource(int, g_emMapEffectKind, float, float, int, int, float, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetMapEffectAura_NoElement_System_Boolean_">Thing.SetMapEffectAura_NoElement(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ResetMapEffectAura_XiaWorld_g_emMapEffectKind___">Thing.ResetMapEffectAura(params g_emMapEffectKind[])</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ResetMapEffectAura_System_Int32_">Thing.ResetMapEffectAura(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetFertility_System_Boolean_">Thing.SetFertility(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetHeat_System_Boolean_">Thing.SetHeat(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetLight_System_Boolean_XiaWorld_LightData_">Thing.SetLight(bool, LightData)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetLing_System_Boolean_">Thing.SetLing(bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsInRemote">Thing.IsInRemote</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SpecialFlag">Thing.SpecialFlag</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckSpecialFlag_XiaWorld_g_emNpcSpecailFlag_">Thing.CheckSpecialFlag(g_emNpcSpecailFlag)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CheckSpecialFlag_System_Int32_">Thing.CheckSpecialFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_HasSpecialFlag_XiaWorld_g_emNpcSpecailFlag_">Thing.HasSpecialFlag(g_emNpcSpecailFlag)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_HasSpecialFlag_System_Int32_">Thing.HasSpecialFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddSpecialFlag_XiaWorld_g_emNpcSpecailFlag_System_Int32_">Thing.AddSpecialFlag(g_emNpcSpecailFlag, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetSpecialFlag_System_Int32_System_Int32_">Thing.SetSpecialFlag(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddSpecialFlag_System_Int32_System_Int32_">Thing.AddSpecialFlag(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SetSpecialFlag_XiaWorld_g_emNpcSpecailFlag_System_Int32_">Thing.SetSpecialFlag(g_emNpcSpecailFlag, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SubSpecialFlag_XiaWorld_g_emNpcSpecailFlag_System_Int32_">Thing.SubSpecialFlag(g_emNpcSpecailFlag, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_SubSpecialFlag_System_Int32_System_Int32_">Thing.SubSpecialFlag(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveSpecialFlag_System_Int32_">Thing.RemoveSpecialFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveSpecialFlag_XiaWorld_g_emNpcSpecailFlag_">Thing.RemoveSpecialFlag(g_emNpcSpecailFlag)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsForbidFabao">Thing.IsForbidFabao()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsForbidSkill">Thing.IsForbidSkill()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsNoRecovery">Thing.IsNoRecovery()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_IsNoRecoverLing">Thing.IsNoRecoverLing()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_savebtns">Thing.savebtns</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_nosavebtns">Thing.nosavebtns</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_btns">Thing.btns</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_EventOnDestroy_Lua">Thing.EventOnDestroy_Lua</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetLuaBtnCount">Thing.GetLuaBtnCount()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_GetLuaBtnData_System_Int32_">Thing.GetLuaBtnData(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddSaveBtnData_System_String_System_String_System_String_System_String_System_String_">Thing.AddSaveBtnData(string, string, string, string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddBtnData_System_String_System_String_System_String_System_String_System_String_">Thing.AddBtnData(string, string, string, string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveBtnData_System_String_">Thing.RemoveBtnData(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_ClearBtnData">Thing.ClearBtnData()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_AddListenOnDestroy_System_String_XLua_LuaFunction_">Thing.AddListenOnDestroy(string, XLua.LuaFunction)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_RemoveListenOnDestroy_System_String_">Thing.RemoveListenOnDestroy(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_CallOnDestory_Lua">Thing.CallOnDestory_Lua()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.Thing.html#XiaWorld_Thing_NoDeathDrop">Thing.NoDeathDrop</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_SpaceThing__ctor_" data-uid="XiaWorld.SpaceThing.#ctor*"></a>
+
+  <h3 id="XiaWorld_SpaceThing__ctor" data-uid="XiaWorld.SpaceThing.#ctor">
+  SpaceThing()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SpaceThing()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing__ctor_" data-uid="XiaWorld.SpaceThing.#ctor*"></a>
+
+  <h3 id="XiaWorld_SpaceThing__ctor_XiaWorld_Map_XiaWorld_g_emThingType_" data-uid="XiaWorld.SpaceThing.#ctor(XiaWorld.Map,XiaWorld.g_emThingType)">
+  SpaceThing(Map, g_emThingType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SpaceThing(Map _map, g_emThingType type = g_emThingType.Space)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>_map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+    <dt><code>type</code> <a class="xref" href="XiaWorld.g_emThingType.html">g_emThingType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_SpaceThing_Index" data-uid="XiaWorld.SpaceThing.Index">
+  Index
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Index</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_SpaceThing_CurThing_" data-uid="XiaWorld.SpaceThing.CurThing*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_CurThing" data-uid="XiaWorld.SpaceThing.CurThing">
+  CurThing
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Thing CurThing { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_LockThingCantStack_" data-uid="XiaWorld.SpaceThing.LockThingCantStack*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_LockThingCantStack" data-uid="XiaWorld.SpaceThing.LockThingCantStack">
+  LockThingCantStack
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool LockThingCantStack { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_LockThingDef_" data-uid="XiaWorld.SpaceThing.LockThingDef*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_LockThingDef" data-uid="XiaWorld.SpaceThing.LockThingDef">
+  LockThingDef
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ThingDef LockThingDef { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ThingDef.html">ThingDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_LockThingDefName_" data-uid="XiaWorld.SpaceThing.LockThingDefName*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_LockThingDefName" data-uid="XiaWorld.SpaceThing.LockThingDefName">
+  LockThingDefName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string LockThingDefName { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_ParentArea_" data-uid="XiaWorld.SpaceThing.ParentArea*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_ParentArea" data-uid="XiaWorld.SpaceThing.ParentArea">
+  ParentArea
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AreaBase ParentArea { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_Save_GetLockCantStack_" data-uid="XiaWorld.SpaceThing.Save_GetLockCantStack*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_Save_GetLockCantStack" data-uid="XiaWorld.SpaceThing.Save_GetLockCantStack">
+  Save_GetLockCantStack
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Save_GetLockCantStack { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_Save_GetLockDefName_" data-uid="XiaWorld.SpaceThing.Save_GetLockDefName*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_Save_GetLockDefName" data-uid="XiaWorld.SpaceThing.Save_GetLockDefName">
+  Save_GetLockDefName
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Save_GetLockDefName { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_Save_GetParentAreaID_" data-uid="XiaWorld.SpaceThing.Save_GetParentAreaID*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_Save_GetParentAreaID" data-uid="XiaWorld.SpaceThing.Save_GetParentAreaID">
+  Save_GetParentAreaID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Save_GetParentAreaID { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_SpaceThing_AddSpaceCommand_" data-uid="XiaWorld.SpaceThing.AddSpaceCommand*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_AddSpaceCommand_System_String_System_Object___" data-uid="XiaWorld.SpaceThing.AddSpaceCommand(System.String,System.Object[])">
+  AddSpaceCommand(string, params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Command AddSpaceCommand(string name, params object[] objs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>objs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Command.html">Command</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_InitArea_" data-uid="XiaWorld.SpaceThing.InitArea*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_InitArea_XiaWorld_AreaBase_" data-uid="XiaWorld.SpaceThing.InitArea(XiaWorld.AreaBase)">
+  InitArea(AreaBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitArea(AreaBase area)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>area</code> <a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_OnAfterLoad_" data-uid="XiaWorld.SpaceThing.OnAfterLoad*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_OnAfterLoad_XiaWorld_SaveLoad_SL_Thing_" data-uid="XiaWorld.SpaceThing.OnAfterLoad(XiaWorld.SaveLoad.SL_Thing)">
+  OnAfterLoad(SL_Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnAfterLoad(SL_Thing data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Thing.html">SL_Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_OnClearDraw_" data-uid="XiaWorld.SpaceThing.OnClearDraw*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_OnClearDraw" data-uid="XiaWorld.SpaceThing.OnClearDraw">
+  OnClearDraw()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnClearDraw()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_OnDestroy_" data-uid="XiaWorld.SpaceThing.OnDestroy*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_OnDestroy" data-uid="XiaWorld.SpaceThing.OnDestroy">
+  OnDestroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnDestroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_OnDraw_" data-uid="XiaWorld.SpaceThing.OnDraw*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_OnDraw_System_Boolean_" data-uid="XiaWorld.SpaceThing.OnDraw(System.Boolean)">
+  OnDraw(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnDraw(bool frist)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>frist</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_OnInit_" data-uid="XiaWorld.SpaceThing.OnInit*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_OnInit_XiaWorld_ThingDef_System_Boolean_" data-uid="XiaWorld.SpaceThing.OnInit(XiaWorld.ThingDef,System.Boolean)">
+  OnInit(ThingDef, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnInit(ThingDef def, bool load = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.ThingDef.html">ThingDef</a></dt>
+    <dd></dd>
+    <dt><code>load</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_OnPutToGround_" data-uid="XiaWorld.SpaceThing.OnPutToGround*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_OnPutToGround" data-uid="XiaWorld.SpaceThing.OnPutToGround">
+  OnPutToGround()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnPutToGround()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_OnStep_" data-uid="XiaWorld.SpaceThing.OnStep*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_OnStep_System_Single_" data-uid="XiaWorld.SpaceThing.OnStep(System.Single)">
+  OnStep(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnStep(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_PickOutThing_" data-uid="XiaWorld.SpaceThing.PickOutThing*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_PickOutThing_System_Int32_" data-uid="XiaWorld.SpaceThing.PickOutThing(System.Int32)">
+  PickOutThing(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PickOutThing(int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_PutInThing_" data-uid="XiaWorld.SpaceThing.PutInThing*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_PutInThing_XiaWorld_Thing_System_Boolean_" data-uid="XiaWorld.SpaceThing.PutInThing(XiaWorld.Thing,System.Boolean)">
+  PutInThing(Thing, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PutInThing(Thing t, bool fromdrop = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+    <dt><code>fromdrop</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SpaceThing_UpdateLock_" data-uid="XiaWorld.SpaceThing.UpdateLock*"></a>
+
+  <h3 id="XiaWorld_SpaceThing_UpdateLock" data-uid="XiaWorld.SpaceThing.UpdateLock">
+  UpdateLock()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateLock()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

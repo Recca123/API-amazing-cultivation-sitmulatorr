@@ -1,0 +1,537 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class SkillActionHelper | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class SkillActionHelper | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.Fight.SkillActionHelper">
+
+
+
+  <h1 id="XiaWorld_Fight_SkillActionHelper" data-uid="XiaWorld.Fight.SkillActionHelper" class="text-break">
+Class SkillActionHelper  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a>.<a class="xref" href="XiaWorld.Fight.html">Fight</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class SkillActionHelper : GLuaTable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.GLuaTable.html">GLuaTable</a></div>
+      <div><span class="xref">SkillActionHelper</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_tbMain">GLuaTable.tbMain</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_GetTable">GLuaTable.GetTable()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_Init_LuaTable_">GLuaTable.Init(LuaTable)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_Set_System_String_System_Object_">GLuaTable.Set(string, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunction__1_System_String_">GLuaTable.CallFunction&lt;TResult&gt;(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunction__3_System_String___0___1_">GLuaTable.CallFunction&lt;T1, T2, TResult&gt;(string, T1, T2)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunction__4_System_String___0___1___2_">GLuaTable.CallFunction&lt;T1, T2, T3, TResult&gt;(string, T1, T2, T3)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunction__5_System_String___0___1___2___3_">GLuaTable.CallFunction&lt;T1, T2, T3, T4, TResult&gt;(string, T1, T2, T3, T4)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunction__2_System_String___0_">GLuaTable.CallFunction&lt;T1, TResult&gt;(string, T1)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunctionNoRs_System_String_">GLuaTable.CallFunctionNoRs(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunctionNoRs__1_System_String___0_">GLuaTable.CallFunctionNoRs&lt;T1&gt;(string, T1)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunctionNoRs__2_System_String___0___1_">GLuaTable.CallFunctionNoRs&lt;T1, T2&gt;(string, T1, T2)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_CallFunctionNoRs__3_System_String___0___1___2_">GLuaTable.CallFunctionNoRs&lt;T1, T2, T3&gt;(string, T1, T2, T3)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_GetFunction_System_String_">GLuaTable.GetFunction(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.GLuaTable.html#XiaWorld_GLuaTable_Destory">GLuaTable.Destory()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_Cast_" data-uid="XiaWorld.Fight.SkillActionHelper.Cast*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_Cast" data-uid="XiaWorld.Fight.SkillActionHelper.Cast">
+  Cast()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Cast()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_Enter_" data-uid="XiaWorld.Fight.SkillActionHelper.Enter*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_Enter" data-uid="XiaWorld.Fight.SkillActionHelper.Enter">
+  Enter()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Enter()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_GetAnimation_" data-uid="XiaWorld.Fight.SkillActionHelper.GetAnimation*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_GetAnimation" data-uid="XiaWorld.Fight.SkillActionHelper.GetAnimation">
+  GetAnimation()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetAnimation()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_GetName_" data-uid="XiaWorld.Fight.SkillActionHelper.GetName*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_GetName" data-uid="XiaWorld.Fight.SkillActionHelper.GetName">
+  GetName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_GetSaveData_" data-uid="XiaWorld.Fight.SkillActionHelper.GetSaveData*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_GetSaveData" data-uid="XiaWorld.Fight.SkillActionHelper.GetSaveData">
+  GetSaveData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetSaveData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_GetSingTime_" data-uid="XiaWorld.Fight.SkillActionHelper.GetSingTime*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_GetSingTime" data-uid="XiaWorld.Fight.SkillActionHelper.GetSingTime">
+  GetSingTime()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetSingTime()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_Init_" data-uid="XiaWorld.Fight.SkillActionHelper.Init*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_Init_System_String_" data-uid="XiaWorld.Fight.SkillActionHelper.Init(System.String)">
+  Init(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Init(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_Leave_" data-uid="XiaWorld.Fight.SkillActionHelper.Leave*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_Leave_System_Boolean_" data-uid="XiaWorld.Fight.SkillActionHelper.Leave(System.Boolean)">
+  Leave(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Leave(bool success)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>success</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_LoadData_" data-uid="XiaWorld.Fight.SkillActionHelper.LoadData*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_LoadData_System_String_" data-uid="XiaWorld.Fight.SkillActionHelper.LoadData(System.String)">
+  LoadData(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LoadData(string txt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_OnDestory_" data-uid="XiaWorld.Fight.SkillActionHelper.OnDestory*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_OnDestory" data-uid="XiaWorld.Fight.SkillActionHelper.OnDestory">
+  OnDestory()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnDestory()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Fight_SkillActionHelper_Step_" data-uid="XiaWorld.Fight.SkillActionHelper.Step*"></a>
+
+  <h3 id="XiaWorld_Fight_SkillActionHelper_Step_System_Single_System_Single_" data-uid="XiaWorld.Fight.SkillActionHelper.Step(System.Single,System.Single)">
+  Step(float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Step(float dt, float keep)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>keep</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

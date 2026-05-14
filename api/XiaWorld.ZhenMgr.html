@@ -1,0 +1,4255 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ZhenMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ZhenMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.ZhenMgr">
+
+
+
+  <h1 id="XiaWorld_ZhenMgr" data-uid="XiaWorld.ZhenMgr" class="text-break">
+Class ZhenMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class ZhenMgr : IManagerModule_LoopInterval</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval.html">IManagerModule_LoopInterval</a></div>
+      <div><span class="xref">ZhenMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_DEBUG" data-uid="XiaWorld.ZhenMgr.DEBUG">
+  DEBUG
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const bool DEBUG = false</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_Instance" data-uid="XiaWorld.ZhenMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ZhenMgr Instance</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_ZhenStabilityAddp" data-uid="XiaWorld.ZhenMgr.ZhenStabilityAddp">
+  ZhenStabilityAddp
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float ZhenStabilityAddp</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_m_hsUnlockNode" data-uid="XiaWorld.ZhenMgr.m_hsUnlockNode">
+  m_hsUnlockNode
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HashSet&lt;string&gt; m_hsUnlockNode</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1">HashSet</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_m_mapZhen" data-uid="XiaWorld.ZhenMgr.m_mapZhen">
+  m_mapZhen
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, ZhenMgr.Zhen&gt; m_mapZhen</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_m_mapZhenScheme" data-uid="XiaWorld.ZhenMgr.m_mapZhenScheme">
+  m_mapZhenScheme
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, ZhenMgr.ZhenScheme&gt; m_mapZhenScheme</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenScheme.html">ZhenScheme</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_m_mapZhenShape" data-uid="XiaWorld.ZhenMgr.m_mapZhenShape">
+  m_mapZhenShape
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, ZhenMgr.ZhenShape&gt; m_mapZhenShape</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_s_mapSlotA2B" data-uid="XiaWorld.ZhenMgr.s_mapSlotA2B">
+  s_mapSlotA2B
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, HashSet&lt;string&gt;&gt; s_mapSlotA2B</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1">HashSet</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ZhenMgr_s_mapSlotB2A" data-uid="XiaWorld.ZhenMgr.s_mapSlotB2A">
+  s_mapSlotB2A
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, HashSet&lt;string&gt;&gt; s_mapSlotB2A</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1">HashSet</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_ZhenMgr_Desc_" data-uid="XiaWorld.ZhenMgr.Desc*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Desc" data-uid="XiaWorld.ZhenMgr.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string Desc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_IsLoadSetting_" data-uid="XiaWorld.ZhenMgr.IsLoadSetting*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_IsLoadSetting" data-uid="XiaWorld.ZhenMgr.IsLoadSetting">
+  IsLoadSetting
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool IsLoadSetting { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_LoopInterval_" data-uid="XiaWorld.ZhenMgr.LoopInterval*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_LoopInterval" data-uid="XiaWorld.ZhenMgr.LoopInterval">
+  LoopInterval
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override float LoopInterval { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_PreInit_" data-uid="XiaWorld.ZhenMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_PreInit" data-uid="XiaWorld.ZhenMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_ZhenMgr_AddLing2Zhen_" data-uid="XiaWorld.ZhenMgr.AddLing2Zhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_AddLing2Zhen_XiaWorld_ZhenMgr_Zhen_System_Single_System_Boolean_" data-uid="XiaWorld.ZhenMgr.AddLing2Zhen(XiaWorld.ZhenMgr.Zhen,System.Single,System.Boolean)">
+  AddLing2Zhen(Zhen, float, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>这个函数只修改灵气，不会触发阵节点被破，</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddLing2Zhen(ZhenMgr.Zhen z, float lingadd, bool average)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>lingadd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>average</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_AddPoint_" data-uid="XiaWorld.ZhenMgr.AddPoint*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_AddPoint_XiaWorld_ZhenMgr_Zhen_System_Int32_" data-uid="XiaWorld.ZhenMgr.AddPoint(XiaWorld.ZhenMgr.Zhen,System.Int32)">
+  AddPoint(Zhen, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddPoint(ZhenMgr.Zhen z, int add)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_AddStability_" data-uid="XiaWorld.ZhenMgr.AddStability*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_AddStability_XiaWorld_ZhenMgr_Zhen_System_Single_" data-uid="XiaWorld.ZhenMgr.AddStability(XiaWorld.ZhenMgr.Zhen,System.Single)">
+  AddStability(Zhen, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddStability(ZhenMgr.Zhen z, float add)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_AddZhenEffect_" data-uid="XiaWorld.ZhenMgr.AddZhenEffect*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_AddZhenEffect_XiaWorld_ZhenMgr_Zhen_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.AddZhenEffect(XiaWorld.ZhenMgr.Zhen,XiaWorld.Npc)">
+  AddZhenEffect(Zhen, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddZhenEffect(ZhenMgr.Zhen z, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_AddZhenStabilityAddp_" data-uid="XiaWorld.ZhenMgr.AddZhenStabilityAddp*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_AddZhenStabilityAddp_System_Single_" data-uid="XiaWorld.ZhenMgr.AddZhenStabilityAddp(System.Single)">
+  AddZhenStabilityAddp(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddZhenStabilityAddp(float addp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>addp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_AdjustZhenScheme_" data-uid="XiaWorld.ZhenMgr.AdjustZhenScheme*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_AdjustZhenScheme_System_Int32_System_Collections_Generic_List_System_Int32__" data-uid="XiaWorld.ZhenMgr.AdjustZhenScheme(System.Int32,System.Collections.Generic.List{System.Int32})">
+  AdjustZhenScheme(int, List&lt;int&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AdjustZhenScheme(int nShapeID, List&lt;int&gt; opers)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nShapeID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>opers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd><p>添加到第n个，opers里是n+1, 删除第n个，opers里是-n-1</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_AfterLoad2_" data-uid="XiaWorld.ZhenMgr.AfterLoad2*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_AfterLoad2_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.ZhenMgr.AfterLoad2(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad2(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad2(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_BoardcastToZhenNode_" data-uid="XiaWorld.ZhenMgr.BoardcastToZhenNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_BoardcastToZhenNode_XiaWorld_ZhenMgr_Zhen_System_String_System_String_" data-uid="XiaWorld.ZhenMgr.BoardcastToZhenNode(XiaWorld.ZhenMgr.Zhen,System.String,System.String)">
+  BoardcastToZhenNode(Zhen, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BoardcastToZhenNode(ZhenMgr.Zhen z, string info, string v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>info</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_BrokenNpcNode_" data-uid="XiaWorld.ZhenMgr.BrokenNpcNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_BrokenNpcNode_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.BrokenNpcNode(XiaWorld.Npc)">
+  BrokenNpcNode(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BrokenNpcNode(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CancelZhen_" data-uid="XiaWorld.ZhenMgr.CancelZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CancelZhen_XiaWorld_ZhenMgr_Zhen_System_Boolean_" data-uid="XiaWorld.ZhenMgr.CancelZhen(XiaWorld.ZhenMgr.Zhen,System.Boolean)">
+  CancelZhen(Zhen, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CancelZhen(ZhenMgr.Zhen z, bool broken = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>broken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_ChangeZhen_" data-uid="XiaWorld.ZhenMgr.ChangeZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_ChangeZhen_XiaWorld_ZhenMgr_Zhen_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.ChangeZhen(XiaWorld.ZhenMgr.Zhen,XiaWorld.Npc)">
+  ChangeZhen(Zhen, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ChangeZhen(ZhenMgr.Zhen z, Npc newNpc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>newNpc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CheckCondition_" data-uid="XiaWorld.ZhenMgr.CheckCondition*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CheckCondition_XiaWorld_Npc_System_Collections_Generic_List_XiaWorld_ZhenCommonCondition__System_Boolean_System_Boolean_" data-uid="XiaWorld.ZhenMgr.CheckCondition(XiaWorld.Npc,System.Collections.Generic.List{XiaWorld.ZhenCommonCondition},System.Boolean,System.Boolean)">
+  CheckCondition(Npc, List&lt;ZhenCommonCondition&gt;, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>run4test只排除掉是否在阵中</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckCondition(Npc npc, List&lt;ZhenCommonCondition&gt; lstCondition, bool run4test = false, bool enemy = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>lstCondition</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ZhenCommonCondition.html">ZhenCommonCondition</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>run4test</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>enemy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CheckCondition4UI_" data-uid="XiaWorld.ZhenMgr.CheckCondition4UI*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CheckCondition4UI_XiaWorld_Npc_System_Collections_Generic_List_XiaWorld_ZhenCommonCondition__" data-uid="XiaWorld.ZhenMgr.CheckCondition4UI(XiaWorld.Npc,System.Collections.Generic.List{XiaWorld.ZhenCommonCondition})">
+  CheckCondition4UI(Npc, List&lt;ZhenCommonCondition&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckCondition4UI(Npc npc, List&lt;ZhenCommonCondition&gt; lstCondition)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>lstCondition</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ZhenCommonCondition.html">ZhenCommonCondition</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CheckEnemyShape_" data-uid="XiaWorld.ZhenMgr.CheckEnemyShape*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CheckEnemyShape_System_String_" data-uid="XiaWorld.ZhenMgr.CheckEnemyShape(System.String)">
+  CheckEnemyShape(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.ZhenShape CheckEnemyShape(string shapeName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shapeName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CheckSlotType_" data-uid="XiaWorld.ZhenMgr.CheckSlotType*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CheckSlotType_System_String_System_String_" data-uid="XiaWorld.ZhenMgr.CheckSlotType(System.String,System.String)">
+  CheckSlotType(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckSlotType(string slotName1, string slotName2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>slotName1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>slotName2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CheckSlotType_" data-uid="XiaWorld.ZhenMgr.CheckSlotType*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CheckSlotType_System_String_System_String_XiaWorld_GameDefine_ZhenNodeSlotMatchType__System_Int32__" data-uid="XiaWorld.ZhenMgr.CheckSlotType(System.String,System.String,XiaWorld.GameDefine.ZhenNodeSlotMatchType@,System.Int32@)">
+  CheckSlotType(string, string, out ZhenNodeSlotMatchType, out int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckSlotType(string slotName1, string slotName2, out GameDefine.ZhenNodeSlotMatchType matchType, out int specMatchId)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>slotName1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>slotName2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>matchType</code> <a class="xref" href="XiaWorld.GameDefine.html">GameDefine</a>.<a class="xref" href="XiaWorld.GameDefine.ZhenNodeSlotMatchType.html">ZhenNodeSlotMatchType</a></dt>
+    <dd></dd>
+    <dt><code>specMatchId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CheckSlotType_" data-uid="XiaWorld.ZhenMgr.CheckSlotType*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CheckSlotType_XiaWorld_ZhenSlotDef_XiaWorld_ZhenSlotDef_XiaWorld_GameDefine_ZhenNodeSlotMatchType__System_Int32__" data-uid="XiaWorld.ZhenMgr.CheckSlotType(XiaWorld.ZhenSlotDef,XiaWorld.ZhenSlotDef,XiaWorld.GameDefine.ZhenNodeSlotMatchType@,System.Int32@)">
+  CheckSlotType(ZhenSlotDef, ZhenSlotDef, out ZhenNodeSlotMatchType, out int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>有方向，slotName1=&gt;slotName2</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckSlotType(ZhenSlotDef slotDefA, ZhenSlotDef slotDefB, out GameDefine.ZhenNodeSlotMatchType matchType, out int specMatchId)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>slotDefA</code> <a class="xref" href="XiaWorld.ZhenSlotDef.html">ZhenSlotDef</a></dt>
+    <dd></dd>
+    <dt><code>slotDefB</code> <a class="xref" href="XiaWorld.ZhenSlotDef.html">ZhenSlotDef</a></dt>
+    <dd></dd>
+    <dt><code>matchType</code> <a class="xref" href="XiaWorld.GameDefine.html">GameDefine</a>.<a class="xref" href="XiaWorld.GameDefine.ZhenNodeSlotMatchType.html">ZhenNodeSlotMatchType</a></dt>
+    <dd></dd>
+    <dt><code>specMatchId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CostZhenRPoint_" data-uid="XiaWorld.ZhenMgr.CostZhenRPoint*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CostZhenRPoint_XiaWorld_ZhenMgr_Zhen_System_Int32_" data-uid="XiaWorld.ZhenMgr.CostZhenRPoint(XiaWorld.ZhenMgr.Zhen,System.Int32)">
+  CostZhenRPoint(Zhen, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CostZhenRPoint(ZhenMgr.Zhen z, int nCost)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>nCost</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CreateShape_" data-uid="XiaWorld.ZhenMgr.CreateShape*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CreateShape_System_String_System_Boolean_" data-uid="XiaWorld.ZhenMgr.CreateShape(System.String,System.Boolean)">
+  CreateShape(string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.ZhenShape CreateShape(string shapeName, bool enemy = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shapeName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>enemy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CreateZhen_" data-uid="XiaWorld.ZhenMgr.CreateZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CreateZhen_System_Boolean_XiaWorld_ZhenMgr_ZhenShape_System_Collections_Generic_List_XiaWorld_Npc__" data-uid="XiaWorld.ZhenMgr.CreateZhen(System.Boolean,XiaWorld.ZhenMgr.ZhenShape,System.Collections.Generic.List{XiaWorld.Npc})">
+  CreateZhen(bool, ZhenShape, List&lt;Npc&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.Zhen CreateZhen(bool run4test, ZhenMgr.ZhenShape shape, List&lt;Npc&gt; npcs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>run4test</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>shape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+    <dt><code>npcs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_CreateZhenScheme_" data-uid="XiaWorld.ZhenMgr.CreateZhenScheme*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_CreateZhenScheme_System_Int32_" data-uid="XiaWorld.ZhenMgr.CreateZhenScheme(System.Int32)">
+  CreateZhenScheme(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.ZhenScheme CreateZhenScheme(int nShapeID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nShapeID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenScheme.html">ZhenScheme</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Debug_BrokenNode_" data-uid="XiaWorld.ZhenMgr.Debug_BrokenNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Debug_BrokenNode_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.Debug_BrokenNode(XiaWorld.Npc)">
+  Debug_BrokenNode(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Debug_BrokenNode(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Debug_CancelZhen_" data-uid="XiaWorld.ZhenMgr.Debug_CancelZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Debug_CancelZhen_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.Debug_CancelZhen(XiaWorld.Npc)">
+  Debug_CancelZhen(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Debug_CancelZhen(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Debug_ChangeZhen_" data-uid="XiaWorld.ZhenMgr.Debug_ChangeZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Debug_ChangeZhen_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.Debug_ChangeZhen(XiaWorld.Npc)">
+  Debug_ChangeZhen(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Debug_ChangeZhen(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Debug_CreateEnemyZhen_" data-uid="XiaWorld.ZhenMgr.Debug_CreateEnemyZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Debug_CreateEnemyZhen_System_String_System_String_System_Int32___" data-uid="XiaWorld.ZhenMgr.Debug_CreateEnemyZhen(System.String,System.String,System.Int32[])">
+  Debug_CreateEnemyZhen(string, string, params int[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Debug_CreateEnemyZhen(string name, string info, params int[] ids)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>info</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>ids</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Debug_ReduceSta_" data-uid="XiaWorld.ZhenMgr.Debug_ReduceSta*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Debug_ReduceSta_XiaWorld_Npc_System_Single_" data-uid="XiaWorld.ZhenMgr.Debug_ReduceSta(XiaWorld.Npc,System.Single)">
+  Debug_ReduceSta(Npc, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Debug_ReduceSta(Npc npc, float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Debug_RevealNode_" data-uid="XiaWorld.ZhenMgr.Debug_RevealNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Debug_RevealNode_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.Debug_RevealNode(XiaWorld.Npc)">
+  Debug_RevealNode(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Debug_RevealNode(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_DestoryShape_" data-uid="XiaWorld.ZhenMgr.DestoryShape*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_DestoryShape_System_Int32_" data-uid="XiaWorld.ZhenMgr.DestoryShape(System.Int32)">
+  DestoryShape(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DestoryShape(int nShapeID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nShapeID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_DestoryZhenSchemeByShapeID_" data-uid="XiaWorld.ZhenMgr.DestoryZhenSchemeByShapeID*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_DestoryZhenSchemeByShapeID_System_Int32_" data-uid="XiaWorld.ZhenMgr.DestoryZhenSchemeByShapeID(System.Int32)">
+  DestoryZhenSchemeByShapeID(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DestoryZhenSchemeByShapeID(int nShapeID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nShapeID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Destroy_" data-uid="XiaWorld.ZhenMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Destroy" data-uid="XiaWorld.ZhenMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_DestroyZhenScehme_" data-uid="XiaWorld.ZhenMgr.DestroyZhenScehme*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_DestroyZhenScehme_System_Int32_" data-uid="XiaWorld.ZhenMgr.DestroyZhenScehme(System.Int32)">
+  DestroyZhenScehme(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DestroyZhenScehme(int nSchemeID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nSchemeID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_DicValue2ZhenEffectV_" data-uid="XiaWorld.ZhenMgr.DicValue2ZhenEffectV*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_DicValue2ZhenEffectV_XiaWorld_ZhenMgr_Zhen_System_Collections_Generic_Dictionary_System_String_System_Single____" data-uid="XiaWorld.ZhenMgr.DicValue2ZhenEffectV(XiaWorld.ZhenMgr.Zhen,System.Collections.Generic.Dictionary{System.String,System.Single}[])">
+  DicValue2ZhenEffectV(Zhen, params Dictionary&lt;string, float&gt;[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.ZhenEffectV DicValue2ZhenEffectV(ZhenMgr.Zhen z, params Dictionary&lt;string, float&gt;[] dics)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>dics</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a>&gt;[]</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenEffectV.html">ZhenEffectV</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_DicValue2ZhenEffectV_" data-uid="XiaWorld.ZhenMgr.DicValue2ZhenEffectV*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_DicValue2ZhenEffectV_XiaWorld_ZhenMgr_ZhenEffectV__XiaWorld_ZhenMgr_Zhen_System_Collections_Generic_Dictionary_System_String_System_Single____" data-uid="XiaWorld.ZhenMgr.DicValue2ZhenEffectV(XiaWorld.ZhenMgr.ZhenEffectV@,XiaWorld.ZhenMgr.Zhen,System.Collections.Generic.Dictionary{System.String,System.Single}[])">
+  DicValue2ZhenEffectV(ref ZhenEffectV, Zhen, params Dictionary&lt;string, float&gt;[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DicValue2ZhenEffectV(ref ZhenMgr.ZhenEffectV v, ZhenMgr.Zhen z, params Dictionary&lt;string, float&gt;[] dics)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenEffectV.html">ZhenEffectV</a></dt>
+    <dd></dd>
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>dics</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a>&gt;[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_FillZhenNpcElement_" data-uid="XiaWorld.ZhenMgr.FillZhenNpcElement*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_FillZhenNpcElement_System_Collections_Generic_List_System_Int32__System_Collections_Generic_List_XiaWorld_Npc__System_Collections_Generic_HashSet_System_Int32__" data-uid="XiaWorld.ZhenMgr.FillZhenNpcElement(System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{XiaWorld.Npc},System.Collections.Generic.HashSet{System.Int32})">
+  FillZhenNpcElement(List&lt;int&gt;, List&lt;Npc&gt;, HashSet&lt;int&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FillZhenNpcElement(List&lt;int&gt; npcElement, List&lt;Npc&gt; npcs, HashSet&lt;int&gt; missnpcidx)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npcElement</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>npcs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>missnpcidx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1">HashSet</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_FindMatchRule_" data-uid="XiaWorld.ZhenMgr.FindMatchRule*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_FindMatchRule_System_String_System_String_System_Int32__" data-uid="XiaWorld.ZhenMgr.FindMatchRule(System.String,System.String,System.Int32@)">
+  FindMatchRule(string, string, ref int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SlotMatchRuleDef FindMatchRule(string A, string B, ref int k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>A</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>B</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SlotMatchRuleDef.html">SlotMatchRuleDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_FollowCoreNpc_" data-uid="XiaWorld.ZhenMgr.FollowCoreNpc*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_FollowCoreNpc_XiaWorld_ZhenMgr_Zhen_" data-uid="XiaWorld.ZhenMgr.FollowCoreNpc(XiaWorld.ZhenMgr.Zhen)">
+  FollowCoreNpc(Zhen)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FollowCoreNpc(ZhenMgr.Zhen z)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_ForeachActivityZhenNode_" data-uid="XiaWorld.ZhenMgr.ForeachActivityZhenNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_ForeachActivityZhenNode_System_Func_XiaWorld_ZhenNodeDef_System_Boolean__" data-uid="XiaWorld.ZhenMgr.ForeachActivityZhenNode(System.Func{XiaWorld.ZhenNodeDef,System.Boolean})">
+  ForeachActivityZhenNode(Func&lt;ZhenNodeDef, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ForeachActivityZhenNode(Func&lt;ZhenNodeDef, bool&gt; func)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.ZhenNodeDef.html">ZhenNodeDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetAccessableZhenNodeCount_" data-uid="XiaWorld.ZhenMgr.GetAccessableZhenNodeCount*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetAccessableZhenNodeCount" data-uid="XiaWorld.ZhenMgr.GetAccessableZhenNodeCount">
+  GetAccessableZhenNodeCount()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetAccessableZhenNodeCount()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetActivityZhenNodeCount_" data-uid="XiaWorld.ZhenMgr.GetActivityZhenNodeCount*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetActivityZhenNodeCount" data-uid="XiaWorld.ZhenMgr.GetActivityZhenNodeCount">
+  GetActivityZhenNodeCount()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetActivityZhenNodeCount()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetAllSlotSuitDef_" data-uid="XiaWorld.ZhenMgr.GetAllSlotSuitDef*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetAllSlotSuitDef" data-uid="XiaWorld.ZhenMgr.GetAllSlotSuitDef">
+  GetAllSlotSuitDef()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, SlotSuitDef&gt; GetAllSlotSuitDef()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.SlotSuitDef.html">SlotSuitDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetDiffXyFrom00_" data-uid="XiaWorld.ZhenMgr.GetDiffXyFrom00*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetDiffXyFrom00_System_Int32_System_Int32_System_Single_System_Single__System_Single__" data-uid="XiaWorld.ZhenMgr.GetDiffXyFrom00(System.Int32,System.Int32,System.Single,System.Single@,System.Single@)">
+  GetDiffXyFrom00(int, int, float, out float, out float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void GetDiffXyFrom00(int logicy, int logicx, float r, out float posx, out float posy)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>logicy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>logicx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>r</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>posx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>posy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetDiffXyFrom00_" data-uid="XiaWorld.ZhenMgr.GetDiffXyFrom00*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetDiffXyFrom00_System_Int32_System_Int32_System_Single__System_Single__" data-uid="XiaWorld.ZhenMgr.GetDiffXyFrom00(System.Int32,System.Int32,System.Single@,System.Single@)">
+  GetDiffXyFrom00(int, int, out float, out float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void GetDiffXyFrom00(int logicy, int logicx, out float posx, out float posy)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>logicy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>logicx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>posx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>posy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetEffectDescript_" data-uid="XiaWorld.ZhenMgr.GetEffectDescript*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetEffectDescript_XiaWorld_ZhenMgr_ZhenEffectV_System_String_System_Boolean_" data-uid="XiaWorld.ZhenMgr.GetEffectDescript(XiaWorld.ZhenMgr.ZhenEffectV,System.String,System.Boolean)">
+  GetEffectDescript(ZhenEffectV, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetEffectDescript(ZhenMgr.ZhenEffectV v, string join, bool skipZero = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenEffectV.html">ZhenEffectV</a></dt>
+    <dd></dd>
+    <dt><code>join</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>skipZero</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetEffectDescript_" data-uid="XiaWorld.ZhenMgr.GetEffectDescript*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetEffectDescript_XiaWorld_ZhenMgr_ZhenEffectV_System_String_XiaWorld_SlotPropertyVDef_System_Boolean_" data-uid="XiaWorld.ZhenMgr.GetEffectDescript(XiaWorld.ZhenMgr.ZhenEffectV,System.String,XiaWorld.SlotPropertyVDef,System.Boolean)">
+  GetEffectDescript(ZhenEffectV, string, SlotPropertyVDef, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetEffectDescript(ZhenMgr.ZhenEffectV v, string k, SlotPropertyVDef kv, bool skipZero)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenEffectV.html">ZhenEffectV</a></dt>
+    <dd></dd>
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>kv</code> <a class="xref" href="XiaWorld.SlotPropertyVDef.html">SlotPropertyVDef</a></dt>
+    <dd></dd>
+    <dt><code>skipZero</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetEffectValueCoeByChain_" data-uid="XiaWorld.ZhenMgr.GetEffectValueCoeByChain*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetEffectValueCoeByChain_System_Collections_Generic_List_System_Int32__XiaWorld_ZhenMgr_ZhenShape_System_Int32_System_Boolean_System_String__" data-uid="XiaWorld.ZhenMgr.GetEffectValueCoeByChain(System.Collections.Generic.List{System.Int32},XiaWorld.ZhenMgr.ZhenShape,System.Int32,System.Boolean,System.String@)">
+  GetEffectValueCoeByChain(List&lt;int&gt;, ZhenShape, int, bool, ref string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetEffectValueCoeByChain(List&lt;int&gt; npcElement, ZhenMgr.ZhenShape shape, int idx, bool getstr, ref string str)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npcElement</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>shape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>getstr</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>str</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetNodeDef_" data-uid="XiaWorld.ZhenMgr.GetNodeDef*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetNodeDef_System_String_" data-uid="XiaWorld.ZhenMgr.GetNodeDef(System.String)">
+  GetNodeDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenNodeDef GetNodeDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenNodeDef.html">ZhenNodeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetNodeLevelInfo_" data-uid="XiaWorld.ZhenMgr.GetNodeLevelInfo*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetNodeLevelInfo_System_Int32_" data-uid="XiaWorld.ZhenMgr.GetNodeLevelInfo(System.Int32)">
+  GetNodeLevelInfo(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NodeLevelInfoDef GetNodeLevelInfo(int level)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>level</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NodeLevelInfoDef.html">NodeLevelInfoDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetNodeTypeInfo_" data-uid="XiaWorld.ZhenMgr.GetNodeTypeInfo*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetNodeTypeInfo_System_String_" data-uid="XiaWorld.ZhenMgr.GetNodeTypeInfo(System.String)">
+  GetNodeTypeInfo(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NodeTypeInfoDef GetNodeTypeInfo(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NodeTypeInfoDef.html">NodeTypeInfoDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetPressure_" data-uid="XiaWorld.ZhenMgr.GetPressure*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetPressure_XiaWorld_ZhenMgr_ZhenShape_" data-uid="XiaWorld.ZhenMgr.GetPressure(XiaWorld.ZhenMgr.ZhenShape)">
+  GetPressure(ZhenShape)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetPressure(ZhenMgr.ZhenShape shape)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetSchemeIdsFromCoreNpcId_" data-uid="XiaWorld.ZhenMgr.GetSchemeIdsFromCoreNpcId*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetSchemeIdsFromCoreNpcId_System_Int32_" data-uid="XiaWorld.ZhenMgr.GetSchemeIdsFromCoreNpcId(System.Int32)">
+  GetSchemeIdsFromCoreNpcId(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; GetSchemeIdsFromCoreNpcId(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetSlotDef_" data-uid="XiaWorld.ZhenMgr.GetSlotDef*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetSlotDef_System_String_" data-uid="XiaWorld.ZhenMgr.GetSlotDef(System.String)">
+  GetSlotDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenSlotDef GetSlotDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenSlotDef.html">ZhenSlotDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetSlotPropertyDef_" data-uid="XiaWorld.ZhenMgr.GetSlotPropertyDef*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetSlotPropertyDef_System_String_" data-uid="XiaWorld.ZhenMgr.GetSlotPropertyDef(System.String)">
+  GetSlotPropertyDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SlotPropertyDef GetSlotPropertyDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SlotPropertyDef.html">SlotPropertyDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetSlotPropertyVDef_" data-uid="XiaWorld.ZhenMgr.GetSlotPropertyVDef*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetSlotPropertyVDef_System_String_" data-uid="XiaWorld.ZhenMgr.GetSlotPropertyVDef(System.String)">
+  GetSlotPropertyVDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SlotPropertyVDef GetSlotPropertyVDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SlotPropertyVDef.html">SlotPropertyVDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetSlotSuitDef_" data-uid="XiaWorld.ZhenMgr.GetSlotSuitDef*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetSlotSuitDef_System_String_" data-uid="XiaWorld.ZhenMgr.GetSlotSuitDef(System.String)">
+  GetSlotSuitDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SlotSuitDef GetSlotSuitDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SlotSuitDef.html">SlotSuitDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetSlotSuitEffectV_" data-uid="XiaWorld.ZhenMgr.GetSlotSuitEffectV*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetSlotSuitEffectV_XiaWorld_ZhenMgr_ZhenShape_System_Collections_Generic_List_System_String__" data-uid="XiaWorld.ZhenMgr.GetSlotSuitEffectV(XiaWorld.ZhenMgr.ZhenShape,System.Collections.Generic.List{System.String})">
+  GetSlotSuitEffectV(ZhenShape, List&lt;string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, float&gt; GetSlotSuitEffectV(ZhenMgr.ZhenShape shape, List&lt;string&gt; useableSlotSuit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+    <dt><code>useableSlotSuit</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetSlotSuitSimpleLinkInfoWithName_" data-uid="XiaWorld.ZhenMgr.GetSlotSuitSimpleLinkInfoWithName*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetSlotSuitSimpleLinkInfoWithName_XiaWorld_SlotSuitDef_XiaWorld_ZhenMgr_ZhenShape_System_Boolean__" data-uid="XiaWorld.ZhenMgr.GetSlotSuitSimpleLinkInfoWithName(XiaWorld.SlotSuitDef,XiaWorld.ZhenMgr.ZhenShape,System.Boolean@)">
+  GetSlotSuitSimpleLinkInfoWithName(SlotSuitDef, ZhenShape, out bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetSlotSuitSimpleLinkInfoWithName(SlotSuitDef def, ZhenMgr.ZhenShape shape, out bool allok)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.SlotSuitDef.html">SlotSuitDef</a></dt>
+    <dd></dd>
+    <dt><code>shape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+    <dt><code>allok</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetStability_" data-uid="XiaWorld.ZhenMgr.GetStability*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetStability_XiaWorld_ZhenMgr_ZhenShape_" data-uid="XiaWorld.ZhenMgr.GetStability(XiaWorld.ZhenMgr.ZhenShape)">
+  GetStability(ZhenShape)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetStability(ZhenMgr.ZhenShape shape)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetSuitDef_" data-uid="XiaWorld.ZhenMgr.GetSuitDef*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetSuitDef_System_String_" data-uid="XiaWorld.ZhenMgr.GetSuitDef(System.String)">
+  GetSuitDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenSuitDef GetSuitDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenSuitDef.html">ZhenSuitDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZRAddDuration_" data-uid="XiaWorld.ZhenMgr.GetZRAddDuration*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZRAddDuration_XiaWorld_ZhenMgr_Zhen_" data-uid="XiaWorld.ZhenMgr.GetZRAddDuration(XiaWorld.ZhenMgr.Zhen)">
+  GetZRAddDuration(Zhen)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetZRAddDuration(ZhenMgr.Zhen z)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZRPoint_" data-uid="XiaWorld.ZhenMgr.GetZRPoint*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZRPoint_XiaWorld_ZhenMgr_Zhen_" data-uid="XiaWorld.ZhenMgr.GetZRPoint(XiaWorld.ZhenMgr.Zhen)">
+  GetZRPoint(Zhen)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetZRPoint(ZhenMgr.Zhen z)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhen_" data-uid="XiaWorld.ZhenMgr.GetZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhen_System_Int32_" data-uid="XiaWorld.ZhenMgr.GetZhen(System.Int32)">
+  GetZhen(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.Zhen GetZhen(int nZhenID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nZhenID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhen_" data-uid="XiaWorld.ZhenMgr.GetZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhen_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.GetZhen(XiaWorld.Npc)">
+  GetZhen(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.Zhen GetZhen(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenPropertyDesc_" data-uid="XiaWorld.ZhenMgr.GetZhenPropertyDesc*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenPropertyDesc_XiaWorld_ZhenMgr_Zhen_System_Boolean_" data-uid="XiaWorld.ZhenMgr.GetZhenPropertyDesc(XiaWorld.ZhenMgr.Zhen,System.Boolean)">
+  GetZhenPropertyDesc(Zhen, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetZhenPropertyDesc(ZhenMgr.Zhen z, bool skipSpecialThree = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>skipSpecialThree</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>是否跳过阵法规模，阵法负荷，阵法稳定度</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenPropertyVToolTip_" data-uid="XiaWorld.ZhenMgr.GetZhenPropertyVToolTip*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenPropertyVToolTip_XiaWorld_ZhenMgr_Zhen_System_String_" data-uid="XiaWorld.ZhenMgr.GetZhenPropertyVToolTip(XiaWorld.ZhenMgr.Zhen,System.String)">
+  GetZhenPropertyVToolTip(Zhen, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetZhenPropertyVToolTip(ZhenMgr.Zhen z, string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenScheme_" data-uid="XiaWorld.ZhenMgr.GetZhenScheme*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenScheme_System_Int32_" data-uid="XiaWorld.ZhenMgr.GetZhenScheme(System.Int32)">
+  GetZhenScheme(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.ZhenScheme GetZhenScheme(int nID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenScheme.html">ZhenScheme</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenShape_" data-uid="XiaWorld.ZhenMgr.GetZhenShape*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenShape_System_Int32_" data-uid="XiaWorld.ZhenMgr.GetZhenShape(System.Int32)">
+  GetZhenShape(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.ZhenShape GetZhenShape(int nZsID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nZsID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenSkillCostLing_" data-uid="XiaWorld.ZhenMgr.GetZhenSkillCostLing*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenSkillCostLing_XiaWorld_ZhenMgr_Zhen_XiaWorld_Fight_FightSkillDef_" data-uid="XiaWorld.ZhenMgr.GetZhenSkillCostLing(XiaWorld.ZhenMgr.Zhen,XiaWorld.Fight.FightSkillDef)">
+  GetZhenSkillCostLing(Zhen, FightSkillDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetZhenSkillCostLing(ZhenMgr.Zhen z, FightSkillDef def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>def</code> <a class="xref" href="XiaWorld.Fight.FightSkillDef.html">FightSkillDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenSlotSuitInfoStr_" data-uid="XiaWorld.ZhenMgr.GetZhenSlotSuitInfoStr*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenSlotSuitInfoStr_XiaWorld_SlotSuitDef_System_Collections_Generic_List_System_String__System_Boolean_System_String_" data-uid="XiaWorld.ZhenMgr.GetZhenSlotSuitInfoStr(XiaWorld.SlotSuitDef,System.Collections.Generic.List{System.String},System.Boolean,System.String)">
+  GetZhenSlotSuitInfoStr(SlotSuitDef, List&lt;string&gt;, bool, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void GetZhenSlotSuitInfoStr(SlotSuitDef def, List&lt;string&gt; l, bool addDisplayName = true, string color = &quot;99FF00&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.SlotSuitDef.html">SlotSuitDef</a></dt>
+    <dd></dd>
+    <dt><code>l</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>addDisplayName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>color</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenSlotSuitInfoStr_" data-uid="XiaWorld.ZhenMgr.GetZhenSlotSuitInfoStr*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenSlotSuitInfoStr_XiaWorld_ZhenMgr_ZhenShape_" data-uid="XiaWorld.ZhenMgr.GetZhenSlotSuitInfoStr(XiaWorld.ZhenMgr.ZhenShape)">
+  GetZhenSlotSuitInfoStr(ZhenShape)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetZhenSlotSuitInfoStr(ZhenMgr.ZhenShape shape)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenSuitInfoStr_" data-uid="XiaWorld.ZhenMgr.GetZhenSuitInfoStr*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenSuitInfoStr_System_String_XiaWorld_ZhenMgr_SuitInfo_System_Int32_System_Boolean_" data-uid="XiaWorld.ZhenMgr.GetZhenSuitInfoStr(System.String,XiaWorld.ZhenMgr.SuitInfo,System.Int32,System.Boolean)">
+  GetZhenSuitInfoStr(string, SuitInfo, int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetZhenSuitInfoStr(string suitName, ZhenMgr.SuitInfo suitInfo, int huajieCount, bool show = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>suitName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>suitInfo</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.SuitInfo.html">SuitInfo</a></dt>
+    <dd></dd>
+    <dt><code>huajieCount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>show</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_GetZhenSuitInfoStr_" data-uid="XiaWorld.ZhenMgr.GetZhenSuitInfoStr*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_GetZhenSuitInfoStr_XiaWorld_ZhenMgr_Zhen_" data-uid="XiaWorld.ZhenMgr.GetZhenSuitInfoStr(XiaWorld.ZhenMgr.Zhen)">
+  GetZhenSuitInfoStr(Zhen)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetZhenSuitInfoStr(ZhenMgr.Zhen z)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_HitZhen_" data-uid="XiaWorld.ZhenMgr.HitZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_HitZhen_XiaWorld_ZhenMgr_Zhen_System_Single_XiaWorld_DamageInfo_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.HitZhen(XiaWorld.ZhenMgr.Zhen,System.Single,XiaWorld.DamageInfo,XiaWorld.Npc)">
+  HitZhen(Zhen, float, DamageInfo, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float HitZhen(ZhenMgr.Zhen z, float v, DamageInfo damageinfo, Npc hit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>damageinfo</code> <a class="xref" href="XiaWorld.DamageInfo.html">DamageInfo</a></dt>
+    <dd></dd>
+    <dt><code>hit</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_ImportShape_" data-uid="XiaWorld.ZhenMgr.ImportShape*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_ImportShape_System_String_System_String_System_String_" data-uid="XiaWorld.ZhenMgr.ImportShape(System.String,System.String,System.String)">
+  ImportShape(string, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>系统级的shape</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.ZhenShape ImportShape(string shapeName, string shapeInfo, string descript = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shapeName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>shapeInfo</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>descript</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Init_" data-uid="XiaWorld.ZhenMgr.Init*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Init" data-uid="XiaWorld.ZhenMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_IsNear_" data-uid="XiaWorld.ZhenMgr.IsNear*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_IsNear_System_Int32_System_Int32_System_Int32_System_Int32_" data-uid="XiaWorld.ZhenMgr.IsNear(System.Int32,System.Int32,System.Int32,System.Int32)">
+  IsNear(int, int, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsNear(int x1, int y1, int x2, int y2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>x1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>y1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>x2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>y2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_IsOnlyNodeUnlock_" data-uid="XiaWorld.ZhenMgr.IsOnlyNodeUnlock*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_IsOnlyNodeUnlock" data-uid="XiaWorld.ZhenMgr.IsOnlyNodeUnlock">
+  IsOnlyNodeUnlock()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsOnlyNodeUnlock()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_IsShapeUseByZhen_" data-uid="XiaWorld.ZhenMgr.IsShapeUseByZhen*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_IsShapeUseByZhen_System_Int32_" data-uid="XiaWorld.ZhenMgr.IsShapeUseByZhen(System.Int32)">
+  IsShapeUseByZhen(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsShapeUseByZhen(int nShapeID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nShapeID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_IsShapeUseByZhenScheme_" data-uid="XiaWorld.ZhenMgr.IsShapeUseByZhenScheme*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_IsShapeUseByZhenScheme_System_Int32_" data-uid="XiaWorld.ZhenMgr.IsShapeUseByZhenScheme(System.Int32)">
+  IsShapeUseByZhenScheme(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsShapeUseByZhenScheme(int nShapeID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nShapeID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_IsZhenNodeActive_" data-uid="XiaWorld.ZhenMgr.IsZhenNodeActive*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_IsZhenNodeActive_XiaWorld_ZhenNodeDef_" data-uid="XiaWorld.ZhenMgr.IsZhenNodeActive(XiaWorld.ZhenNodeDef)">
+  IsZhenNodeActive(ZhenNodeDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsZhenNodeActive(ZhenNodeDef def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.ZhenNodeDef.html">ZhenNodeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_IsZhenNodeReveal_" data-uid="XiaWorld.ZhenMgr.IsZhenNodeReveal*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_IsZhenNodeReveal_XiaWorld_ZhenMgr_Zhen_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.IsZhenNodeReveal(XiaWorld.ZhenMgr.Zhen,XiaWorld.Npc)">
+  IsZhenNodeReveal(Zhen, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsZhenNodeReveal(ZhenMgr.Zhen z, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_JointJian_" data-uid="XiaWorld.ZhenMgr.JointJian*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_JointJian_XiaWorld_ZhenMgr_Zhen_System_Single_" data-uid="XiaWorld.ZhenMgr.JointJian(XiaWorld.ZhenMgr.Zhen,System.Single)">
+  JointJian(Zhen, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void JointJian(ZhenMgr.Zhen z, float scale)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_JointJianOverride_" data-uid="XiaWorld.ZhenMgr.JointJianOverride*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_JointJianOverride_XiaWorld_ZhenMgr_Zhen_System_Single_" data-uid="XiaWorld.ZhenMgr.JointJianOverride(XiaWorld.ZhenMgr.Zhen,System.Single)">
+  JointJianOverride(Zhen, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void JointJianOverride(ZhenMgr.Zhen z, float scale)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_JointSkill_" data-uid="XiaWorld.ZhenMgr.JointSkill*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_JointSkill_XiaWorld_ZhenMgr_Zhen_System_Single_" data-uid="XiaWorld.ZhenMgr.JointSkill(XiaWorld.ZhenMgr.Zhen,System.Single)">
+  JointSkill(Zhen, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void JointSkill(ZhenMgr.Zhen z, float scale)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_JointSkillOverride_" data-uid="XiaWorld.ZhenMgr.JointSkillOverride*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_JointSkillOverride_XiaWorld_ZhenMgr_Zhen_System_Single_" data-uid="XiaWorld.ZhenMgr.JointSkillOverride(XiaWorld.ZhenMgr.Zhen,System.Single)">
+  JointSkillOverride(Zhen, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void JointSkillOverride(ZhenMgr.Zhen z, float scale)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_LingqiZhuru_" data-uid="XiaWorld.ZhenMgr.LingqiZhuru*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_LingqiZhuru_XiaWorld_ZhenMgr_Zhen_System_Single_" data-uid="XiaWorld.ZhenMgr.LingqiZhuru(XiaWorld.ZhenMgr.Zhen,System.Single)">
+  LingqiZhuru(Zhen, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LingqiZhuru(ZhenMgr.Zhen z, float lastTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>lastTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Load_" data-uid="XiaWorld.ZhenMgr.Load*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.ZhenMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_LoadSetting_" data-uid="XiaWorld.ZhenMgr.LoadSetting*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_LoadSetting" data-uid="XiaWorld.ZhenMgr.LoadSetting">
+  LoadSetting()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void LoadSetting()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_MarkZhenSchemeChange_" data-uid="XiaWorld.ZhenMgr.MarkZhenSchemeChange*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_MarkZhenSchemeChange" data-uid="XiaWorld.ZhenMgr.MarkZhenSchemeChange">
+  MarkZhenSchemeChange()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MarkZhenSchemeChange()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_OnNpcDeath_" data-uid="XiaWorld.ZhenMgr.OnNpcDeath*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_OnNpcDeath_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.OnNpcDeath(XiaWorld.Npc)">
+  OnNpcDeath(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnNpcDeath(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_OnNpcLostAct_" data-uid="XiaWorld.ZhenMgr.OnNpcLostAct*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_OnNpcLostAct_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.OnNpcLostAct(XiaWorld.Npc)">
+  OnNpcLostAct(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnNpcLostAct(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_OnStep_" data-uid="XiaWorld.ZhenMgr.OnStep*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_OnStep_System_Single_" data-uid="XiaWorld.ZhenMgr.OnStep(System.Single)">
+  OnStep(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnStep(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_OnZhenLingAdd_" data-uid="XiaWorld.ZhenMgr.OnZhenLingAdd*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_OnZhenLingAdd_XiaWorld_ZhenMgr_Zhen_System_Single_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.OnZhenLingAdd(XiaWorld.ZhenMgr.Zhen,System.Single,XiaWorld.Npc)">
+  OnZhenLingAdd(Zhen, float, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnZhenLingAdd(ZhenMgr.Zhen z, float add, Npc from)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>from</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_OnZhenNpcPosChange_" data-uid="XiaWorld.ZhenMgr.OnZhenNpcPosChange*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_OnZhenNpcPosChange_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.OnZhenNpcPosChange(XiaWorld.Npc)">
+  OnZhenNpcPosChange(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnZhenNpcPosChange(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_RecoverZhenSkillCD_" data-uid="XiaWorld.ZhenMgr.RecoverZhenSkillCD*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_RecoverZhenSkillCD_XiaWorld_ZhenMgr_Zhen_" data-uid="XiaWorld.ZhenMgr.RecoverZhenSkillCD(XiaWorld.ZhenMgr.Zhen)">
+  RecoverZhenSkillCD(Zhen)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RecoverZhenSkillCD(ZhenMgr.Zhen z)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_ReduceStability_" data-uid="XiaWorld.ZhenMgr.ReduceStability*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_ReduceStability_XiaWorld_ZhenMgr_Zhen_System_Single_" data-uid="XiaWorld.ZhenMgr.ReduceStability(XiaWorld.ZhenMgr.Zhen,System.Single)">
+  ReduceStability(Zhen, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ReduceStability(ZhenMgr.Zhen z, float reduce)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>reduce</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_ReduceZhenStabilityAddp_" data-uid="XiaWorld.ZhenMgr.ReduceZhenStabilityAddp*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_ReduceZhenStabilityAddp_System_Single_" data-uid="XiaWorld.ZhenMgr.ReduceZhenStabilityAddp(System.Single)">
+  ReduceZhenStabilityAddp(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ReduceZhenStabilityAddp(float addp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>addp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_RemoveZhenEffect_" data-uid="XiaWorld.ZhenMgr.RemoveZhenEffect*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_RemoveZhenEffect_XiaWorld_ZhenMgr_Zhen_XiaWorld_Npc_" data-uid="XiaWorld.ZhenMgr.RemoveZhenEffect(XiaWorld.ZhenMgr.Zhen,XiaWorld.Npc)">
+  RemoveZhenEffect(Zhen, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveZhenEffect(ZhenMgr.Zhen z, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_RevealNode_" data-uid="XiaWorld.ZhenMgr.RevealNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_RevealNode_XiaWorld_ZhenMgr_Zhen_System_Single_" data-uid="XiaWorld.ZhenMgr.RevealNode(XiaWorld.ZhenMgr.Zhen,System.Single)">
+  RevealNode(Zhen, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RevealNode(ZhenMgr.Zhen z, float rate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+    <dt><code>rate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_RevealNode_Random_" data-uid="XiaWorld.ZhenMgr.RevealNode_Random*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_RevealNode_Random_XiaWorld_ZhenMgr_Zhen_" data-uid="XiaWorld.ZhenMgr.RevealNode_Random(XiaWorld.ZhenMgr.Zhen)">
+  RevealNode_Random(Zhen)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RevealNode_Random(ZhenMgr.Zhen z)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>z</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.Zhen.html">Zhen</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_Save_" data-uid="XiaWorld.ZhenMgr.Save*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.ZhenMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_SetAvaliablePos_" data-uid="XiaWorld.ZhenMgr.SetAvaliablePos*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_SetAvaliablePos_XiaWorld_Npc_Vector3_" data-uid="XiaWorld.ZhenMgr.SetAvaliablePos(XiaWorld.Npc,Vector3)">
+  SetAvaliablePos(Npc, Vector3)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 SetAvaliablePos(Npc npc, Vector3 pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>pos</code> <span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_SetShapeNode_" data-uid="XiaWorld.ZhenMgr.SetShapeNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_SetShapeNode_XiaWorld_ZhenMgr_ZhenShape_System_Collections_Generic_List_XiaWorld_ZhenMgr_ZhenShape_Node__" data-uid="XiaWorld.ZhenMgr.SetShapeNode(XiaWorld.ZhenMgr.ZhenShape,System.Collections.Generic.List{XiaWorld.ZhenMgr.ZhenShape.Node})">
+  SetShapeNode(ZhenShape, List&lt;Node&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>nodes里的数据是会做调整的，要传新new的进来</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ZhenMgr.ZhenShape SetShapeNode(ZhenMgr.ZhenShape shape, List&lt;ZhenMgr.ZhenShape.Node&gt; nodes)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+    <dt><code>nodes</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.Node.html">Node</a>&gt;</dt>
+    <dd><p>nodes里的数据是会做调整的，要传新new的进来</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_ShapeInfo2Nodes_" data-uid="XiaWorld.ZhenMgr.ShapeInfo2Nodes*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_ShapeInfo2Nodes_System_String_" data-uid="XiaWorld.ZhenMgr.ShapeInfo2Nodes(System.String)">
+  ShapeInfo2Nodes(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;ZhenMgr.ZhenShape.Node&gt; ShapeInfo2Nodes(string shapeInfo)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shapeInfo</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.Node.html">Node</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_UnlockAllZhenNode_" data-uid="XiaWorld.ZhenMgr.UnlockAllZhenNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_UnlockAllZhenNode" data-uid="XiaWorld.ZhenMgr.UnlockAllZhenNode">
+  UnlockAllZhenNode()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnlockAllZhenNode()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_UnlockZhenNode_" data-uid="XiaWorld.ZhenMgr.UnlockZhenNode*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_UnlockZhenNode_System_String_" data-uid="XiaWorld.ZhenMgr.UnlockZhenNode(System.String)">
+  UnlockZhenNode(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnlockZhenNode(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ZhenMgr_ZhenSuitEffectDescript_" data-uid="XiaWorld.ZhenMgr.ZhenSuitEffectDescript*"></a>
+
+  <h3 id="XiaWorld_ZhenMgr_ZhenSuitEffectDescript_XiaWorld_ZhenSuitEffect_" data-uid="XiaWorld.ZhenMgr.ZhenSuitEffectDescript(XiaWorld.ZhenSuitEffect)">
+  ZhenSuitEffectDescript(ZhenSuitEffect)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string ZhenSuitEffectDescript(ZhenSuitEffect e)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.ZhenSuitEffect.html">ZhenSuitEffect</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

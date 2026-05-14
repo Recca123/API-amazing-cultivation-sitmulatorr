@@ -1,0 +1,657 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class BehaviourBase | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class BehaviourBase | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.BehaviourBase">
+
+
+
+  <h1 id="XiaWorld_BehaviourBase" data-uid="XiaWorld.BehaviourBase" class="text-break">
+Class BehaviourBase  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class BehaviourBase</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">BehaviourBase</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.BehaviourAbsorbGong.html">BehaviourAbsorbGong</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourAbsorbLing.html">BehaviourAbsorbLing</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourAlarmbell.html">BehaviourAlarmbell</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourAnimalEatFood.html">BehaviourAnimalEatFood</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourAnimalFollow.html">BehaviourAnimalFollow</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourAnimalTakeRest.html">BehaviourAnimalTakeRest</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBAnimalFree.html">BehaviourBAnimalFree</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBagBeg.html">BehaviourBagBeg</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBasePractice.html">BehaviourBasePractice</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBodyTuna.html">BehaviourBodyTuna</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBodyTunaManual.html">BehaviourBodyTunaManual</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBrokenNeck.html">BehaviourBrokenNeck</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBuild.html">BehaviourBuild</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBuildBody.html">BehaviourBuildBody</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourBuryHim.html">BehaviourBuryHim</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourCangJingGe.html">BehaviourCangJingGe</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourCarry.html">BehaviourCarry</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourCarryToBed.html">BehaviourCarryToBed</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourCarryWater.html">BehaviourCarryWater</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourCleanFloor.html">BehaviourCleanFloor</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourCloseTo.html">BehaviourCloseTo</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourCutoff.html">BehaviourCutoff</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourDismantle.html">BehaviourDismantle</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourDrinkWater.html">BehaviourDrinkWater</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourEatFood.html">BehaviourEatFood</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourEatItem.html">BehaviourEatItem</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourEatPractice.html">BehaviourEatPractice</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourEquipItem.html">BehaviourEquipItem</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourExplore.html">BehaviourExplore</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourFeedHim.html">BehaviourFeedHim</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourFightWait.html">BehaviourFightWait</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourFixBuilding.html">BehaviourFixBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourFree.html">BehaviourFree</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourGetFun.html">BehaviourGetFun</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourGoFishing.html">BehaviourGoFishing</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourGoMapExplore.html">BehaviourGoMapExplore</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourGotoAndStay.html">BehaviourGotoAndStay</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourHarvest.html">BehaviourHarvest</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourHunting.html">BehaviourHunting</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourIamDemon.html">BehaviourIamDemon</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourInZhen.html">BehaviourInZhen</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourJGTunShi.html">BehaviourJGTunShi</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourJustIdle.html">BehaviourJustIdle</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourLeaveMap.html">BehaviourLeaveMap</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMakeItem.html">BehaviourMakeItem</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMasterHelp.html">BehaviourMasterHelp</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMelting.html">BehaviourMelting</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMine.html">BehaviourMine</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMoveBuilding.html">BehaviourMoveBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMoveNpc.html">BehaviourMoveNpc</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMoveThingTo.html">BehaviourMoveThingTo</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMoveTo.html">BehaviourMoveTo</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourMoveToBed.html">BehaviourMoveToBed</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourNY_Jingguai.html">BehaviourNY_Jingguai</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourNY_Zhuyao.html">BehaviourNY_Zhuyao</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourOutFire.html">BehaviourOutFire</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourPlant.html">BehaviourPlant</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourRPGNpcAI.html">BehaviourRPGNpcAI</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourReceiveApprentice.html">BehaviourReceiveApprentice</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourRefiningFabao.html">BehaviourRefiningFabao</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourRemoveFloor.html">BehaviourRemoveFloor</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourRobBody.html">BehaviourRobBody</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourRobItem.html">BehaviourRobItem</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourSacrifice.html">BehaviourSacrifice</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourSeach.html">BehaviourSeach</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourSimpleAction.html">BehaviourSimpleAction</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourSimpleCMDAction.html">BehaviourSimpleCMDAction</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourSlaughter.html">BehaviourSlaughter</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourStudyThing.html">BehaviourStudyThing</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourTakeRest.html">BehaviourTakeRest</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourTeachHim.html">BehaviourTeachHim</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourTreatHim.html">BehaviourTreatHim</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourTryTalk.html">BehaviourTryTalk</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourWalkHelp.html">BehaviourWalkHelp</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourWorkerPerform.html">BehaviourWorkerPerform</a></div>
+      <div><a class="xref" href="XiaWorld.BehaviourZhenAction.html">BehaviourZhenAction</a></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_BehaviourBase__ctor_" data-uid="XiaWorld.BehaviourBase.#ctor*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase__ctor_XiaWorld_g_emBehaviourKind_XiaWorld_g_emBehaviourWorkKind_System_Int32_" data-uid="XiaWorld.BehaviourBase.#ctor(XiaWorld.g_emBehaviourKind,XiaWorld.g_emBehaviourWorkKind,System.Int32)">
+  BehaviourBase(g_emBehaviourKind, g_emBehaviourWorkKind, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public BehaviourBase(g_emBehaviourKind kind, g_emBehaviourWorkKind workkind, int MPriority = 3)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emBehaviourKind.html">g_emBehaviourKind</a></dt>
+    <dd></dd>
+    <dt><code>workkind</code> <a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+    <dt><code>MPriority</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_BehaviourBase_NotChangeP" data-uid="XiaWorld.BehaviourBase.NotChangeP">
+  NotChangeP
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool NotChangeP</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_BehaviourBase_BehaviourKind_" data-uid="XiaWorld.BehaviourBase.BehaviourKind*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_BehaviourKind" data-uid="XiaWorld.BehaviourBase.BehaviourKind">
+  BehaviourKind
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emBehaviourKind BehaviourKind { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emBehaviourKind.html">g_emBehaviourKind</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_BehaviourWorkKind_" data-uid="XiaWorld.BehaviourBase.BehaviourWorkKind*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_BehaviourWorkKind" data-uid="XiaWorld.BehaviourBase.BehaviourWorkKind">
+  BehaviourWorkKind
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emBehaviourWorkKind BehaviourWorkKind { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_ChildPriority_" data-uid="XiaWorld.BehaviourBase.ChildPriority*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_ChildPriority" data-uid="XiaWorld.BehaviourBase.ChildPriority">
+  ChildPriority
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ChildPriority { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_IsBan_" data-uid="XiaWorld.BehaviourBase.IsBan*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_IsBan" data-uid="XiaWorld.BehaviourBase.IsBan">
+  IsBan
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsBan { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_IsEnable_" data-uid="XiaWorld.BehaviourBase.IsEnable*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_IsEnable" data-uid="XiaWorld.BehaviourBase.IsEnable">
+  IsEnable
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsEnable { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_MainPriority_" data-uid="XiaWorld.BehaviourBase.MainPriority*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_MainPriority" data-uid="XiaWorld.BehaviourBase.MainPriority">
+  MainPriority
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MainPriority { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_Priority_" data-uid="XiaWorld.BehaviourBase.Priority*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_Priority" data-uid="XiaWorld.BehaviourBase.Priority">
+  Priority
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Priority { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_BehaviourBase_ChangeChildPriority_" data-uid="XiaWorld.BehaviourBase.ChangeChildPriority*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_ChangeChildPriority_System_Int32_" data-uid="XiaWorld.BehaviourBase.ChangeChildPriority(System.Int32)">
+  ChangeChildPriority(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ChangeChildPriority(int p)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_ChangeMainPriority_" data-uid="XiaWorld.BehaviourBase.ChangeMainPriority*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_ChangeMainPriority_System_Int32_" data-uid="XiaWorld.BehaviourBase.ChangeMainPriority(System.Int32)">
+  ChangeMainPriority(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ChangeMainPriority(int p)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_Check_" data-uid="XiaWorld.BehaviourBase.Check*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_Check_XiaWorld_Npc_System_Int32_System_Boolean_" data-uid="XiaWorld.BehaviourBase.Check(XiaWorld.Npc,System.Int32,System.Boolean)">
+  Check(Npc, int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual JobBase Check(Npc npc, int seachr = 10000, bool tryfind = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>seachr</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>tryfind</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_BehaviourBase_UpdatePriority_" data-uid="XiaWorld.BehaviourBase.UpdatePriority*"></a>
+
+  <h3 id="XiaWorld_BehaviourBase_UpdatePriority" data-uid="XiaWorld.BehaviourBase.UpdatePriority">
+  UpdatePriority()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdatePriority()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

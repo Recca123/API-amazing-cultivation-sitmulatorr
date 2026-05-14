@@ -1,0 +1,4468 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class OutspreadMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class OutspreadMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.OutspreadMgr">
+
+
+
+  <h1 id="XiaWorld_OutspreadMgr" data-uid="XiaWorld.OutspreadMgr" class="text-break">
+Class OutspreadMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class OutspreadMgr : IManagerModule_LoopInterval&lt;OutspreadMgr&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval.html">IManagerModule_LoopInterval</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval-1.html">IManagerModule_LoopInterval</a>&lt;<a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>&gt;</div>
+      <div><span class="xref">OutspreadMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_OutspreadMgr_Statue" data-uid="XiaWorld.OutspreadMgr.Statue">
+  Statue
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string Statue = &quot;Statue&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_OutspreadMgr__DEBUG" data-uid="XiaWorld.OutspreadMgr._DEBUG">
+  _DEBUG
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool _DEBUG</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_OutspreadMgr_BuildCostReducep_" data-uid="XiaWorld.OutspreadMgr.BuildCostReducep*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_BuildCostReducep" data-uid="XiaWorld.OutspreadMgr.BuildCostReducep">
+  BuildCostReducep
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float BuildCostReducep { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Build_Mat_Need_Scale_" data-uid="XiaWorld.OutspreadMgr.Build_Mat_Need_Scale*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Build_Mat_Need_Scale" data-uid="XiaWorld.OutspreadMgr.Build_Mat_Need_Scale">
+  Build_Mat_Need_Scale
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Build_Mat_Need_Scale { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_DEBUG_" data-uid="XiaWorld.OutspreadMgr.DEBUG*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_DEBUG" data-uid="XiaWorld.OutspreadMgr.DEBUG">
+  DEBUG
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool DEBUG { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GodCityAdd_" data-uid="XiaWorld.OutspreadMgr.GodCityAdd*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GodCityAdd" data-uid="XiaWorld.OutspreadMgr.GodCityAdd">
+  GodCityAdd
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GodCityAdd { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Influence_" data-uid="XiaWorld.OutspreadMgr.Influence*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Influence" data-uid="XiaWorld.OutspreadMgr.Influence">
+  Influence
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Influence { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_KnowLike_" data-uid="XiaWorld.OutspreadMgr.KnowLike*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_KnowLike" data-uid="XiaWorld.OutspreadMgr.KnowLike">
+  KnowLike
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int KnowLike { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_LastSolveWay_" data-uid="XiaWorld.OutspreadMgr.LastSolveWay*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_LastSolveWay" data-uid="XiaWorld.OutspreadMgr.LastSolveWay">
+  LastSolveWay
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, int&gt; LastSolveWay { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_LoopInterval_" data-uid="XiaWorld.OutspreadMgr.LoopInterval*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_LoopInterval" data-uid="XiaWorld.OutspreadMgr.LoopInterval">
+  LoopInterval
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override float LoopInterval { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Moving_" data-uid="XiaWorld.OutspreadMgr.Moving*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Moving" data-uid="XiaWorld.OutspreadMgr.Moving">
+  Moving
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;OutspreadMgr.MovingMember&gt; Moving { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.MovingMember.html">MovingMember</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_NoFightMap_" data-uid="XiaWorld.OutspreadMgr.NoFightMap*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_NoFightMap" data-uid="XiaWorld.OutspreadMgr.NoFightMap">
+  NoFightMap
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool NoFightMap { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_NoRPG_" data-uid="XiaWorld.OutspreadMgr.NoRPG*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_NoRPG" data-uid="XiaWorld.OutspreadMgr.NoRPG">
+  NoRPG
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool NoRPG { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Policy_Cost_Scale_" data-uid="XiaWorld.OutspreadMgr.Policy_Cost_Scale*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Policy_Cost_Scale" data-uid="XiaWorld.OutspreadMgr.Policy_Cost_Scale">
+  Policy_Cost_Scale
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Policy_Cost_Scale { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Policy_Interval_Scale_" data-uid="XiaWorld.OutspreadMgr.Policy_Interval_Scale*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Policy_Interval_Scale" data-uid="XiaWorld.OutspreadMgr.Policy_Interval_Scale">
+  Policy_Interval_Scale
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Policy_Interval_Scale { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_PopulationAddp_" data-uid="XiaWorld.OutspreadMgr.PopulationAddp*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_PopulationAddp" data-uid="XiaWorld.OutspreadMgr.PopulationAddp">
+  PopulationAddp
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float PopulationAddp { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_OutspreadMgr_AddDisasterAid_" data-uid="XiaWorld.OutspreadMgr.AddDisasterAid*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_AddDisasterAid_XiaWorld_OutspreadMgr_Region_System_Int32_System_Int32_" data-uid="XiaWorld.OutspreadMgr.AddDisasterAid(XiaWorld.OutspreadMgr.Region,System.Int32,System.Int32)">
+  AddDisasterAid(Region, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddDisasterAid(OutspreadMgr.Region region, int aid, int fromSchool)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>aid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>fromSchool</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_AddInfluence_" data-uid="XiaWorld.OutspreadMgr.AddInfluence*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_AddInfluence_System_Int32_" data-uid="XiaWorld.OutspreadMgr.AddInfluence(System.Int32)">
+  AddInfluence(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddInfluence(int add)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_AddItem2Map4Lua_" data-uid="XiaWorld.OutspreadMgr.AddItem2Map4Lua*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_AddItem2Map4Lua_System_String_System_Int32_" data-uid="XiaWorld.OutspreadMgr.AddItem2Map4Lua(System.String,System.Int32)">
+  AddItem2Map4Lua(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddItem2Map4Lua(string item, int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_AddMember_" data-uid="XiaWorld.OutspreadMgr.AddMember*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_AddMember_XiaWorld_OutspreadMgr_Region_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.AddMember(XiaWorld.OutspreadMgr.Region,XiaWorld.Npc)">
+  AddMember(Region, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AddMember(OutspreadMgr.Region region, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_AfterLoad_" data-uid="XiaWorld.OutspreadMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_AfterLoad_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.OutspreadMgr.AfterLoad(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CanAdd_" data-uid="XiaWorld.OutspreadMgr.CanAdd*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CanAdd_XiaWorld_OutspreadMgr_Region_System_Int32_System_String_XiaWorld_OutsBuildType_System_Boolean_System_Boolean_" data-uid="XiaWorld.OutspreadMgr.CanAdd(XiaWorld.OutspreadMgr.Region,System.Int32,System.String,XiaWorld.OutsBuildType,System.Boolean,System.Boolean)">
+  CanAdd(Region, int, string, OutsBuildType, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanAdd(OutspreadMgr.Region region, int idx, string build, OutsBuildType buildTypeNeed, bool replace, bool free)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>build</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>buildTypeNeed</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>replace</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>free</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CanAddErrorCodeDesc_" data-uid="XiaWorld.OutspreadMgr.CanAddErrorCodeDesc*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CanAddErrorCodeDesc_System_Int32_" data-uid="XiaWorld.OutspreadMgr.CanAddErrorCodeDesc(System.Int32)">
+  CanAddErrorCodeDesc(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string CanAddErrorCodeDesc(int code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CanAdd_WithErrorCode_" data-uid="XiaWorld.OutspreadMgr.CanAdd_WithErrorCode*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CanAdd_WithErrorCode_XiaWorld_OutspreadMgr_Region_System_Int32_System_String_XiaWorld_OutsBuildType_System_Boolean_System_Boolean_" data-uid="XiaWorld.OutspreadMgr.CanAdd_WithErrorCode(XiaWorld.OutspreadMgr.Region,System.Int32,System.String,XiaWorld.OutsBuildType,System.Boolean,System.Boolean)">
+  CanAdd_WithErrorCode(Region, int, string, OutsBuildType, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CanAdd_WithErrorCode(OutspreadMgr.Region region, int idx, string build, OutsBuildType buildTypeNeed, bool replace, bool free)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>build</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>buildTypeNeed</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>replace</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>free</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CanCostItem_" data-uid="XiaWorld.OutspreadMgr.CanCostItem*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CanCostItem_System_String_System_Int32_" data-uid="XiaWorld.OutspreadMgr.CanCostItem(System.String,System.Int32)">
+  CanCostItem(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanCostItem(string ItemName, int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>ItemName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CanCostMatItems_" data-uid="XiaWorld.OutspreadMgr.CanCostMatItems*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CanCostMatItems_XiaWorld_OutspreadCost_System_Single_" data-uid="XiaWorld.OutspreadMgr.CanCostMatItems(XiaWorld.OutspreadCost,System.Single)">
+  CanCostMatItems(OutspreadCost, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanCostMatItems(OutspreadCost def, float scale = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.OutspreadCost.html">OutspreadCost</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CanSupervise_" data-uid="XiaWorld.OutspreadMgr.CanSupervise*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CanSupervise_XiaWorld_OutspreadMgr_Region_" data-uid="XiaWorld.OutspreadMgr.CanSupervise(XiaWorld.OutspreadMgr.Region)">
+  CanSupervise(Region)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanSupervise(OutspreadMgr.Region region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CanUseBuildSkill_" data-uid="XiaWorld.OutspreadMgr.CanUseBuildSkill*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CanUseBuildSkill_XiaWorld_OutspreadMgr_Region_System_String_XiaWorld_OutsBuildType_System_Int32_" data-uid="XiaWorld.OutspreadMgr.CanUseBuildSkill(XiaWorld.OutspreadMgr.Region,System.String,XiaWorld.OutsBuildType,System.Int32)">
+  CanUseBuildSkill(Region, string, OutsBuildType, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanUseBuildSkill(OutspreadMgr.Region region, string buildSkill, OutsBuildType outsType, int idx)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>buildSkill</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>outsType</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CancelPMJob_" data-uid="XiaWorld.OutspreadMgr.CancelPMJob*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CancelPMJob_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.CancelPMJob(XiaWorld.Npc)">
+  CancelPMJob(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CancelPMJob(Npc pm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pm</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CancelWaitBuild_" data-uid="XiaWorld.OutspreadMgr.CancelWaitBuild*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CancelWaitBuild_XiaWorld_OutspreadMgr_Region_System_Int32_XiaWorld_OutsBuildType_" data-uid="XiaWorld.OutspreadMgr.CancelWaitBuild(XiaWorld.OutspreadMgr.Region,System.Int32,XiaWorld.OutsBuildType)">
+  CancelWaitBuild(Region, int, OutsBuildType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CancelWaitBuild(OutspreadMgr.Region region, int idx, OutsBuildType t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CancelWaitPM_" data-uid="XiaWorld.OutspreadMgr.CancelWaitPM*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CancelWaitPM_XiaWorld_OutspreadMgr_Region_" data-uid="XiaWorld.OutspreadMgr.CancelWaitPM(XiaWorld.OutspreadMgr.Region)">
+  CancelWaitPM(Region)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CancelWaitPM(OutspreadMgr.Region region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_ChangeRegionPM_" data-uid="XiaWorld.OutspreadMgr.ChangeRegionPM*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_ChangeRegionPM_XiaWorld_Npc_System_String_" data-uid="XiaWorld.OutspreadMgr.ChangeRegionPM(XiaWorld.Npc,System.String)">
+  ChangeRegionPM(Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ChangeRegionPM(Npc npc, string region = &quot;zhongyuan&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>region</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CheckBuildCountLimit_" data-uid="XiaWorld.OutspreadMgr.CheckBuildCountLimit*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CheckBuildCountLimit_XiaWorld_OutspreadMgr_Region_System_String_XiaWorld_OutspreadBuildTypeDef_" data-uid="XiaWorld.OutspreadMgr.CheckBuildCountLimit(XiaWorld.OutspreadMgr.Region,System.String,XiaWorld.OutspreadBuildTypeDef)">
+  CheckBuildCountLimit(Region, string, OutspreadBuildTypeDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckBuildCountLimit(OutspreadMgr.Region region, string build, OutspreadBuildTypeDef typedef)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>build</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>typedef</code> <a class="xref" href="XiaWorld.OutspreadBuildTypeDef.html">OutspreadBuildTypeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CheckBuildSkillCD_" data-uid="XiaWorld.OutspreadMgr.CheckBuildSkillCD*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CheckBuildSkillCD_XiaWorld_OutspreadMgr_Region_XiaWorld_OutspreadBuildSkillDef_XiaWorld_OutsBuildType_System_Int32_" data-uid="XiaWorld.OutspreadMgr.CheckBuildSkillCD(XiaWorld.OutspreadMgr.Region,XiaWorld.OutspreadBuildSkillDef,XiaWorld.OutsBuildType,System.Int32)">
+  CheckBuildSkillCD(Region, OutspreadBuildSkillDef, OutsBuildType, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckBuildSkillCD(OutspreadMgr.Region region, OutspreadBuildSkillDef def, OutsBuildType outsType, int idx)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>def</code> <a class="xref" href="XiaWorld.OutspreadBuildSkillDef.html">OutspreadBuildSkillDef</a></dt>
+    <dd></dd>
+    <dt><code>outsType</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CheckMinRegionLv_" data-uid="XiaWorld.OutspreadMgr.CheckMinRegionLv*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CheckMinRegionLv" data-uid="XiaWorld.OutspreadMgr.CheckMinRegionLv">
+  CheckMinRegionLv()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckMinRegionLv()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CheckPointBuildCondition_" data-uid="XiaWorld.OutspreadMgr.CheckPointBuildCondition*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CheckPointBuildCondition_XiaWorld_OutspreadMgr_Region_System_Int32_XiaWorld_OutspreadBuildCondition_" data-uid="XiaWorld.OutspreadMgr.CheckPointBuildCondition(XiaWorld.OutspreadMgr.Region,System.Int32,XiaWorld.OutspreadBuildCondition)">
+  CheckPointBuildCondition(Region, int, OutspreadBuildCondition)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckPointBuildCondition(OutspreadMgr.Region region, int idx, OutspreadBuildCondition outspreadBuildCondition)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>outspreadBuildCondition</code> <a class="xref" href="XiaWorld.OutspreadBuildCondition.html">OutspreadBuildCondition</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CheckRegionAndSubmissAchievement_" data-uid="XiaWorld.OutspreadMgr.CheckRegionAndSubmissAchievement*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CheckRegionAndSubmissAchievement" data-uid="XiaWorld.OutspreadMgr.CheckRegionAndSubmissAchievement">
+  CheckRegionAndSubmissAchievement()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckRegionAndSubmissAchievement()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CheckRegionBuildCondition_" data-uid="XiaWorld.OutspreadMgr.CheckRegionBuildCondition*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CheckRegionBuildCondition_XiaWorld_OutspreadMgr_Region_XiaWorld_OutspreadBuildCondition_" data-uid="XiaWorld.OutspreadMgr.CheckRegionBuildCondition(XiaWorld.OutspreadMgr.Region,XiaWorld.OutspreadBuildCondition)">
+  CheckRegionBuildCondition(Region, OutspreadBuildCondition)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckRegionBuildCondition(OutspreadMgr.Region region, OutspreadBuildCondition outspreadBuildCondition)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>outspreadBuildCondition</code> <a class="xref" href="XiaWorld.OutspreadBuildCondition.html">OutspreadBuildCondition</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CheckRegionBuildLandform_" data-uid="XiaWorld.OutspreadMgr.CheckRegionBuildLandform*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CheckRegionBuildLandform_XiaWorld_OutspreadMgr_Region_XiaWorld_OutspreadBuildCondition_" data-uid="XiaWorld.OutspreadMgr.CheckRegionBuildLandform(XiaWorld.OutspreadMgr.Region,XiaWorld.OutspreadBuildCondition)">
+  CheckRegionBuildLandform(Region, OutspreadBuildCondition)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckRegionBuildLandform(OutspreadMgr.Region region, OutspreadBuildCondition outspreadBuildCondition)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>outspreadBuildCondition</code> <a class="xref" href="XiaWorld.OutspreadBuildCondition.html">OutspreadBuildCondition</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CheckSetting_" data-uid="XiaWorld.OutspreadMgr.CheckSetting*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CheckSetting" data-uid="XiaWorld.OutspreadMgr.CheckSetting">
+  CheckSetting()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void CheckSetting()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CostItem_" data-uid="XiaWorld.OutspreadMgr.CostItem*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CostItem_XiaWorld_OutspreadMgr_Region_System_String_System_Int32_XiaWorld_Map_" data-uid="XiaWorld.OutspreadMgr.CostItem(XiaWorld.OutspreadMgr.Region,System.String,System.Int32,XiaWorld.Map)">
+  CostItem(Region, string, int, Map)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CostItem(OutspreadMgr.Region region, string itemName, int count, Map map)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>itemName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_CostMaterial_" data-uid="XiaWorld.OutspreadMgr.CostMaterial*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_CostMaterial_XiaWorld_OutspreadMgr_Region_XiaWorld_OutspreadCost_System_Single_" data-uid="XiaWorld.OutspreadMgr.CostMaterial(XiaWorld.OutspreadMgr.Region,XiaWorld.OutspreadCost,System.Single)">
+  CostMaterial(Region, OutspreadCost, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CostMaterial(OutspreadMgr.Region region, OutspreadCost def, float scale = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>def</code> <a class="xref" href="XiaWorld.OutspreadCost.html">OutspreadCost</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_DebugOpenUp_" data-uid="XiaWorld.OutspreadMgr.DebugOpenUp*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_DebugOpenUp_XiaWorld_Npc_System_String_" data-uid="XiaWorld.OutspreadMgr.DebugOpenUp(XiaWorld.Npc,System.String)">
+  DebugOpenUp(Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DebugOpenUp(Npc npc, string region = &quot;zhongyuan&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>region</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_DebugSendbackPM_" data-uid="XiaWorld.OutspreadMgr.DebugSendbackPM*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_DebugSendbackPM_System_String_" data-uid="XiaWorld.OutspreadMgr.DebugSendbackPM(System.String)">
+  DebugSendbackPM(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DebugSendbackPM(string regionname = &quot;zhongyuan&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>regionname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Destroy_" data-uid="XiaWorld.OutspreadMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Destroy" data-uid="XiaWorld.OutspreadMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_FaithNpcGodPracticePopulationUpdate_" data-uid="XiaWorld.OutspreadMgr.FaithNpcGodPracticePopulationUpdate*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_FaithNpcGodPracticePopulationUpdate_XiaWorld_OutspreadMgr_Region_System_Single_" data-uid="XiaWorld.OutspreadMgr.FaithNpcGodPracticePopulationUpdate(XiaWorld.OutspreadMgr.Region,System.Single)">
+  FaithNpcGodPracticePopulationUpdate(Region, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FaithNpcGodPracticePopulationUpdate(OutspreadMgr.Region region, float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_FinishWait_" data-uid="XiaWorld.OutspreadMgr.FinishWait*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_FinishWait_XiaWorld_OutspreadMgr_Region_System_Int32_XiaWorld_OutsBuildType_" data-uid="XiaWorld.OutspreadMgr.FinishWait(XiaWorld.OutspreadMgr.Region,System.Int32,XiaWorld.OutsBuildType)">
+  FinishWait(Region, int, OutsBuildType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FinishWait(OutspreadMgr.Region region, int idx, OutsBuildType t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetAddFaithAdd_" data-uid="XiaWorld.OutspreadMgr.GetAddFaithAdd*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetAddFaithAdd" data-uid="XiaWorld.OutspreadMgr.GetAddFaithAdd">
+  GetAddFaithAdd()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetAddFaithAdd()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetAllRegionName_" data-uid="XiaWorld.OutspreadMgr.GetAllRegionName*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetAllRegionName" data-uid="XiaWorld.OutspreadMgr.GetAllRegionName">
+  GetAllRegionName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetAllRegionName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetBuildDef_" data-uid="XiaWorld.OutspreadMgr.GetBuildDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetBuildDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetBuildDef(System.String)">
+  GetBuildDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadBuildDef GetBuildDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadBuildDef.html">OutspreadBuildDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetBuildSkillDef_" data-uid="XiaWorld.OutspreadMgr.GetBuildSkillDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetBuildSkillDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetBuildSkillDef(System.String)">
+  GetBuildSkillDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadBuildSkillDef GetBuildSkillDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadBuildSkillDef.html">OutspreadBuildSkillDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetBuildTypeDef_" data-uid="XiaWorld.OutspreadMgr.GetBuildTypeDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetBuildTypeDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetBuildTypeDef(System.String)">
+  GetBuildTypeDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadBuildTypeDef GetBuildTypeDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadBuildTypeDef.html">OutspreadBuildTypeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetComingMemberCount_" data-uid="XiaWorld.OutspreadMgr.GetComingMemberCount*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetComingMemberCount_System_String_" data-uid="XiaWorld.OutspreadMgr.GetComingMemberCount(System.String)">
+  GetComingMemberCount(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetComingMemberCount(string region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetCost_" data-uid="XiaWorld.OutspreadMgr.GetCost*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetCost_XiaWorld_Npc_System_String_System_String_" data-uid="XiaWorld.OutspreadMgr.GetCost(XiaWorld.Npc,System.String,System.String)">
+  GetCost(Npc, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetCost(Npc npc, string regionname1, string regionname2 = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>regionname1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>regionname2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetCost_" data-uid="XiaWorld.OutspreadMgr.GetCost*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetCost_XiaWorld_Npc_XiaWorld_OutspreadRegionDef_XiaWorld_OutspreadRegionDef_" data-uid="XiaWorld.OutspreadMgr.GetCost(XiaWorld.Npc,XiaWorld.OutspreadRegionDef,XiaWorld.OutspreadRegionDef)">
+  GetCost(Npc, OutspreadRegionDef, OutspreadRegionDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetCost(Npc npc, OutspreadRegionDef def1, OutspreadRegionDef def2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>def1</code> <a class="xref" href="XiaWorld.OutspreadRegionDef.html">OutspreadRegionDef</a></dt>
+    <dd></dd>
+    <dt><code>def2</code> <a class="xref" href="XiaWorld.OutspreadRegionDef.html">OutspreadRegionDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetDisasterDef_" data-uid="XiaWorld.OutspreadMgr.GetDisasterDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetDisasterDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetDisasterDef(System.String)">
+  GetDisasterDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadDisasterDef GetDisasterDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadDisasterDef.html">OutspreadDisasterDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetFaithNpcStatueCount_" data-uid="XiaWorld.OutspreadMgr.GetFaithNpcStatueCount*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetFaithNpcStatueCount_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.GetFaithNpcStatueCount(XiaWorld.Npc)">
+  GetFaithNpcStatueCount(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetFaithNpcStatueCount(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetFaithNpcStatueMaxCount_" data-uid="XiaWorld.OutspreadMgr.GetFaithNpcStatueMaxCount*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetFaithNpcStatueMaxCount_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.GetFaithNpcStatueMaxCount(XiaWorld.Npc)">
+  GetFaithNpcStatueMaxCount(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetFaithNpcStatueMaxCount(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetFaithNpcTianJieAbout_" data-uid="XiaWorld.OutspreadMgr.GetFaithNpcTianJieAbout*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetFaithNpcTianJieAbout_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.GetFaithNpcTianJieAbout(XiaWorld.Npc)">
+  GetFaithNpcTianJieAbout(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetFaithNpcTianJieAbout(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetGoDef_" data-uid="XiaWorld.OutspreadMgr.GetGoDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetGoDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetGoDef(System.String)">
+  GetGoDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadGoDef GetGoDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadGoDef.html">OutspreadGoDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetLandformDef_" data-uid="XiaWorld.OutspreadMgr.GetLandformDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetLandformDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetLandformDef(System.String)">
+  GetLandformDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadLandformDef GetLandformDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadLandformDef.html">OutspreadLandformDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetLastSolveWay_" data-uid="XiaWorld.OutspreadMgr.GetLastSolveWay*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetLastSolveWay_System_String_" data-uid="XiaWorld.OutspreadMgr.GetLastSolveWay(System.String)">
+  GetLastSolveWay(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadMgr.Region.SolveWay GetLastSolveWay(string policy)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>policy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.SolveWay.html">SolveWay</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetNpcDisasterStory_" data-uid="XiaWorld.OutspreadMgr.GetNpcDisasterStory*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetNpcDisasterStory_XiaWorld_OutspreadMgr_Region_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.GetNpcDisasterStory(XiaWorld.OutspreadMgr.Region,XiaWorld.Npc)">
+  GetNpcDisasterStory(Region, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetNpcDisasterStory(OutspreadMgr.Region region, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetNpcFaithAddPerDay_" data-uid="XiaWorld.OutspreadMgr.GetNpcFaithAddPerDay*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetNpcFaithAddPerDay_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.GetNpcFaithAddPerDay(XiaWorld.Npc)">
+  GetNpcFaithAddPerDay(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetNpcFaithAddPerDay(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetOpenRegionCount_" data-uid="XiaWorld.OutspreadMgr.GetOpenRegionCount*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetOpenRegionCount" data-uid="XiaWorld.OutspreadMgr.GetOpenRegionCount">
+  GetOpenRegionCount()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetOpenRegionCount()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetOpenRegions_" data-uid="XiaWorld.OutspreadMgr.GetOpenRegions*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetOpenRegions" data-uid="XiaWorld.OutspreadMgr.GetOpenRegions">
+  GetOpenRegions()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetOpenRegions()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetOpenUpCost_" data-uid="XiaWorld.OutspreadMgr.GetOpenUpCost*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetOpenUpCost_System_String_" data-uid="XiaWorld.OutspreadMgr.GetOpenUpCost(System.String)">
+  GetOpenUpCost(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadCost GetOpenUpCost(string regionname)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>regionname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadCost.html">OutspreadCost</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetOutsInfo_" data-uid="XiaWorld.OutspreadMgr.GetOutsInfo*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetOutsInfo_System_Collections_Generic_Dictionary_System_String_System_Single___System_Collections_Generic_List_System_Collections_Generic_KeyValuePair_XiaWorld_OutspreadCost_System_Single____" data-uid="XiaWorld.OutspreadMgr.GetOutsInfo(System.Collections.Generic.Dictionary{System.String,System.Single}@,System.Collections.Generic.List{System.Collections.Generic.KeyValuePair{XiaWorld.OutspreadCost,System.Single}}@)">
+  GetOutsInfo(ref Dictionary&lt;string, float&gt;, ref List&lt;KeyValuePair&lt;OutspreadCost, float&gt;&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void GetOutsInfo(ref Dictionary&lt;string, float&gt; product, ref List&lt;KeyValuePair&lt;OutspreadCost, float&gt;&gt; cost)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>product</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>cost</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="XiaWorld.OutspreadCost.html">OutspreadCost</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetPlaceBuild_" data-uid="XiaWorld.OutspreadMgr.GetPlaceBuild*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetPlaceBuild_System_String_" data-uid="XiaWorld.OutspreadMgr.GetPlaceBuild(System.String)">
+  GetPlaceBuild(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetPlaceBuild(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetPlaceSchool_" data-uid="XiaWorld.OutspreadMgr.GetPlaceSchool*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetPlaceSchool_System_String_" data-uid="XiaWorld.OutspreadMgr.GetPlaceSchool(System.String)">
+  GetPlaceSchool(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetPlaceSchool(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetPlaceSchoolInDef_" data-uid="XiaWorld.OutspreadMgr.GetPlaceSchoolInDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetPlaceSchoolInDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetPlaceSchoolInDef(System.String)">
+  GetPlaceSchoolInDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetPlaceSchoolInDef(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetPointByPlace_" data-uid="XiaWorld.OutspreadMgr.GetPointByPlace*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetPointByPlace_System_String_" data-uid="XiaWorld.OutspreadMgr.GetPointByPlace(System.String)">
+  GetPointByPlace(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadMgr.PlacePointInfo GetPointByPlace(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.PlacePointInfo.html">PlacePointInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetPointDef_" data-uid="XiaWorld.OutspreadMgr.GetPointDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetPointDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetPointDef(System.String)">
+  GetPointDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadPointDef GetPointDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadPointDef.html">OutspreadPointDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetPolicyDef_" data-uid="XiaWorld.OutspreadMgr.GetPolicyDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetPolicyDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetPolicyDef(System.String)">
+  GetPolicyDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadPolicyDef GetPolicyDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadPolicyDef.html">OutspreadPolicyDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetPolicyStoryDef_" data-uid="XiaWorld.OutspreadMgr.GetPolicyStoryDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetPolicyStoryDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetPolicyStoryDef(System.String)">
+  GetPolicyStoryDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadPolicyStoryDef GetPolicyStoryDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadPolicyStoryDef.html">OutspreadPolicyStoryDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetProductDef_" data-uid="XiaWorld.OutspreadMgr.GetProductDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetProductDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetProductDef(System.String)">
+  GetProductDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadProductDef GetProductDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadProductDef.html">OutspreadProductDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetRegion_" data-uid="XiaWorld.OutspreadMgr.GetRegion*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetRegion_System_String_" data-uid="XiaWorld.OutspreadMgr.GetRegion(System.String)">
+  GetRegion(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadMgr.Region GetRegion(string regionName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>regionName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetRegionDef_" data-uid="XiaWorld.OutspreadMgr.GetRegionDef*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetRegionDef_System_String_" data-uid="XiaWorld.OutspreadMgr.GetRegionDef(System.String)">
+  GetRegionDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OutspreadRegionDef GetRegionDef(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.OutspreadRegionDef.html">OutspreadRegionDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetRegionNameByPlace_" data-uid="XiaWorld.OutspreadMgr.GetRegionNameByPlace*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetRegionNameByPlace_System_String_" data-uid="XiaWorld.OutspreadMgr.GetRegionNameByPlace(System.String)">
+  GetRegionNameByPlace(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetRegionNameByPlace(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetRegionPopulationAddPerday_" data-uid="XiaWorld.OutspreadMgr.GetRegionPopulationAddPerday*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetRegionPopulationAddPerday_XiaWorld_OutspreadMgr_Region_" data-uid="XiaWorld.OutspreadMgr.GetRegionPopulationAddPerday(XiaWorld.OutspreadMgr.Region)">
+  GetRegionPopulationAddPerday(Region)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetRegionPopulationAddPerday(OutspreadMgr.Region region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetRegionStory_" data-uid="XiaWorld.OutspreadMgr.GetRegionStory*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetRegionStory_XiaWorld_OutspreadMgr_Region_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.GetRegionStory(XiaWorld.OutspreadMgr.Region,XiaWorld.Npc)">
+  GetRegionStory(Region, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetRegionStory(OutspreadMgr.Region region, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetUnlockBuild_" data-uid="XiaWorld.OutspreadMgr.GetUnlockBuild*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetUnlockBuild_XiaWorld_OutspreadMgr_Region_System_Collections_Generic_List_System_String__" data-uid="XiaWorld.OutspreadMgr.GetUnlockBuild(XiaWorld.OutspreadMgr.Region,System.Collections.Generic.List{System.String})">
+  GetUnlockBuild(Region, List&lt;string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void GetUnlockBuild(OutspreadMgr.Region region, List&lt;string&gt; builds)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>builds</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetUnlockBuild_" data-uid="XiaWorld.OutspreadMgr.GetUnlockBuild*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetUnlockBuild_XiaWorld_OutspreadMgr_Region_System_Collections_Generic_List_System_String__XiaWorld_OutsBuildType_System_Int32_" data-uid="XiaWorld.OutspreadMgr.GetUnlockBuild(XiaWorld.OutspreadMgr.Region,System.Collections.Generic.List{System.String},XiaWorld.OutsBuildType,System.Int32)">
+  GetUnlockBuild(Region, List&lt;string&gt;, OutsBuildType, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void GetUnlockBuild(OutspreadMgr.Region region, List&lt;string&gt; builds, OutsBuildType t, int idx)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>builds</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetUnlockPolicy_" data-uid="XiaWorld.OutspreadMgr.GetUnlockPolicy*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetUnlockPolicy_XiaWorld_OutspreadMgr_Region_System_Collections_Generic_List_System_String__" data-uid="XiaWorld.OutspreadMgr.GetUnlockPolicy(XiaWorld.OutspreadMgr.Region,System.Collections.Generic.List{System.String})">
+  GetUnlockPolicy(Region, List&lt;string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void GetUnlockPolicy(OutspreadMgr.Region region, List&lt;string&gt; policies)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>policies</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GetWorldRegionInfo_" data-uid="XiaWorld.OutspreadMgr.GetWorldRegionInfo*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GetWorldRegionInfo_System_Int32_" data-uid="XiaWorld.OutspreadMgr.GetWorldRegionInfo(System.Int32)">
+  GetWorldRegionInfo(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public WorldRegionInfo GetWorldRegionInfo(int part)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>part</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.WorldRegionInfo.html">WorldRegionInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_GiveAdvanceProduct_" data-uid="XiaWorld.OutspreadMgr.GiveAdvanceProduct*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_GiveAdvanceProduct_XiaWorld_OutspreadMgr_Region_" data-uid="XiaWorld.OutspreadMgr.GiveAdvanceProduct(XiaWorld.OutspreadMgr.Region)">
+  GiveAdvanceProduct(Region)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void GiveAdvanceProduct(OutspreadMgr.Region region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Init_" data-uid="XiaWorld.OutspreadMgr.Init*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Init" data-uid="XiaWorld.OutspreadMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Load_" data-uid="XiaWorld.OutspreadMgr.Load*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.OutspreadMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_LoadSetting_" data-uid="XiaWorld.OutspreadMgr.LoadSetting*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_LoadSetting" data-uid="XiaWorld.OutspreadMgr.LoadSetting">
+  LoadSetting()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void LoadSetting()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_MoveFindNpcTo_" data-uid="XiaWorld.OutspreadMgr.MoveFindNpcTo*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_MoveFindNpcTo_XiaWorld_Npc_System_String_System_String_" data-uid="XiaWorld.OutspreadMgr.MoveFindNpcTo(XiaWorld.Npc,System.String,System.String)">
+  MoveFindNpcTo(Npc, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MoveFindNpcTo(Npc npc, string from, string to)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>from</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>to</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_MovingUpdate_" data-uid="XiaWorld.OutspreadMgr.MovingUpdate*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_MovingUpdate_System_Single_" data-uid="XiaWorld.OutspreadMgr.MovingUpdate(System.Single)">
+  MovingUpdate(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MovingUpdate(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_NpcFaithCountChange_" data-uid="XiaWorld.OutspreadMgr.NpcFaithCountChange*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_NpcFaithCountChange_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.OutspreadMgr.NpcFaithCountChange(XiaWorld.Npc,System.Int32)">
+  NpcFaithCountChange(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void NpcFaithCountChange(Npc npc, int countNow)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>countNow</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_OnStep_" data-uid="XiaWorld.OutspreadMgr.OnStep*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_OnStep_System_Single_" data-uid="XiaWorld.OutspreadMgr.OnStep(System.Single)">
+  OnStep(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnStep(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_OpenupRegion_" data-uid="XiaWorld.OutspreadMgr.OpenupRegion*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_OpenupRegion_System_String_" data-uid="XiaWorld.OutspreadMgr.OpenupRegion(System.String)">
+  OpenupRegion(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OpenupRegion(string regionname)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>regionname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_OutsBuildType2Key_" data-uid="XiaWorld.OutspreadMgr.OutsBuildType2Key*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_OutsBuildType2Key_XiaWorld_OutsBuildType_System_Int32_" data-uid="XiaWorld.OutspreadMgr.OutsBuildType2Key(XiaWorld.OutsBuildType,System.Int32)">
+  OutsBuildType2Key(OutsBuildType, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int OutsBuildType2Key(OutsBuildType outsType, int idx)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>outsType</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_PreOpenRegion_" data-uid="XiaWorld.OutspreadMgr.PreOpenRegion*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_PreOpenRegion_System_String_" data-uid="XiaWorld.OutspreadMgr.PreOpenRegion(System.String)">
+  PreOpenRegion(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PreOpenRegion(string regionname)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>regionname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_RemoveMember_" data-uid="XiaWorld.OutspreadMgr.RemoveMember*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_RemoveMember_XiaWorld_OutspreadMgr_Region_XiaWorld_OutspreadMgr_Region_Member_" data-uid="XiaWorld.OutspreadMgr.RemoveMember(XiaWorld.OutspreadMgr.Region,XiaWorld.OutspreadMgr.Region.Member)">
+  RemoveMember(Region, Member)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveMember(OutspreadMgr.Region region, OutspreadMgr.Region.Member member)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>member</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.Member.html">Member</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_ResetRegion_" data-uid="XiaWorld.OutspreadMgr.ResetRegion*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_ResetRegion_System_String_" data-uid="XiaWorld.OutspreadMgr.ResetRegion(System.String)">
+  ResetRegion(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ResetRegion(string regionName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>regionName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Save_" data-uid="XiaWorld.OutspreadMgr.Save*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.OutspreadMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SchoolSubmission_" data-uid="XiaWorld.OutspreadMgr.SchoolSubmission*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SchoolSubmission_System_Int32_" data-uid="XiaWorld.OutspreadMgr.SchoolSubmission(System.Int32)">
+  SchoolSubmission(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SchoolSubmission(int school)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SendMember_" data-uid="XiaWorld.OutspreadMgr.SendMember*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SendMember_XiaWorld_Npc_System_String_" data-uid="XiaWorld.OutspreadMgr.SendMember(XiaWorld.Npc,System.String)">
+  SendMember(Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SendMember(Npc npc, string regionname = &quot;zhongyuan&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>regionname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SendNpcBack_" data-uid="XiaWorld.OutspreadMgr.SendNpcBack*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SendNpcBack_XiaWorld_Npc_System_String_System_String_" data-uid="XiaWorld.OutspreadMgr.SendNpcBack(XiaWorld.Npc,System.String,System.String)">
+  SendNpcBack(Npc, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SendNpcBack(Npc pm, string from, string desc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pm</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>from</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>desc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SendZhaolanNpcBack_" data-uid="XiaWorld.OutspreadMgr.SendZhaolanNpcBack*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SendZhaolanNpcBack_XiaWorld_Npc_System_String_" data-uid="XiaWorld.OutspreadMgr.SendZhaolanNpcBack(XiaWorld.Npc,System.String)">
+  SendZhaolanNpcBack(Npc, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SendZhaolanNpcBack(Npc npc, string from)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>from</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetBuild_" data-uid="XiaWorld.OutspreadMgr.SetBuild*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetBuild_XiaWorld_OutspreadMgr_Region_System_Int32_XiaWorld_OutsBuildType_System_String_" data-uid="XiaWorld.OutspreadMgr.SetBuild(XiaWorld.OutspreadMgr.Region,System.Int32,XiaWorld.OutsBuildType,System.String)">
+  SetBuild(Region, int, OutsBuildType, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool SetBuild(OutspreadMgr.Region region, int idx, OutsBuildType t, string build)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>build</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetFaithNpc_" data-uid="XiaWorld.OutspreadMgr.SetFaithNpc*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetFaithNpc_XiaWorld_OutspreadMgr_Region_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.SetFaithNpc(XiaWorld.OutspreadMgr.Region,XiaWorld.Npc)">
+  SetFaithNpc(Region, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetFaithNpc(OutspreadMgr.Region region, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetFaithNpcRegion_" data-uid="XiaWorld.OutspreadMgr.SetFaithNpcRegion*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetFaithNpcRegion_XiaWorld_Npc_System_Single_System_Single_" data-uid="XiaWorld.OutspreadMgr.SetFaithNpcRegion(XiaWorld.Npc,System.Single,System.Single)">
+  SetFaithNpcRegion(Npc, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetFaithNpcRegion(Npc npc, float scale, float duration)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>scale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>duration</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetNpcToOpenRegion_" data-uid="XiaWorld.OutspreadMgr.SetNpcToOpenRegion*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetNpcToOpenRegion_XiaWorld_Npc_System_String_System_Int32_" data-uid="XiaWorld.OutspreadMgr.SetNpcToOpenRegion(XiaWorld.Npc,System.String,System.Int32)">
+  SetNpcToOpenRegion(Npc, string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetNpcToOpenRegion(Npc npc, string region, int ResourceLevel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>region</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>ResourceLevel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>第一次上任0~2，后续上任-1</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetPolicy_" data-uid="XiaWorld.OutspreadMgr.SetPolicy*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetPolicy_XiaWorld_OutspreadMgr_Region_System_String_System_String_" data-uid="XiaWorld.OutspreadMgr.SetPolicy(XiaWorld.OutspreadMgr.Region,System.String,System.String)">
+  SetPolicy(Region, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetPolicy(OutspreadMgr.Region region, string policy, string reason = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>policy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>reason</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetRegionDisplayName_" data-uid="XiaWorld.OutspreadMgr.SetRegionDisplayName*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetRegionDisplayName_XiaWorld_OutspreadMgr_Region_System_String_System_String_" data-uid="XiaWorld.OutspreadMgr.SetRegionDisplayName(XiaWorld.OutspreadMgr.Region,System.String,System.String)">
+  SetRegionDisplayName(Region, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetRegionDisplayName(OutspreadMgr.Region region, string prefix, string suffix)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>prefix</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>suffix</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetRegionPM_" data-uid="XiaWorld.OutspreadMgr.SetRegionPM*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetRegionPM_XiaWorld_OutspreadMgr_Region_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.SetRegionPM(XiaWorld.OutspreadMgr.Region,XiaWorld.Npc)">
+  SetRegionPM(Region, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetRegionPM(OutspreadMgr.Region region, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetSpecialFocus_" data-uid="XiaWorld.OutspreadMgr.SetSpecialFocus*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetSpecialFocus_XiaWorld_OutspreadMgr_Region_" data-uid="XiaWorld.OutspreadMgr.SetSpecialFocus(XiaWorld.OutspreadMgr.Region)">
+  SetSpecialFocus(Region)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetSpecialFocus(OutspreadMgr.Region region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SetWaitPM_" data-uid="XiaWorld.OutspreadMgr.SetWaitPM*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SetWaitPM_XiaWorld_OutspreadMgr_Region_XiaWorld_Npc_" data-uid="XiaWorld.OutspreadMgr.SetWaitPM(XiaWorld.OutspreadMgr.Region,XiaWorld.Npc)">
+  SetWaitPM(Region, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetWaitPM(OutspreadMgr.Region region, Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Stability2Faith_" data-uid="XiaWorld.OutspreadMgr.Stability2Faith*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Stability2Faith_System_Int32_" data-uid="XiaWorld.OutspreadMgr.Stability2Faith(System.Int32)">
+  Stability2Faith(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Stability2Faith(int Stability)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>Stability</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_StartDisaster4Teach_" data-uid="XiaWorld.OutspreadMgr.StartDisaster4Teach*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_StartDisaster4Teach_XiaWorld_OutspreadMgr_Region_System_String_System_String_" data-uid="XiaWorld.OutspreadMgr.StartDisaster4Teach(XiaWorld.OutspreadMgr.Region,System.String,System.String)">
+  StartDisaster4Teach(Region, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>教学用</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void StartDisaster4Teach(OutspreadMgr.Region region, string disaster, string T)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>disaster</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>T</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_StartSupervise_" data-uid="XiaWorld.OutspreadMgr.StartSupervise*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_StartSupervise_XiaWorld_OutspreadMgr_Region_" data-uid="XiaWorld.OutspreadMgr.StartSupervise(XiaWorld.OutspreadMgr.Region)">
+  StartSupervise(Region)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void StartSupervise(OutspreadMgr.Region region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_SubDisasterNeed_" data-uid="XiaWorld.OutspreadMgr.SubDisasterNeed*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_SubDisasterNeed_XiaWorld_OutspreadMgr_Region_System_Int32_" data-uid="XiaWorld.OutspreadMgr.SubDisasterNeed(XiaWorld.OutspreadMgr.Region,System.Int32)">
+  SubDisasterNeed(Region, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SubDisasterNeed(OutspreadMgr.Region region, int sub)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>sub</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Supervise_" data-uid="XiaWorld.OutspreadMgr.Supervise*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Supervise_XiaWorld_OutspreadMgr_Region_" data-uid="XiaWorld.OutspreadMgr.Supervise(XiaWorld.OutspreadMgr.Region)">
+  Supervise(Region)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Supervise(OutspreadMgr.Region region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_TakeProductFromStorage_" data-uid="XiaWorld.OutspreadMgr.TakeProductFromStorage*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_TakeProductFromStorage_XiaWorld_OutspreadMgr_Region_" data-uid="XiaWorld.OutspreadMgr.TakeProductFromStorage(XiaWorld.OutspreadMgr.Region)">
+  TakeProductFromStorage(Region)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TakeProductFromStorage(OutspreadMgr.Region region)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_Td_" data-uid="XiaWorld.OutspreadMgr.Td*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_Td_System_Boolean_System_String_System_String_" data-uid="XiaWorld.OutspreadMgr.Td(System.Boolean,System.String,System.String)">
+  Td(bool, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Td(bool solve, string region = &quot;&quot;, string d = &quot;&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>solve</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>region</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>d</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_TestGetOuts_" data-uid="XiaWorld.OutspreadMgr.TestGetOuts*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_TestGetOuts" data-uid="XiaWorld.OutspreadMgr.TestGetOuts">
+  TestGetOuts()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TestGetOuts()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_TestSetBuild_" data-uid="XiaWorld.OutspreadMgr.TestSetBuild*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_TestSetBuild_System_Int32_System_Int32_System_String_" data-uid="XiaWorld.OutspreadMgr.TestSetBuild(System.Int32,System.Int32,System.String)">
+  TestSetBuild(int, int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TestSetBuild(int type, int idx, string build)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>build</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_TestStart_" data-uid="XiaWorld.OutspreadMgr.TestStart*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_TestStart_System_String_" data-uid="XiaWorld.OutspreadMgr.TestStart(System.String)">
+  TestStart(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TestStart(string name = &quot;zhongyuan&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_TraverRegionProduct_" data-uid="XiaWorld.OutspreadMgr.TraverRegionProduct*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_TraverRegionProduct_XiaWorld_OutspreadMgr_Region_XiaWorld_OutsBuildType_System_Int32_System_String_System_Int32_System_Boolean_System_Action_XiaWorld_OutspreadMgr_Region_System_String_System_Int32__" data-uid="XiaWorld.OutspreadMgr.TraverRegionProduct(XiaWorld.OutspreadMgr.Region,XiaWorld.OutsBuildType,System.Int32,System.String,System.Int32,System.Boolean,System.Action{XiaWorld.OutspreadMgr.Region,System.String,System.Int32})">
+  TraverRegionProduct(Region, OutsBuildType, int, string, int, bool, Action&lt;Region, string, int&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TraverRegionProduct(OutspreadMgr.Region region, OutsBuildType t, int idx, string build, int level, bool advance, Action&lt;OutspreadMgr.Region, string, int&gt; func)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>build</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>level</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>advance</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-3">Action</a>&lt;<a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd><p>region, productname, count</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_TriggerPolicy4Teach_" data-uid="XiaWorld.OutspreadMgr.TriggerPolicy4Teach*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_TriggerPolicy4Teach_XiaWorld_OutspreadMgr_Region_System_String_System_String_" data-uid="XiaWorld.OutspreadMgr.TriggerPolicy4Teach(XiaWorld.OutspreadMgr.Region,System.String,System.String)">
+  TriggerPolicy4Teach(Region, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>教学用函数，别的地方别调用</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TriggerPolicy4Teach(OutspreadMgr.Region region, string policy, string storyname)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>policy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>storyname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_UpgradeBuild_" data-uid="XiaWorld.OutspreadMgr.UpgradeBuild*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_UpgradeBuild_XiaWorld_OutspreadMgr_Region_System_Int32_XiaWorld_OutsBuildType_" data-uid="XiaWorld.OutspreadMgr.UpgradeBuild(XiaWorld.OutspreadMgr.Region,System.Int32,XiaWorld.OutsBuildType)">
+  UpgradeBuild(Region, int, OutsBuildType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpgradeBuild(OutspreadMgr.Region region, int idx, OutsBuildType t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_OutspreadMgr_UseBuildSkill_" data-uid="XiaWorld.OutspreadMgr.UseBuildSkill*"></a>
+
+  <h3 id="XiaWorld_OutspreadMgr_UseBuildSkill_XiaWorld_OutspreadMgr_Region_System_String_XiaWorld_OutsBuildType_System_Int32_" data-uid="XiaWorld.OutspreadMgr.UseBuildSkill(XiaWorld.OutspreadMgr.Region,System.String,XiaWorld.OutsBuildType,System.Int32)">
+  UseBuildSkill(Region, string, OutsBuildType, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UseBuildSkill(OutspreadMgr.Region region, string buildSkill, OutsBuildType outsType, int idx)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>region</code> <a class="xref" href="XiaWorld.OutspreadMgr.html">OutspreadMgr</a>.<a class="xref" href="XiaWorld.OutspreadMgr.Region.html">Region</a></dt>
+    <dd></dd>
+    <dt><code>buildSkill</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>outsType</code> <a class="xref" href="XiaWorld.OutsBuildType.html">OutsBuildType</a></dt>
+    <dd></dd>
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

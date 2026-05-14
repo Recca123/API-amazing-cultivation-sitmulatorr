@@ -1,0 +1,2092 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class NodeOutState | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class NodeOutState | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.LSBTree.NodeOutState">
+
+
+
+  <h1 id="XiaWorld_LSBTree_NodeOutState" data-uid="XiaWorld.LSBTree.NodeOutState" class="text-break">
+Class NodeOutState  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a>.<a class="xref" href="XiaWorld.LSBTree.html">LSBTree</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class NodeOutState</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">NodeOutState</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_kvs" data-uid="XiaWorld.LSBTree.NodeOutState.kvs">
+  kvs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, int&gt; kvs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckBed_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckBed*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckBed_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckBed(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckBed(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckBed(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckBuildingToAtk_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckBuildingToAtk*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckBuildingToAtk_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckBuildingToAtk(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckBuildingToAtk(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckBuildingToAtk(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckCanAtkEnemy_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCanAtkEnemy*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckCanAtkEnemy_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCanAtkEnemy(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckCanAtkEnemy(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckCanAtkEnemy(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyEnemy_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyEnemy*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyEnemy_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyEnemy(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckCarryableDizzyEnemy(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckCarryableDizzyEnemy(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyIncoming_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyIncoming*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyIncoming_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyIncoming(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckCarryableDizzyIncoming(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckCarryableDizzyIncoming(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyInner_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyInner*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyInner_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyInner(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckCarryableDizzyInner(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckCarryableDizzyInner(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyOuter_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyOuter*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyOuter_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyOuter(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckCarryableDizzyOuter(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckCarryableDizzyOuter(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyVisitor_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyVisitor*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckCarryableDizzyVisitor_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCarryableDizzyVisitor(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckCarryableDizzyVisitor(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckCarryableDizzyVisitor(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckClothToAtk_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckClothToAtk*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckClothToAtk_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckClothToAtk(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckClothToAtk(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckClothToAtk(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckCook_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCook*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckCook_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckCook(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckCook(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckCook(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckDeath_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDeath*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckDeath_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDeath(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckDeath(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckDeath(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckDizzyEnemy_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyEnemy*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckDizzyEnemy_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyEnemy(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckDizzyEnemy(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckDizzyEnemy(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckDizzyIncoming_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyIncoming*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckDizzyIncoming_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyIncoming(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckDizzyIncoming(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckDizzyIncoming(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckDizzyInner_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyInner*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckDizzyInner_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyInner(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckDizzyInner(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckDizzyInner(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckDizzyOuter_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyOuter*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckDizzyOuter_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyOuter(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckDizzyOuter(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckDizzyOuter(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckDizzyVisitor_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyVisitor*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckDizzyVisitor_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDizzyVisitor(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckDizzyVisitor(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckDizzyVisitor(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckDrug_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDrug*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckDrug_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDrug(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckDrug(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckDrug(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckDryMeat_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDryMeat*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckDryMeat_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckDryMeat(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckDryMeat(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckDryMeat(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckEnemy_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckEnemy*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckEnemy_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckEnemy(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckEnemy(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckEnemy(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckEnemyBody_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckEnemyBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckEnemyBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckEnemyBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckEnemyBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckEnemyBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckFarmAreaID_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckFarmAreaID*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckFarmAreaID_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckFarmAreaID(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckFarmAreaID(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckFarmAreaID(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckIncoming_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckIncoming*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckIncoming_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckIncoming(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckIncoming(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckIncoming(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckIncomingBody_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckIncomingBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckIncomingBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckIncomingBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckIncomingBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckIncomingBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckInner_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckInner*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckInner_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckInner(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckInner(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckInner(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckInnerBody_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckInnerBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckInnerBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckInnerBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckInnerBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckInnerBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckMeat_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckMeat*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckMeat_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckMeat(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckMeat(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckMeat(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckOuter_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckOuter*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckOuter_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckOuter(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckOuter(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckOuter(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckOuterBody_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckOuterBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckOuterBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckOuterBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckOuterBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckOuterBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckPear_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckPear*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckPear_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckPear(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckPear(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckPear(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckShit_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckShit*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckShit_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckShit(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckShit(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckShit(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckStorageAreaID_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckStorageAreaID*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckStorageAreaID_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckStorageAreaID(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckStorageAreaID(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckStorageAreaID(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckVisitor_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckVisitor*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckVisitor_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckVisitor(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckVisitor(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckVisitor(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckVisitorBody_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckVisitorBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckVisitorBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckVisitorBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckVisitorBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckVisitorBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_CheckWheat_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckWheat*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_CheckWheat_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.CheckWheat(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  CheckWheat(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool CheckWheat(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_Cleanup_" data-uid="XiaWorld.LSBTree.NodeOutState.Cleanup*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_Cleanup" data-uid="XiaWorld.LSBTree.NodeOutState.Cleanup">
+  Cleanup()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Cleanup()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_DefaultCheckResult_" data-uid="XiaWorld.LSBTree.NodeOutState.DefaultCheckResult*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_DefaultCheckResult_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.DefaultCheckResult(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  DefaultCheckResult(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool DefaultCheckResult(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_GetKvs_" data-uid="XiaWorld.LSBTree.NodeOutState.GetKvs*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_GetKvs_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.GetKvs(System.String)">
+  GetKvs(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetKvs(string k)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>k</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestDisciple_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestDisciple*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestDisciple_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestDisciple(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestDisciple(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestDisciple(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestDiscipleBody_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestDiscipleBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestDiscipleBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestDiscipleBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestDiscipleBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestDiscipleBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestEnemy_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestEnemy*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestEnemy_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestEnemy(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestEnemy(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestEnemy(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestEnemyBody_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestEnemyBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestEnemyBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestEnemyBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestEnemyBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestEnemyBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestIncoming_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestIncoming*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestIncoming_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestIncoming(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestIncoming(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestIncoming(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestIncomingBody_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestIncomingBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestIncomingBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestIncomingBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestIncomingBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestIncomingBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestNotDisciple_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestNotDisciple*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestNotDisciple_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestNotDisciple(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestNotDisciple(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestNotDisciple(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestNotDiscipleBody_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestNotDiscipleBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestNotDiscipleBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestNotDiscipleBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestNotDiscipleBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestNotDiscipleBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestNpc_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestNpc*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestNpc_XiaWorld_LSBTree_Tree_System_Boolean_System_Func_XiaWorld_LSBTree_Tree_System_Int32__System_Func_XiaWorld_Npc_System_Boolean__" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestNpc(XiaWorld.LSBTree.Tree,System.Boolean,System.Func{XiaWorld.LSBTree.Tree,System.Int32},System.Func{XiaWorld.Npc,System.Boolean})">
+  HasCarryableDestNpc(Tree, bool, Func&lt;Tree, int&gt;, Func&lt;Npc, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestNpc(Tree t, bool isCorpse, Func&lt;Tree, int&gt; tree2dest, Func&lt;Npc, bool&gt; npccheck)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>isCorpse</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>tree2dest</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>npccheck</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestVisitor_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestVisitor*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestVisitor_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestVisitor(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestVisitor(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestVisitor(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestVisitorBody_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestVisitorBody*"></a>
+
+  <h3 id="XiaWorld_LSBTree_NodeOutState_HasCarryableDestVisitorBody_XiaWorld_LSBTree_NodeOutState_XiaWorld_LSBTree_Tree_System_String_" data-uid="XiaWorld.LSBTree.NodeOutState.HasCarryableDestVisitorBody(XiaWorld.LSBTree.NodeOutState,XiaWorld.LSBTree.Tree,System.String)">
+  HasCarryableDestVisitorBody(NodeOutState, Tree, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasCarryableDestVisitorBody(NodeOutState e, Tree t, string checkfunc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="XiaWorld.LSBTree.NodeOutState.html">NodeOutState</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+    <dt><code>checkfunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,2113 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class CommentMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class CommentMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.CommentMgr">
+
+
+
+  <h1 id="XiaWorld_CommentMgr" data-uid="XiaWorld.CommentMgr" class="text-break">
+Class CommentMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class CommentMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">CommentMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_CommentMgr_CommentDLCFlag" data-uid="XiaWorld.CommentMgr.CommentDLCFlag">
+  CommentDLCFlag
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;int, int&gt; CommentDLCFlag</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_CommentDescLimit" data-uid="XiaWorld.CommentMgr.CommentDescLimit">
+  CommentDescLimit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int CommentDescLimit = 200</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_CommentIllegalLimit" data-uid="XiaWorld.CommentMgr.CommentIllegalLimit">
+  CommentIllegalLimit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int CommentIllegalLimit = -1</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_CommentLengthLimit" data-uid="XiaWorld.CommentMgr.CommentLengthLimit">
+  CommentLengthLimit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int CommentLengthLimit = 1500</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_CommentNetworkModeOfLikeRankForGet" data-uid="XiaWorld.CommentMgr.CommentNetworkModeOfLikeRankForGet">
+  CommentNetworkModeOfLikeRankForGet
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string CommentNetworkModeOfLikeRankForGet = &quot;Like&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_CommentNetworkModeOfTimeRankForGet" data-uid="XiaWorld.CommentMgr.CommentNetworkModeOfTimeRankForGet">
+  CommentNetworkModeOfTimeRankForGet
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string CommentNetworkModeOfTimeRankForGet = &quot;Time&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_CommentTimeFormat" data-uid="XiaWorld.CommentMgr.CommentTimeFormat">
+  CommentTimeFormat
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string CommentTimeFormat = &quot;yyyy/MM/dd HH:mm:ss&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_MessageOfCensor" data-uid="XiaWorld.CommentMgr.MessageOfCensor">
+  MessageOfCensor
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly string MessageOfCensor</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_MessageOfCooldown" data-uid="XiaWorld.CommentMgr.MessageOfCooldown">
+  MessageOfCooldown
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly string MessageOfCooldown</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_MessageOfEmptyComment" data-uid="XiaWorld.CommentMgr.MessageOfEmptyComment">
+  MessageOfEmptyComment
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly string MessageOfEmptyComment</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_MessageOfExceedLimit" data-uid="XiaWorld.CommentMgr.MessageOfExceedLimit">
+  MessageOfExceedLimit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly string MessageOfExceedLimit</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_MessageOfHide" data-uid="XiaWorld.CommentMgr.MessageOfHide">
+  MessageOfHide
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly string MessageOfHide</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_MessageOfModify" data-uid="XiaWorld.CommentMgr.MessageOfModify">
+  MessageOfModify
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly string MessageOfModify</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_MessageOfSendComment" data-uid="XiaWorld.CommentMgr.MessageOfSendComment">
+  MessageOfSendComment
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly string MessageOfSendComment</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_NetworkParamsLinkChar" data-uid="XiaWorld.CommentMgr.NetworkParamsLinkChar">
+  NetworkParamsLinkChar
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const char NetworkParamsLinkChar = &#39;=&#39;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.char">char</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_NetworkParamsSplitChar" data-uid="XiaWorld.CommentMgr.NetworkParamsSplitChar">
+  NetworkParamsSplitChar
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const char NetworkParamsSplitChar = &#39;&amp;&#39;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.char">char</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_TipsSplitChar" data-uid="XiaWorld.CommentMgr.TipsSplitChar">
+  TipsSplitChar
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const char TipsSplitChar = &#39;\n&#39;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.char">char</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_CommentMgr_TipsSplitStr" data-uid="XiaWorld.CommentMgr.TipsSplitStr">
+  TipsSplitStr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string TipsSplitStr = &quot;\n\n&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_CommentMgr_Instance_" data-uid="XiaWorld.CommentMgr.Instance*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_Instance" data-uid="XiaWorld.CommentMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static CommentMgr Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentMgr.html">CommentMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_PauseUpdate_" data-uid="XiaWorld.CommentMgr.PauseUpdate*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_PauseUpdate" data-uid="XiaWorld.CommentMgr.PauseUpdate">
+  PauseUpdate
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PauseUpdate { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_PreInit_" data-uid="XiaWorld.CommentMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_PreInit" data-uid="XiaWorld.CommentMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_CommentMgr_ConstructCommentUI_" data-uid="XiaWorld.CommentMgr.ConstructCommentUI*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_ConstructCommentUI_GObject_System_Boolean_System_Boolean_System_String___" data-uid="XiaWorld.CommentMgr.ConstructCommentUI(GObject,System.Boolean,System.Boolean,System.String[])">
+  ConstructCommentUI(GObject, bool, bool, params string[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ConstructCommentUI(GObject gObject, bool onlyOneListener, bool modal, params string[] strs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>gObject</code> <span class="xref">GObject</span></dt>
+    <dd></dd>
+    <dt><code>onlyOneListener</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>modal</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>strs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_ConstructCommentUI_" data-uid="XiaWorld.CommentMgr.ConstructCommentUI*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_ConstructCommentUI_GObject_System_Boolean_System_Boolean_XiaWorld_CommentUIDef_System_Func_XiaWorld_CommentUIDef__" data-uid="XiaWorld.CommentMgr.ConstructCommentUI(GObject,System.Boolean,System.Boolean,XiaWorld.CommentUIDef,System.Func{XiaWorld.CommentUIDef})">
+  ConstructCommentUI(GObject, bool, bool, CommentUIDef, Func&lt;CommentUIDef&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ConstructCommentUI(GObject gObject, bool onlyOneListener, bool modal, CommentUIDef commentUIDef, Func&lt;CommentUIDef&gt; genDefFunc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>gObject</code> <span class="xref">GObject</span></dt>
+    <dd></dd>
+    <dt><code>onlyOneListener</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>modal</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>commentUIDef</code> <a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+    <dt><code>genDefFunc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;<a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_DeconstructCommentUI_" data-uid="XiaWorld.CommentMgr.DeconstructCommentUI*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_DeconstructCommentUI_System_Boolean_" data-uid="XiaWorld.CommentMgr.DeconstructCommentUI(System.Boolean)">
+  DeconstructCommentUI(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DeconstructCommentUI(bool cache)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cache</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_Destroy_" data-uid="XiaWorld.CommentMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_Destroy" data-uid="XiaWorld.CommentMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GenCommentUIDef_" data-uid="XiaWorld.CommentMgr.GenCommentUIDef*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GenCommentUIDef_System_String_System_String_System_String_System_String_System_String_System_Boolean_" data-uid="XiaWorld.CommentMgr.GenCommentUIDef(System.String,System.String,System.String,System.String,System.String,System.Boolean)">
+  GenCommentUIDef(string, string, string, string, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommentUIDef GenCommentUIDef(string type, string name, string title, string desc, string specialInlet = null, bool fromMod = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>title</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>desc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>specialInlet</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>fromMod</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GenFakeCommentNetworkData_" data-uid="XiaWorld.CommentMgr.GenFakeCommentNetworkData*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GenFakeCommentNetworkData_System_String_System_String_System_String_" data-uid="XiaWorld.CommentMgr.GenFakeCommentNetworkData(System.String,System.String,System.String)">
+  GenFakeCommentNetworkData(string, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommentNetworkDataForGet GenFakeCommentNetworkData(string msgID, string msg, string timestamp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msgID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>msg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>timestamp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentNetworkDataForGet.html">CommentNetworkDataForGet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentData_" data-uid="XiaWorld.CommentMgr.GetCommentData*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentData_System_String___" data-uid="XiaWorld.CommentMgr.GetCommentData(System.String[])">
+  GetCommentData(params string[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommentUIDef GetCommentData(params string[] commentNamePrefixes)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>commentNamePrefixes</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentNameInJiangHuStoryInfo_" data-uid="XiaWorld.CommentMgr.GetCommentNameInJiangHuStoryInfo*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentNameInJiangHuStoryInfo_System_Int32_" data-uid="XiaWorld.CommentMgr.GetCommentNameInJiangHuStoryInfo(System.Int32)">
+  GetCommentNameInJiangHuStoryInfo(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetCommentNameInJiangHuStoryInfo(int jiangHuStoryInfoIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>jiangHuStoryInfoIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentNameInNpcInfo_" data-uid="XiaWorld.CommentMgr.GetCommentNameInNpcInfo*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentNameInNpcInfo_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.CommentMgr.GetCommentNameInNpcInfo(XiaWorld.Npc,System.Int32)">
+  GetCommentNameInNpcInfo(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetCommentNameInNpcInfo(Npc npc, int npcInfoIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>npcInfoIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentNameInOutspreadInfo_" data-uid="XiaWorld.CommentMgr.GetCommentNameInOutspreadInfo*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentNameInOutspreadInfo_System_Int32_" data-uid="XiaWorld.CommentMgr.GetCommentNameInOutspreadInfo(System.Int32)">
+  GetCommentNameInOutspreadInfo(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetCommentNameInOutspreadInfo(int outspreadInfoIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>outspreadInfoIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentNameInSchoolInfo_" data-uid="XiaWorld.CommentMgr.GetCommentNameInSchoolInfo*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentNameInSchoolInfo_System_Int32_" data-uid="XiaWorld.CommentMgr.GetCommentNameInSchoolInfo(System.Int32)">
+  GetCommentNameInSchoolInfo(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetCommentNameInSchoolInfo(int schoolInfoIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>schoolInfoIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentNameInZhenInfo_" data-uid="XiaWorld.CommentMgr.GetCommentNameInZhenInfo*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentNameInZhenInfo_System_Int32_" data-uid="XiaWorld.CommentMgr.GetCommentNameInZhenInfo(System.Int32)">
+  GetCommentNameInZhenInfo(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetCommentNameInZhenInfo(int zhenInfoIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>zhenInfoIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentUIDefFromArea_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefFromArea*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentUIDefFromArea_XiaWorld_AreaBase_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefFromArea(XiaWorld.AreaBase)">
+  GetCommentUIDefFromArea(AreaBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommentUIDef GetCommentUIDefFromArea(AreaBase areaBase)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>areaBase</code> <a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentUIDefFromNpc_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefFromNpc*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentUIDefFromNpc_XiaWorld_Npc_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefFromNpc(XiaWorld.Npc)">
+  GetCommentUIDefFromNpc(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommentUIDef GetCommentUIDefFromNpc(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentUIDefInGongInfo_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefInGongInfo*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentUIDefInGongInfo_System_String_XiaWorld_GongDef_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefInGongInfo(System.String,XiaWorld.GongDef)">
+  GetCommentUIDefInGongInfo(string, GongDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommentUIDef GetCommentUIDefInGongInfo(string commentGongSubclassType, GongDef gongDef)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>commentGongSubclassType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>gongDef</code> <a class="xref" href="XiaWorld.GongDef.html">GongDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentUIDefInThingInfo_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefInThingInfo*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentUIDefInThingInfo_XiaWorld_Thing_XiaWorld_AreaBase_System_Int32_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefInThingInfo(XiaWorld.Thing,XiaWorld.AreaBase,System.Int32)">
+  GetCommentUIDefInThingInfo(Thing, AreaBase, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommentUIDef GetCommentUIDefInThingInfo(Thing thing, AreaBase areaBase, int thingInfoIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+    <dt><code>areaBase</code> <a class="xref" href="XiaWorld.AreaBase.html">AreaBase</a></dt>
+    <dd></dd>
+    <dt><code>thingInfoIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentUIDefInZhenSuitInfo_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefInZhenSuitInfo*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentUIDefInZhenSuitInfo_XiaWorld_ZhenMgr_ZhenShape_" data-uid="XiaWorld.CommentMgr.GetCommentUIDefInZhenSuitInfo(XiaWorld.ZhenMgr.ZhenShape)">
+  GetCommentUIDefInZhenSuitInfo(ZhenShape)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommentUIDef GetCommentUIDefInZhenSuitInfo(ZhenMgr.ZhenShape zhenShape)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>zhenShape</code> <a class="xref" href="XiaWorld.ZhenMgr.html">ZhenMgr</a>.<a class="xref" href="XiaWorld.ZhenMgr.ZhenShape.html">ZhenShape</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentUploadSchoolName_" data-uid="XiaWorld.CommentMgr.GetCommentUploadSchoolName*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentUploadSchoolName_System_Int32_" data-uid="XiaWorld.CommentMgr.GetCommentUploadSchoolName(System.Int32)">
+  GetCommentUploadSchoolName(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetCommentUploadSchoolName(int schoolid)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>schoolid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_GetCommentUploadWorldSaveID_" data-uid="XiaWorld.CommentMgr.GetCommentUploadWorldSaveID*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_GetCommentUploadWorldSaveID" data-uid="XiaWorld.CommentMgr.GetCommentUploadWorldSaveID">
+  GetCommentUploadWorldSaveID()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetCommentUploadWorldSaveID()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_Init_" data-uid="XiaWorld.CommentMgr.Init*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_Init" data-uid="XiaWorld.CommentMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LauchCommentNetworkForHide_" data-uid="XiaWorld.CommentMgr.LauchCommentNetworkForHide*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LauchCommentNetworkForHide_XiaWorld_CommentUIDef_System_String_" data-uid="XiaWorld.CommentMgr.LauchCommentNetworkForHide(XiaWorld.CommentUIDef,System.String)">
+  LauchCommentNetworkForHide(CommentUIDef, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LauchCommentNetworkForHide(CommentUIDef commentUIDef, string commentId)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>commentUIDef</code> <a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+    <dt><code>commentId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForAdd_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForAdd*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForAdd_XiaWorld_CommentUIDef_System_String_System_String__System_String__" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForAdd(XiaWorld.CommentUIDef,System.String,System.String@,System.String@)">
+  LaunchCommentNetworkForAdd(CommentUIDef, string, out string, out string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool LaunchCommentNetworkForAdd(CommentUIDef commentUIDef, string comment, out string msgID, out string timestamp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>commentUIDef</code> <a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+    <dt><code>comment</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>msgID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>timestamp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForGet_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGet*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForGet_System_String_System_String_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGet(System.String,System.String)">
+  LaunchCommentNetworkForGet(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LaunchCommentNetworkForGet(string commentName, string commentNetworkModeForGet)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>commentName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>commentNetworkModeForGet</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForGetNpcFightData_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGetNpcFightData*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForGetNpcFightData_System_String_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGetNpcFightData(System.String)">
+  LaunchCommentNetworkForGetNpcFightData(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IWebRequest LaunchCommentNetworkForGetNpcFightData(string shareid)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shareid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.IWebRequest.html">IWebRequest</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForGetNpcFightDataRandom_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGetNpcFightDataRandom*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForGetNpcFightDataRandom_System_Single_System_String_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGetNpcFightDataRandom(System.Single,System.String)">
+  LaunchCommentNetworkForGetNpcFightDataRandom(float, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IWebRequest LaunchCommentNetworkForGetNpcFightDataRandom(float power, string shareCode)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>power</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>shareCode</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.IWebRequest.html">IWebRequest</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForGetNpcFightEnd_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGetNpcFightEnd*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForGetNpcFightEnd_System_String_XiaWorld_Npc_System_Int32_System_Int32_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGetNpcFightEnd(System.String,XiaWorld.Npc,System.Int32,System.Int32)">
+  LaunchCommentNetworkForGetNpcFightEnd(string, Npc, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IWebRequest LaunchCommentNetworkForGetNpcFightEnd(string shareid, Npc killer, int rs, int fighttype = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shareid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>killer</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>rs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0:失败 1:胜利</p>
+</dd>
+    <dt><code>fighttype</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0:未知类型 1:分享码挑战 2:随机挑战 3:应天台挑战</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.IWebRequest.html">IWebRequest</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForGetNpcFightLog_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGetNpcFightLog*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForGetNpcFightLog_System_String_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForGetNpcFightLog(System.String)">
+  LaunchCommentNetworkForGetNpcFightLog(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IWebRequest LaunchCommentNetworkForGetNpcFightLog(string shareid)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>shareid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.IWebRequest.html">IWebRequest</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForLike_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForLike*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForLike_XiaWorld_CommentUIDef_System_String_System_Boolean_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForLike(XiaWorld.CommentUIDef,System.String,System.Boolean)">
+  LaunchCommentNetworkForLike(CommentUIDef, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LaunchCommentNetworkForLike(CommentUIDef commentUIDef, string commentId, bool likeComment)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>commentUIDef</code> <a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+    <dt><code>commentId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>likeComment</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForModify_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForModify*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForModify_XiaWorld_CommentUIDef_System_String_System_String_System_String__System_String__" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForModify(XiaWorld.CommentUIDef,System.String,System.String,System.String@,System.String@)">
+  LaunchCommentNetworkForModify(CommentUIDef, string, string, out string, out string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool LaunchCommentNetworkForModify(CommentUIDef commentUIDef, string commentId, string msg, out string msgID, out string timestamp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>commentUIDef</code> <a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+    <dt><code>commentId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>msg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>msgID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>timestamp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForSum_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForSum*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForSum_XiaWorld_CommentUIDef_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForSum(XiaWorld.CommentUIDef)">
+  LaunchCommentNetworkForSum(CommentUIDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LaunchCommentNetworkForSum(CommentUIDef commentUIDef)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>commentUIDef</code> <a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_LaunchCommentNetworkForUploadNpc_" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForUploadNpc*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_LaunchCommentNetworkForUploadNpc_System_String_XiaWorld_Npc_System_String__System_String__" data-uid="XiaWorld.CommentMgr.LaunchCommentNetworkForUploadNpc(System.String,XiaWorld.Npc,System.String@,System.String@)">
+  LaunchCommentNetworkForUploadNpc(string, Npc, out string, out string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IWebRequest LaunchCommentNetworkForUploadNpc(string desc, Npc npc, out string msgID, out string timestamp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>desc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>msgID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>timestamp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.IWebRequest.html">IWebRequest</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_Load_" data-uid="XiaWorld.CommentMgr.Load*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_Load" data-uid="XiaWorld.CommentMgr.Load">
+  Load()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Load()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_ResetTimedOut_" data-uid="XiaWorld.CommentMgr.ResetTimedOut*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_ResetTimedOut" data-uid="XiaWorld.CommentMgr.ResetTimedOut">
+  ResetTimedOut()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ResetTimedOut()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_Save_" data-uid="XiaWorld.CommentMgr.Save*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_Save" data-uid="XiaWorld.CommentMgr.Save">
+  Save()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Save()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_ShowCommentUI_" data-uid="XiaWorld.CommentMgr.ShowCommentUI*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_ShowCommentUI_XiaWorld_CommentUIDef_System_Boolean_" data-uid="XiaWorld.CommentMgr.ShowCommentUI(XiaWorld.CommentUIDef,System.Boolean)">
+  ShowCommentUI(CommentUIDef, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ShowCommentUI(CommentUIDef data, bool modal = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.CommentUIDef.html">CommentUIDef</a></dt>
+    <dd></dd>
+    <dt><code>modal</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_Update_" data-uid="XiaWorld.CommentMgr.Update*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_Update_System_Single_" data-uid="XiaWorld.CommentMgr.Update(System.Single)">
+  Update(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Update(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_CommentMgr_UpdateCommentTips_" data-uid="XiaWorld.CommentMgr.UpdateCommentTips*"></a>
+
+  <h3 id="XiaWorld_CommentMgr_UpdateCommentTips_GObject_System_String_System_String_" data-uid="XiaWorld.CommentMgr.UpdateCommentTips(GObject,System.String,System.String)">
+  UpdateCommentTips(GObject, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string UpdateCommentTips(GObject gObject, string previousTips = null, string commentNameForTips = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>gObject</code> <span class="xref">GObject</span></dt>
+    <dd></dd>
+    <dt><code>previousTips</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>commentNameForTips</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

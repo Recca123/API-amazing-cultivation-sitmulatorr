@@ -1,0 +1,671 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class UILogicMode_Command | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class UILogicMode_Command | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.UILogicMode_Command">
+
+
+
+  <h1 id="XiaWorld_UILogicMode_Command" data-uid="XiaWorld.UILogicMode_Command" class="text-break">
+Class UILogicMode_Command  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class UILogicMode_Command : UILogicMode_SelectThingsBase</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.UILogicModeBase.html">UILogicModeBase</a></div>
+      <div><a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html">UILogicMode_SelectThingsBase</a></div>
+      <div><span class="xref">UILogicMode_Command</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_IsDraging">UILogicMode_SelectThingsBase.IsDraging</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_beginkey">UILogicMode_SelectThingsBase.beginkey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_map">UILogicMode_SelectThingsBase.map</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_beginpos">UILogicMode_SelectThingsBase.beginpos</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_SelectThing">UILogicMode_SelectThingsBase.SelectThing</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_SelectMode">UILogicMode_SelectThingsBase.SelectMode</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_CheckFog">UILogicMode_SelectThingsBase.CheckFog</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_CheckMapVaild">UILogicMode_SelectThingsBase.CheckMapVaild</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_TiledID">UILogicMode_SelectThingsBase.TiledID</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_LastGrid">UILogicMode_SelectThingsBase.LastGrid</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_MaxArea">UILogicMode_SelectThingsBase.MaxArea</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_CheckPos">UILogicMode_SelectThingsBase.CheckPos</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_CheckKey">UILogicMode_SelectThingsBase.CheckKey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_OnDestroy">UILogicMode_SelectThingsBase.OnDestroy()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_ChangeSelectMode_XiaWorld_g_emSelectMode_">UILogicMode_SelectThingsBase.ChangeSelectMode(g_emSelectMode)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_DoCheckThing_System_Int32_XiaWorld_Thing_">UILogicMode_SelectThingsBase.DoCheckThing(int, Thing)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_lastcount">UILogicMode_SelectThingsBase.lastcount</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicMode_SelectThingsBase.html#XiaWorld_UILogicMode_SelectThingsBase_lastkey">UILogicMode_SelectThingsBase.lastkey</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_SelectLock">UILogicModeBase.SelectLock</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_icon">UILogicModeBase.icon</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_HaveShift">UILogicModeBase.HaveShift</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_InShift">UILogicModeBase.InShift</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_Mode">UILogicModeBase.Mode</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_OnMapBntDown_Vector3_System_Int32_System_Int32_">UILogicModeBase.OnMapBntDown(Vector3, int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_OnScroll_Vector2_">UILogicModeBase.OnScroll(Vector2)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_OnUpdate_System_Int32_System_Single_">UILogicModeBase.OnUpdate(int, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_TurnBack">UILogicModeBase.TurnBack()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_RightClick_Global">UILogicModeBase.RightClick_Global()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.UILogicModeBase.html#XiaWorld_UILogicModeBase_Esc_Global">UILogicModeBase.Esc_Global()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_UILogicMode_Command__ctor_" data-uid="XiaWorld.UILogicMode_Command.#ctor*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command__ctor" data-uid="XiaWorld.UILogicMode_Command.#ctor">
+  UILogicMode_Command()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public UILogicMode_Command()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_UILogicMode_Command_Apply2Thing_" data-uid="XiaWorld.UILogicMode_Command.Apply2Thing*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_Apply2Thing_System_Int32_XiaWorld_Thing_" data-uid="XiaWorld.UILogicMode_Command.Apply2Thing(System.Int32,XiaWorld.Thing)">
+  Apply2Thing(int, Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void Apply2Thing(int key, Thing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_CheckThing_" data-uid="XiaWorld.UILogicMode_Command.CheckThing*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_CheckThing_System_Int32_XiaWorld_Thing_" data-uid="XiaWorld.UILogicMode_Command.CheckThing(System.Int32,XiaWorld.Thing)">
+  CheckThing(int, Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override bool CheckThing(int key, Thing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_DoMapRender_" data-uid="XiaWorld.UILogicMode_Command.DoMapRender*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_DoMapRender_System_Collections_Generic_List_System_Int32__" data-uid="XiaWorld.UILogicMode_Command.DoMapRender(System.Collections.Generic.List{System.Int32})">
+  DoMapRender(List&lt;int&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void DoMapRender(List&lt;int&gt; grids)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>grids</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_GetThingType_" data-uid="XiaWorld.UILogicMode_Command.GetThingType*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_GetThingType" data-uid="XiaWorld.UILogicMode_Command.GetThingType">
+  GetThingType()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override g_emThingType GetThingType()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emThingType.html">g_emThingType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_OnApplyFinish_" data-uid="XiaWorld.UILogicMode_Command.OnApplyFinish*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_OnApplyFinish_System_Boolean_" data-uid="XiaWorld.UILogicMode_Command.OnApplyFinish(System.Boolean)">
+  OnApplyFinish(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnApplyFinish(bool did)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>did</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_OnClickMap_" data-uid="XiaWorld.UILogicMode_Command.OnClickMap*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_OnClickMap_Vector3_System_Int32_System_Int32_" data-uid="XiaWorld.UILogicMode_Command.OnClickMap(Vector3,System.Int32,System.Int32)">
+  OnClickMap(Vector3, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnClickMap(Vector3 v, int key, int bnt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <span class="xref">Vector3</span></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>bnt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_OnDragBegin_" data-uid="XiaWorld.UILogicMode_Command.OnDragBegin*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_OnDragBegin_Vector3_System_Int32_System_Int32_" data-uid="XiaWorld.UILogicMode_Command.OnDragBegin(Vector3,System.Int32,System.Int32)">
+  OnDragBegin(Vector3, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnDragBegin(Vector3 pos, int key, int bnt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <span class="xref">Vector3</span></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>bnt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_OnDragEnd_" data-uid="XiaWorld.UILogicMode_Command.OnDragEnd*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_OnDragEnd_Vector3_System_Int32_System_Int32_" data-uid="XiaWorld.UILogicMode_Command.OnDragEnd(Vector3,System.Int32,System.Int32)">
+  OnDragEnd(Vector3, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnDragEnd(Vector3 pos, int key, int bnt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <span class="xref">Vector3</span></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>bnt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_OnDraging_" data-uid="XiaWorld.UILogicMode_Command.OnDraging*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_OnDraging_Vector3_System_Int32_System_Int32_" data-uid="XiaWorld.UILogicMode_Command.OnDraging(Vector3,System.Int32,System.Int32)">
+  OnDraging(Vector3, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnDraging(Vector3 pos, int key, int bnt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <span class="xref">Vector3</span></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>bnt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_OnModeEnter_" data-uid="XiaWorld.UILogicMode_Command.OnModeEnter*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_OnModeEnter_System_Object___" data-uid="XiaWorld.UILogicMode_Command.OnModeEnter(System.Object[])">
+  OnModeEnter(params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnModeEnter(params object[] objs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>objs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_OnModeLeave_" data-uid="XiaWorld.UILogicMode_Command.OnModeLeave*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_OnModeLeave" data-uid="XiaWorld.UILogicMode_Command.OnModeLeave">
+  OnModeLeave()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnModeLeave()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_UILogicMode_Command_OnModeStep_" data-uid="XiaWorld.UILogicMode_Command.OnModeStep*"></a>
+
+  <h3 id="XiaWorld_UILogicMode_Command_OnModeStep_System_Int32_System_Single_" data-uid="XiaWorld.UILogicMode_Command.OnModeStep(System.Int32,System.Single)">
+  OnModeStep(int, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnModeStep(int key, float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

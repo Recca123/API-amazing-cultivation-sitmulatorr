@@ -1,0 +1,1331 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class JobNpcEngine | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class JobNpcEngine | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.JobNpcEngine">
+
+
+
+  <h1 id="XiaWorld_JobNpcEngine" data-uid="XiaWorld.JobNpcEngine" class="text-break">
+Class JobNpcEngine  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class JobNpcEngine</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">JobNpcEngine</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_JobNpcEngine__ctor_" data-uid="XiaWorld.JobNpcEngine.#ctor*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine__ctor_XiaWorld_Npc_" data-uid="XiaWorld.JobNpcEngine.#ctor(XiaWorld.Npc)">
+  JobNpcEngine(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JobNpcEngine(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_JobNpcEngine_BehaviouBan" data-uid="XiaWorld.JobNpcEngine.BehaviouBan">
+  BehaviouBan
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; BehaviouBan</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobNpcEngine_BehaviouSetting" data-uid="XiaWorld.JobNpcEngine.BehaviouSetting">
+  BehaviouSetting
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;g_emBehaviourWorkKind, int&gt; BehaviouSetting</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobNpcEngine_CurJobID" data-uid="XiaWorld.JobNpcEngine.CurJobID">
+  CurJobID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CurJobID</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobNpcEngine_Inited" data-uid="XiaWorld.JobNpcEngine.Inited">
+  Inited
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Inited</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobNpcEngine_next" data-uid="XiaWorld.JobNpcEngine.next">
+  next
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>next现在只对灵兽有用</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NextJob next</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NextJob.html">NextJob</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_JobNpcEngine_CurJob_" data-uid="XiaWorld.JobNpcEngine.CurJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_CurJob" data-uid="XiaWorld.JobNpcEngine.CurJob">
+  CurJob
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JobBase CurJob { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_Npc_" data-uid="XiaWorld.JobNpcEngine.Npc*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_Npc" data-uid="XiaWorld.JobNpcEngine.Npc">
+  Npc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc Npc { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_SearchTree_" data-uid="XiaWorld.JobNpcEngine.SearchTree*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_SearchTree" data-uid="XiaWorld.JobNpcEngine.SearchTree">
+  SearchTree
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Tree SearchTree { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LSBTree.Tree.html">Tree</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_VipWork_" data-uid="XiaWorld.JobNpcEngine.VipWork*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_VipWork" data-uid="XiaWorld.JobNpcEngine.VipWork">
+  VipWork
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emBehaviourWorkKind VipWork { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_JobNpcEngine_AddBehaviour_" data-uid="XiaWorld.JobNpcEngine.AddBehaviour*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_AddBehaviour_XiaWorld_BehaviourBase_" data-uid="XiaWorld.JobNpcEngine.AddBehaviour(XiaWorld.BehaviourBase)">
+  AddBehaviour(BehaviourBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddBehaviour(BehaviourBase bh)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>bh</code> <a class="xref" href="XiaWorld.BehaviourBase.html">BehaviourBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_AfterLoad_" data-uid="XiaWorld.JobNpcEngine.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_AfterLoad" data-uid="XiaWorld.JobNpcEngine.AfterLoad">
+  AfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_BeginChildJob_" data-uid="XiaWorld.JobNpcEngine.BeginChildJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_BeginChildJob_XiaWorld_JobBase_XiaWorld_JobBase_" data-uid="XiaWorld.JobNpcEngine.BeginChildJob(XiaWorld.JobBase,XiaWorld.JobBase)">
+  BeginChildJob(JobBase, JobBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BeginChildJob(JobBase job, JobBase parent = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>job</code> <a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+    <dt><code>parent</code> <a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_BeginJob_" data-uid="XiaWorld.JobNpcEngine.BeginJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_BeginJob_XiaWorld_JobBase_" data-uid="XiaWorld.JobNpcEngine.BeginJob(XiaWorld.JobBase)">
+  BeginJob(JobBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BeginJob(JobBase job)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>job</code> <a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_BeginJobImmediately_" data-uid="XiaWorld.JobNpcEngine.BeginJobImmediately*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_BeginJobImmediately_XiaWorld_JobBase_" data-uid="XiaWorld.JobNpcEngine.BeginJobImmediately(XiaWorld.JobBase)">
+  BeginJobImmediately(JobBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BeginJobImmediately(JobBase job)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>job</code> <a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_CanInterruptJob_" data-uid="XiaWorld.JobNpcEngine.CanInterruptJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_CanInterruptJob" data-uid="XiaWorld.JobNpcEngine.CanInterruptJob">
+  CanInterruptJob()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanInterruptJob()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_ChangeBehaviourBan_" data-uid="XiaWorld.JobNpcEngine.ChangeBehaviourBan*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_ChangeBehaviourBan_XiaWorld_g_emBehaviourWorkKind_System_Boolean_" data-uid="XiaWorld.JobNpcEngine.ChangeBehaviourBan(XiaWorld.g_emBehaviourWorkKind,System.Boolean)">
+  ChangeBehaviourBan(g_emBehaviourWorkKind, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ChangeBehaviourBan(g_emBehaviourWorkKind kind, bool v = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_ChangeBehaviourEnable_" data-uid="XiaWorld.JobNpcEngine.ChangeBehaviourEnable*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_ChangeBehaviourEnable_XiaWorld_g_emBehaviourWorkKind_System_Boolean_" data-uid="XiaWorld.JobNpcEngine.ChangeBehaviourEnable(XiaWorld.g_emBehaviourWorkKind,System.Boolean)">
+  ChangeBehaviourEnable(g_emBehaviourWorkKind, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ChangeBehaviourEnable(g_emBehaviourWorkKind kind, bool v = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_CheckBehaviourBan_" data-uid="XiaWorld.JobNpcEngine.CheckBehaviourBan*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_CheckBehaviourBan_XiaWorld_g_emBehaviourWorkKind_" data-uid="XiaWorld.JobNpcEngine.CheckBehaviourBan(XiaWorld.g_emBehaviourWorkKind)">
+  CheckBehaviourBan(g_emBehaviourWorkKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckBehaviourBan(g_emBehaviourWorkKind kind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_CheckBehaviourEnable_" data-uid="XiaWorld.JobNpcEngine.CheckBehaviourEnable*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_CheckBehaviourEnable_XiaWorld_g_emBehaviourWorkKind_" data-uid="XiaWorld.JobNpcEngine.CheckBehaviourEnable(XiaWorld.g_emBehaviourWorkKind)">
+  CheckBehaviourEnable(g_emBehaviourWorkKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckBehaviourEnable(g_emBehaviourWorkKind kind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_CheckCmd_" data-uid="XiaWorld.JobNpcEngine.CheckCmd*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_CheckCmd_XiaWorld_Command_" data-uid="XiaWorld.JobNpcEngine.CheckCmd(XiaWorld.Command)">
+  CheckCmd(Command)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckCmd(Command cmd)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cmd</code> <a class="xref" href="XiaWorld.Command.html">Command</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_CheckImportant_" data-uid="XiaWorld.JobNpcEngine.CheckImportant*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_CheckImportant_XiaWorld_Command_" data-uid="XiaWorld.JobNpcEngine.CheckImportant(XiaWorld.Command)">
+  CheckImportant(Command)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckImportant(Command cmd)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cmd</code> <a class="xref" href="XiaWorld.Command.html">Command</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_ClearBehaviour_" data-uid="XiaWorld.JobNpcEngine.ClearBehaviour*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_ClearBehaviour_System_Boolean_" data-uid="XiaWorld.JobNpcEngine.ClearBehaviour(System.Boolean)">
+  ClearBehaviour(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearBehaviour(bool clearjob = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>clearjob</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_ClearJob_" data-uid="XiaWorld.JobNpcEngine.ClearJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_ClearJob" data-uid="XiaWorld.JobNpcEngine.ClearJob">
+  ClearJob()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearJob()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_Destroy_" data-uid="XiaWorld.JobNpcEngine.Destroy*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_Destroy" data-uid="XiaWorld.JobNpcEngine.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_EnableBehaviourCount_" data-uid="XiaWorld.JobNpcEngine.EnableBehaviourCount*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_EnableBehaviourCount" data-uid="XiaWorld.JobNpcEngine.EnableBehaviourCount">
+  EnableBehaviourCount()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int EnableBehaviourCount()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_FindAndStartJob_" data-uid="XiaWorld.JobNpcEngine.FindAndStartJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_FindAndStartJob" data-uid="XiaWorld.JobNpcEngine.FindAndStartJob">
+  FindAndStartJob()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool FindAndStartJob()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_InterruptJob_" data-uid="XiaWorld.JobNpcEngine.InterruptJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_InterruptJob_System_String_System_Boolean_System_Boolean_" data-uid="XiaWorld.JobNpcEngine.InterruptJob(System.String,System.Boolean,System.Boolean)">
+  InterruptJob(string, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InterruptJob(string msg = &quot;System&quot;, bool checkInterrupt = true, bool forceSuccess = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>checkInterrupt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>forceSuccess</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_IsInJob_" data-uid="XiaWorld.JobNpcEngine.IsInJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_IsInJob_System_String_" data-uid="XiaWorld.JobNpcEngine.IsInJob(System.String)">
+  IsInJob(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsInJob(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_IsJobKeyStay_" data-uid="XiaWorld.JobNpcEngine.IsJobKeyStay*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_IsJobKeyStay" data-uid="XiaWorld.JobNpcEngine.IsJobKeyStay">
+  IsJobKeyStay()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsJobKeyStay()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_NeedWait_" data-uid="XiaWorld.JobNpcEngine.NeedWait*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_NeedWait" data-uid="XiaWorld.JobNpcEngine.NeedWait">
+  NeedWait()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool NeedWait()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_RestEngine_" data-uid="XiaWorld.JobNpcEngine.RestEngine*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_RestEngine_XiaWorld_Npc_" data-uid="XiaWorld.JobNpcEngine.RestEngine(XiaWorld.Npc)">
+  RestEngine(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RestEngine(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_SetNextJob_" data-uid="XiaWorld.JobNpcEngine.SetNextJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_SetNextJob_System_String_System_Object___" data-uid="XiaWorld.JobNpcEngine.SetNextJob(System.String,System.Object[])">
+  SetNextJob(string, params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetNextJob(string name, params object[] param)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>param</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_SetVipWork_" data-uid="XiaWorld.JobNpcEngine.SetVipWork*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_SetVipWork_XiaWorld_g_emBehaviourWorkKind_" data-uid="XiaWorld.JobNpcEngine.SetVipWork(XiaWorld.g_emBehaviourWorkKind)">
+  SetVipWork(g_emBehaviourWorkKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool SetVipWork(g_emBehaviourWorkKind kind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_SetWaitC_" data-uid="XiaWorld.JobNpcEngine.SetWaitC*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_SetWaitC_System_Single_" data-uid="XiaWorld.JobNpcEngine.SetWaitC(System.Single)">
+  SetWaitC(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetWaitC(float dt = 5)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_Step_" data-uid="XiaWorld.JobNpcEngine.Step*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_Step_System_Single_" data-uid="XiaWorld.JobNpcEngine.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobNpcEngine_TryFindJob_" data-uid="XiaWorld.JobNpcEngine.TryFindJob*"></a>
+
+  <h3 id="XiaWorld_JobNpcEngine_TryFindJob" data-uid="XiaWorld.JobNpcEngine.TryFindJob">
+  TryFindJob()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JobBase TryFindJob()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

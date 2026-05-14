@@ -1,0 +1,1342 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class MessageMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class MessageMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.MessageMgr">
+
+
+
+  <h1 id="XiaWorld_MessageMgr" data-uid="XiaWorld.MessageMgr" class="text-break">
+Class MessageMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class MessageMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">MessageMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_MessageMgr_ADD_MAX_COUNT" data-uid="XiaWorld.MessageMgr.ADD_MAX_COUNT">
+  ADD_MAX_COUNT
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly int ADD_MAX_COUNT</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_MessageMgr_Lock" data-uid="XiaWorld.MessageMgr.Lock">
+  Lock
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool Lock</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_MessageMgr_UseOldMessage" data-uid="XiaWorld.MessageMgr.UseOldMessage">
+  UseOldMessage
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>使用新的消息系统</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool UseOldMessage</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_MessageMgr__massageDesMaxLenght" data-uid="XiaWorld.MessageMgr._massageDesMaxLenght">
+  _massageDesMaxLenght
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>消息长度</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int _massageDesMaxLenght</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_MessageMgr_m_mapLevelMsg" data-uid="XiaWorld.MessageMgr.m_mapLevelMsg">
+  m_mapLevelMsg
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>消息存储消息池</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;MessageMgr.MessageData&gt; m_mapLevelMsg</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageData.html">MessageData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_MessageMgr_m_mapMsgArtb" data-uid="XiaWorld.MessageMgr.m_mapMsgArtb">
+  m_mapMsgArtb
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>消息属性字典</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, MessageMgr.MessageAttribute&gt; m_mapMsgArtb</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageAttribute.html">MessageAttribute</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_MessageMgr_m_mapMsgDatas" data-uid="XiaWorld.MessageMgr.m_mapMsgDatas">
+  m_mapMsgDatas
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>消息池</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;MessageMgr.Message_RemoveType, Dictionary&lt;string, List&lt;MessageMgr.MessageData&gt;&gt;&gt; m_mapMsgDatas</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.Message_RemoveType.html">Message_RemoveType</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageData.html">MessageData</a>&gt;&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_MessageMgr_InFightB_" data-uid="XiaWorld.MessageMgr.InFightB*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_InFightB" data-uid="XiaWorld.MessageMgr.InFightB">
+  InFightB
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int InFightB { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_InFightN_" data-uid="XiaWorld.MessageMgr.InFightN*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_InFightN" data-uid="XiaWorld.MessageMgr.InFightN">
+  InFightN
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool InFightN { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_InFightN_Int_" data-uid="XiaWorld.MessageMgr.InFightN_Int*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_InFightN_Int" data-uid="XiaWorld.MessageMgr.InFightN_Int">
+  InFightN_Int
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int InFightN_Int { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_Instance_" data-uid="XiaWorld.MessageMgr.Instance*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_Instance" data-uid="XiaWorld.MessageMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>单例化</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MessageMgr Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_PreInit_" data-uid="XiaWorld.MessageMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_PreInit" data-uid="XiaWorld.MessageMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_MessageMgr_AddChainEventMessage_" data-uid="XiaWorld.MessageMgr.AddChainEventMessage*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_AddChainEventMessage_System_Int32_System_Int32_System_String_System_Int32_System_Int32_System_Collections_Generic_List_XiaWorld_Thing__System_String_System_Int32_System_String_System_String_" data-uid="XiaWorld.MessageMgr.AddChainEventMessage(System.Int32,System.Int32,System.String,System.Int32,System.Int32,System.Collections.Generic.List{XiaWorld.Thing},System.String,System.Int32,System.String,System.String)">
+  AddChainEventMessage(int, int, string, int, int, List&lt;Thing&gt;, string, int, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>增加连锁事件信息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MessageMgr.MessageData AddChainEventMessage(int chainEventID, int msgid, string demand = null, int targetkey = 0, int other = 0, List&lt;Thing&gt; things = null, string param = null, int brannum = -1, string other2 = null, string icon = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chainEventID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>事件组的ID</p>
+</dd>
+    <dt><code>msgid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>消息ID</p>
+</dd>
+    <dt><code>demand</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>targetkey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>消息发生地</p>
+</dd>
+    <dt><code>other</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>things</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Thing.html">Thing</a>&gt;</dt>
+    <dd><p>消息主体</p>
+</dd>
+    <dt><code>param</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>消息客体</p>
+</dd>
+    <dt><code>brannum</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>消息分支</p>
+</dd>
+    <dt><code>other2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>icon</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageData.html">MessageData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_AddMessage_" data-uid="XiaWorld.MessageMgr.AddMessage*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_AddMessage_System_Int32_System_Collections_Generic_List_XiaWorld_Thing__System_String_System_Int32_System_Int32_System_Int32_System_String_System_String_System_Boolean_" data-uid="XiaWorld.MessageMgr.AddMessage(System.Int32,System.Collections.Generic.List{XiaWorld.Thing},System.String,System.Int32,System.Int32,System.Int32,System.String,System.String,System.Boolean)">
+  AddMessage(int, List&lt;Thing&gt;, string, int, int, int, string, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>增加新信息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddMessage(int msgid, List&lt;Thing&gt; things = null, string param = null, int brannum = -1, int targetkey = 0, int other = 0, string other2 = null, string tips = null, bool needUp = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msgid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>things</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Thing.html">Thing</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>param</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>brannum</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>targetkey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>tips</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>needUp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_AfterLoad2_" data-uid="XiaWorld.MessageMgr.AfterLoad2*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_AfterLoad2_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.MessageMgr.AfterLoad2(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad2(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad2(SL_GAME Sdata)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>Sdata</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_CheckThingConditionRemove_" data-uid="XiaWorld.MessageMgr.CheckThingConditionRemove*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_CheckThingConditionRemove_System_Object_" data-uid="XiaWorld.MessageMgr.CheckThingConditionRemove(System.Object)">
+  CheckThingConditionRemove(object)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>检测具有NPC条件移除</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckThingConditionRemove(object NpcObject)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>NpcObject</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_CheckThingConditionRemoveSpecial_" data-uid="XiaWorld.MessageMgr.CheckThingConditionRemoveSpecial*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_CheckThingConditionRemoveSpecial_System_Object_" data-uid="XiaWorld.MessageMgr.CheckThingConditionRemoveSpecial(System.Object)">
+  CheckThingConditionRemoveSpecial(object)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>移除消息特殊处理</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckThingConditionRemoveSpecial(object NpcObject)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>NpcObject</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_Destroy_" data-uid="XiaWorld.MessageMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_Destroy" data-uid="XiaWorld.MessageMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>删除</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_GetMessageAttribute_" data-uid="XiaWorld.MessageMgr.GetMessageAttribute*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_GetMessageAttribute_System_Int32_" data-uid="XiaWorld.MessageMgr.GetMessageAttribute(System.Int32)">
+  GetMessageAttribute(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取消息属性</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MessageMgr.MessageAttribute GetMessageAttribute(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageAttribute.html">MessageAttribute</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_GetMessageInfo_" data-uid="XiaWorld.MessageMgr.GetMessageInfo*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_GetMessageInfo_XiaWorld_MessageMgr_MessageData_XiaWorld_MessageMgr_MessageAttribute__System_String__System_Boolean_" data-uid="XiaWorld.MessageMgr.GetMessageInfo(XiaWorld.MessageMgr.MessageData,XiaWorld.MessageMgr.MessageAttribute@,System.String@,System.Boolean)">
+  GetMessageInfo(MessageData, out MessageAttribute, out string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取信息属性</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void GetMessageInfo(MessageMgr.MessageData data, out MessageMgr.MessageAttribute attribute, out string key, bool needkey = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageData.html">MessageData</a></dt>
+    <dd></dd>
+    <dt><code>attribute</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageAttribute.html">MessageAttribute</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>needkey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_GetNpcMsgs_" data-uid="XiaWorld.MessageMgr.GetNpcMsgs*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_GetNpcMsgs_XiaWorld_Npc_" data-uid="XiaWorld.MessageMgr.GetNpcMsgs(XiaWorld.Npc)">
+  GetNpcMsgs(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取NPC的消息提示内容</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetNpcMsgs(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_GetNpcTipsShow_" data-uid="XiaWorld.MessageMgr.GetNpcTipsShow*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_GetNpcTipsShow_XiaWorld_Thing_" data-uid="XiaWorld.MessageMgr.GetNpcTipsShow(XiaWorld.Thing)">
+  GetNpcTipsShow(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取NPC的消息提示</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetNpcTipsShow(Thing npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_Init_" data-uid="XiaWorld.MessageMgr.Init*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_Init" data-uid="XiaWorld.MessageMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>初始化</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_Load_" data-uid="XiaWorld.MessageMgr.Load*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.MessageMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>读档</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME Sdata)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>Sdata</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_MustGetAttribute_" data-uid="XiaWorld.MessageMgr.MustGetAttribute*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_MustGetAttribute_System_Int32_System_String_System_String_XiaWorld_MessageMgr_Message_ImportanceLevel_XiaWorld_MessageMgr_Message_RemoveType_XiaWorld_MessageMgr_Message_SameType_System_String_" data-uid="XiaWorld.MessageMgr.MustGetAttribute(System.Int32,System.String,System.String,XiaWorld.MessageMgr.Message_ImportanceLevel,XiaWorld.MessageMgr.Message_RemoveType,XiaWorld.MessageMgr.Message_SameType,System.String)">
+  MustGetAttribute(int, string, string, Message_ImportanceLevel, Message_RemoveType, Message_SameType, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MessageMgr.MessageAttribute MustGetAttribute(int msgid, string content, string wholeContent, MessageMgr.Message_ImportanceLevel importanceLevel, MessageMgr.Message_RemoveType removeType, MessageMgr.Message_SameType sameType, string icon = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msgid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>content</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>wholeContent</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>importanceLevel</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.Message_ImportanceLevel.html">Message_ImportanceLevel</a></dt>
+    <dd></dd>
+    <dt><code>removeType</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.Message_RemoveType.html">Message_RemoveType</a></dt>
+    <dd></dd>
+    <dt><code>sameType</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.Message_SameType.html">Message_SameType</a></dt>
+    <dd></dd>
+    <dt><code>icon</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageAttribute.html">MessageAttribute</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_MustToAddMessage_" data-uid="XiaWorld.MessageMgr.MustToAddMessage*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_MustToAddMessage_System_Int32_System_Collections_Generic_List_XiaWorld_Thing__System_String_System_Int32_System_Int32_System_Int32_System_String_System_String_System_String_System_String_XiaWorld_MessageMgr_Message_ImportanceLevel_XiaWorld_MessageMgr_Message_RemoveType_XiaWorld_MessageMgr_Message_SameType_System_String_" data-uid="XiaWorld.MessageMgr.MustToAddMessage(System.Int32,System.Collections.Generic.List{XiaWorld.Thing},System.String,System.Int32,System.Int32,System.Int32,System.String,System.String,System.String,System.String,XiaWorld.MessageMgr.Message_ImportanceLevel,XiaWorld.MessageMgr.Message_RemoveType,XiaWorld.MessageMgr.Message_SameType,System.String)">
+  MustToAddMessage(int, List&lt;Thing&gt;, string, int, int, int, string, string, string, string, Message_ImportanceLevel, Message_RemoveType, Message_SameType, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>增加新消息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MustToAddMessage(int msgid, List&lt;Thing&gt; things = null, string param = null, int brannum = -1, int targetkey = 0, int other = 0, string other2 = null, string content = null, string WholeContent = null, string tips = null, MessageMgr.Message_ImportanceLevel importanceLevel = Message_ImportanceLevel.Tip, MessageMgr.Message_RemoveType removeType = Message_RemoveType.Auto, MessageMgr.Message_SameType sameType = Message_SameType.Add, string icon = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msgid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>things</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Thing.html">Thing</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>param</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>brannum</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>targetkey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>content</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>WholeContent</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>tips</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>importanceLevel</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.Message_ImportanceLevel.html">Message_ImportanceLevel</a></dt>
+    <dd></dd>
+    <dt><code>removeType</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.Message_RemoveType.html">Message_RemoveType</a></dt>
+    <dd></dd>
+    <dt><code>sameType</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.Message_SameType.html">Message_SameType</a></dt>
+    <dd></dd>
+    <dt><code>icon</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_RemoveChainEventMessage_" data-uid="XiaWorld.MessageMgr.RemoveChainEventMessage*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_RemoveChainEventMessage_System_Int32_" data-uid="XiaWorld.MessageMgr.RemoveChainEventMessage(System.Int32)">
+  RemoveChainEventMessage(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>移除连锁事件</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveChainEventMessage(int chainEventID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chainEventID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>事件组的ID</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_RemoveMessage_" data-uid="XiaWorld.MessageMgr.RemoveMessage*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_RemoveMessage_System_Int32_System_Collections_Generic_List_XiaWorld_Thing__" data-uid="XiaWorld.MessageMgr.RemoveMessage(System.Int32,System.Collections.Generic.List{XiaWorld.Thing})">
+  RemoveMessage(int, List&lt;Thing&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>移除消息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveMessage(int msgid, List&lt;Thing&gt; things = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msgid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>things</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Thing.html">Thing</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_RemoveMessage_" data-uid="XiaWorld.MessageMgr.RemoveMessage*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_RemoveMessage_XiaWorld_MessageMgr_MessageData_" data-uid="XiaWorld.MessageMgr.RemoveMessage(XiaWorld.MessageMgr.MessageData)">
+  RemoveMessage(MessageData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>移除消息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveMessage(MessageMgr.MessageData messageData)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>messageData</code> <a class="xref" href="XiaWorld.MessageMgr.html">MessageMgr</a>.<a class="xref" href="XiaWorld.MessageMgr.MessageData.html">MessageData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_RemoveMessageByOther_" data-uid="XiaWorld.MessageMgr.RemoveMessageByOther*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_RemoveMessageByOther_System_Int32_System_Int32_" data-uid="XiaWorld.MessageMgr.RemoveMessageByOther(System.Int32,System.Int32)">
+  RemoveMessageByOther(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>移除消息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveMessageByOther(int msgid, int other = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msgid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_RemoveMessageByOther2_" data-uid="XiaWorld.MessageMgr.RemoveMessageByOther2*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_RemoveMessageByOther2_System_Int32_System_String_" data-uid="XiaWorld.MessageMgr.RemoveMessageByOther2(System.Int32,System.String)">
+  RemoveMessageByOther2(int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>移除消息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveMessageByOther2(int msgid, string other2 = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msgid</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>other2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_Save_" data-uid="XiaWorld.MessageMgr.Save*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.MessageMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>存档</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_ShowAll_" data-uid="XiaWorld.MessageMgr.ShowAll*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_ShowAll" data-uid="XiaWorld.MessageMgr.ShowAll">
+  ShowAll()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>初始化显示所有消息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ShowAll()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_MessageMgr_Step_" data-uid="XiaWorld.MessageMgr.Step*"></a>
+
+  <h3 id="XiaWorld_MessageMgr_Step_System_Single_" data-uid="XiaWorld.MessageMgr.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>每帧执行</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

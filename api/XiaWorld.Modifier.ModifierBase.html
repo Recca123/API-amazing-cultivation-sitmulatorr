@@ -1,0 +1,1800 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ModifierBase | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ModifierBase | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.Modifier.ModifierBase">
+
+
+
+  <h1 id="XiaWorld_Modifier_ModifierBase" data-uid="XiaWorld.Modifier.ModifierBase" class="text-break">
+Class ModifierBase  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a>.<a class="xref" href="XiaWorld.Modifier.html">Modifier</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class ModifierBase : SLClassDataAddion&lt;SL_Modifier&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_Modifier.html">SL_Modifier</a>&gt;</div>
+      <div><span class="xref">ModifierBase</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_AbsorbGong_5.html">Modifier_AbsorbGong_5</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_AbsorbGong_6.html">Modifier_AbsorbGong_6</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_Concealment.html">Modifier_Concealment</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_GodMonster.html">Modifier_GodMonster</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_Item_Laxative.html">Modifier_Item_Laxative</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_Jiangling.html">Modifier_Jiangling</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_JieNanHuangu.html">Modifier_JieNanHuangu</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_KillSelfWhenContollerLeave.html">Modifier_KillSelfWhenContollerLeave</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_Link.html">Modifier_Link</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_Normal.html">Modifier_Normal</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_SysNewYear.html">Modifier_SysNewYear</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_Teacher.html">Modifier_Teacher</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_Vistor.html">Modifier_Vistor</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_YaoShouUpgrade.html">Modifier_YaoShouUpgrade</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_ZhenLink.html">Modifier_ZhenLink</a></div>
+      <div><a class="xref" href="XiaWorld.Modifier.Modifier_Zhenwu.html">Modifier_Zhenwu</a></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_AddTimes" data-uid="XiaWorld.Modifier.ModifierBase.AddTimes">
+  AddTimes
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;float&gt; AddTimes</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_ApplyView" data-uid="XiaWorld.Modifier.ModifierBase.ApplyView">
+  ApplyView
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ApplyView</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_BindRoom" data-uid="XiaWorld.Modifier.ModifierBase.BindRoom">
+  BindRoom
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int BindRoom</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Desc" data-uid="XiaWorld.Modifier.ModifierBase.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Desc</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Duration" data-uid="XiaWorld.Modifier.ModifierBase.Duration">
+  Duration
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Duration</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_EnterNpcList" data-uid="XiaWorld.Modifier.ModifierBase.EnterNpcList">
+  EnterNpcList
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; EnterNpcList</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_FIVE_ADDBASE_V" data-uid="XiaWorld.Modifier.ModifierBase.FIVE_ADDBASE_V">
+  FIVE_ADDBASE_V
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int FIVE_ADDBASE_V = 99999</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_FightModifier" data-uid="XiaWorld.Modifier.ModifierBase.FightModifier">
+  FightModifier
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool FightModifier</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_ID" data-uid="XiaWorld.Modifier.ModifierBase.ID">
+  ID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ID</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_LockJobID" data-uid="XiaWorld.Modifier.ModifierBase.LockJobID">
+  LockJobID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int LockJobID</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_LockThingID" data-uid="XiaWorld.Modifier.ModifierBase.LockThingID">
+  LockThingID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int LockThingID</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Name" data-uid="XiaWorld.Modifier.ModifierBase.Name">
+  Name
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Name</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OldHair" data-uid="XiaWorld.Modifier.ModifierBase.OldHair">
+  OldHair
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int OldHair</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Scale" data-uid="XiaWorld.Modifier.ModifierBase.Scale">
+  Scale
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Scale</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_V" data-uid="XiaWorld.Modifier.ModifierBase.V">
+  V
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int V = 1</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Value" data-uid="XiaWorld.Modifier.ModifierBase.Value">
+  Value
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Value</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Version" data-uid="XiaWorld.Modifier.ModifierBase.Version">
+  Version
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Version</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_lisDamages" data-uid="XiaWorld.Modifier.ModifierBase.lisDamages">
+  lisDamages
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; lisDamages</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_lisGetLables" data-uid="XiaWorld.Modifier.ModifierBase.lisGetLables">
+  lisGetLables
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;ModifierBase.LableData&gt; lisGetLables</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a>.<a class="xref" href="XiaWorld.Modifier.ModifierBase.LableData.html">LableData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_lisGiveLables" data-uid="XiaWorld.Modifier.ModifierBase.lisGiveLables">
+  lisGiveLables
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;ModifierBase.LableData&gt; lisGiveLables</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a>.<a class="xref" href="XiaWorld.Modifier.ModifierBase.LableData.html">LableData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_lisModifier" data-uid="XiaWorld.Modifier.ModifierBase.lisModifier">
+  lisModifier
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; lisModifier</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_lisMoods" data-uid="XiaWorld.Modifier.ModifierBase.lisMoods">
+  lisMoods
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; lisMoods</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_IsAdditional_" data-uid="XiaWorld.Modifier.ModifierBase.IsAdditional*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_IsAdditional" data-uid="XiaWorld.Modifier.ModifierBase.IsAdditional">
+  IsAdditional
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsAdditional { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_IsEnter_" data-uid="XiaWorld.Modifier.ModifierBase.IsEnter*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_IsEnter" data-uid="XiaWorld.Modifier.ModifierBase.IsEnter">
+  IsEnter
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsEnter { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_IsVaild_" data-uid="XiaWorld.Modifier.ModifierBase.IsVaild*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_IsVaild" data-uid="XiaWorld.Modifier.ModifierBase.IsVaild">
+  IsVaild
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsVaild { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_Mgr_" data-uid="XiaWorld.Modifier.ModifierBase.Mgr*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Mgr" data-uid="XiaWorld.Modifier.ModifierBase.Mgr">
+  Mgr
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcPropertyMgr Mgr { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.NpcPropertyMgr.html">NpcPropertyMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_ModifierDesc_" data-uid="XiaWorld.Modifier.ModifierBase.ModifierDesc*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_ModifierDesc" data-uid="XiaWorld.Modifier.ModifierBase.ModifierDesc">
+  ModifierDesc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string ModifierDesc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_Stack_" data-uid="XiaWorld.Modifier.ModifierBase.Stack*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Stack" data-uid="XiaWorld.Modifier.ModifierBase.Stack">
+  Stack
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Stack { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_def_" data-uid="XiaWorld.Modifier.ModifierBase.def*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_def" data-uid="XiaWorld.Modifier.ModifierBase.def">
+  def
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModifierDef def { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_helper_" data-uid="XiaWorld.Modifier.ModifierBase.helper*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_helper" data-uid="XiaWorld.Modifier.ModifierBase.helper">
+  helper
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModifierHelper helper { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Modifier.ModifierHelper.html">ModifierHelper</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_AfterLoad_" data-uid="XiaWorld.Modifier.ModifierBase.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_AfterLoad_XiaWorld_NpcPropertyMgr_" data-uid="XiaWorld.Modifier.ModifierBase.AfterLoad(XiaWorld.NpcPropertyMgr)">
+  AfterLoad(NpcPropertyMgr)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterLoad(NpcPropertyMgr mgr)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mgr</code> <a class="xref" href="XiaWorld.NpcPropertyMgr.html">NpcPropertyMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_CheckNeedRemove_" data-uid="XiaWorld.Modifier.ModifierBase.CheckNeedRemove*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_CheckNeedRemove" data-uid="XiaWorld.Modifier.ModifierBase.CheckNeedRemove">
+  CheckNeedRemove()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual bool CheckNeedRemove()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_Enter_" data-uid="XiaWorld.Modifier.ModifierBase.Enter*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Enter_XiaWorld_NpcPropertyMgr_System_Boolean_" data-uid="XiaWorld.Modifier.ModifierBase.Enter(XiaWorld.NpcPropertyMgr,System.Boolean)">
+  Enter(NpcPropertyMgr, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Enter(NpcPropertyMgr mgr, bool makedesc = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mgr</code> <a class="xref" href="XiaWorld.NpcPropertyMgr.html">NpcPropertyMgr</a></dt>
+    <dd></dd>
+    <dt><code>makedesc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_GetCurDuration_" data-uid="XiaWorld.Modifier.ModifierBase.GetCurDuration*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_GetCurDuration" data-uid="XiaWorld.Modifier.ModifierBase.GetCurDuration">
+  GetCurDuration()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector2 GetCurDuration()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector2</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_GetDesc_" data-uid="XiaWorld.Modifier.ModifierBase.GetDesc*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_GetDesc" data-uid="XiaWorld.Modifier.ModifierBase.GetDesc">
+  GetDesc()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetDesc()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_GetDuration_" data-uid="XiaWorld.Modifier.ModifierBase.GetDuration*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_GetDuration" data-uid="XiaWorld.Modifier.ModifierBase.GetDuration">
+  GetDuration()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetDuration()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_GetName_" data-uid="XiaWorld.Modifier.ModifierBase.GetName*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_GetName" data-uid="XiaWorld.Modifier.ModifierBase.GetName">
+  GetName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_GetSaveData_" data-uid="XiaWorld.Modifier.ModifierBase.GetSaveData*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_GetSaveData" data-uid="XiaWorld.Modifier.ModifierBase.GetSaveData">
+  GetSaveData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override SL_Modifier GetSaveData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SaveLoad.SL_Modifier.html">SL_Modifier</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_Init_" data-uid="XiaWorld.Modifier.ModifierBase.Init*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Init_XiaWorld_ModifierDef_" data-uid="XiaWorld.Modifier.ModifierBase.Init(XiaWorld.ModifierDef)">
+  Init(ModifierDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Init(ModifierDef _def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>_def</code> <a class="xref" href="XiaWorld.ModifierDef.html">ModifierDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_Kill_" data-uid="XiaWorld.Modifier.ModifierBase.Kill*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Kill" data-uid="XiaWorld.Modifier.ModifierBase.Kill">
+  Kill()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Kill()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_Leave_" data-uid="XiaWorld.Modifier.ModifierBase.Leave*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Leave_XiaWorld_NpcPropertyMgr_System_Boolean_" data-uid="XiaWorld.Modifier.ModifierBase.Leave(XiaWorld.NpcPropertyMgr,System.Boolean)">
+  Leave(NpcPropertyMgr, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Leave(NpcPropertyMgr fmgr = null, bool effect = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fmgr</code> <a class="xref" href="XiaWorld.NpcPropertyMgr.html">NpcPropertyMgr</a></dt>
+    <dd></dd>
+    <dt><code>effect</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_LoadSaveData_" data-uid="XiaWorld.Modifier.ModifierBase.LoadSaveData*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_LoadSaveData_XiaWorld_SaveLoad_SL_Modifier_" data-uid="XiaWorld.Modifier.ModifierBase.LoadSaveData(XiaWorld.SaveLoad.SL_Modifier)">
+  LoadSaveData(SL_Modifier)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void LoadSaveData(SL_Modifier data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Modifier.html">SL_Modifier</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_OnAfterLoad_" data-uid="XiaWorld.Modifier.ModifierBase.OnAfterLoad*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OnAfterLoad" data-uid="XiaWorld.Modifier.ModifierBase.OnAfterLoad">
+  OnAfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnAfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_OnEnter_" data-uid="XiaWorld.Modifier.ModifierBase.OnEnter*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OnEnter" data-uid="XiaWorld.Modifier.ModifierBase.OnEnter">
+  OnEnter()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnEnter()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_OnInit_" data-uid="XiaWorld.Modifier.ModifierBase.OnInit*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OnInit" data-uid="XiaWorld.Modifier.ModifierBase.OnInit">
+  OnInit()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnInit()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_OnLeave_" data-uid="XiaWorld.Modifier.ModifierBase.OnLeave*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OnLeave" data-uid="XiaWorld.Modifier.ModifierBase.OnLeave">
+  OnLeave()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnLeave()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_OnNpcPickUp_" data-uid="XiaWorld.Modifier.ModifierBase.OnNpcPickUp*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OnNpcPickUp" data-uid="XiaWorld.Modifier.ModifierBase.OnNpcPickUp">
+  OnNpcPickUp()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void OnNpcPickUp()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_OnNpcPutDown_" data-uid="XiaWorld.Modifier.ModifierBase.OnNpcPutDown*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OnNpcPutDown" data-uid="XiaWorld.Modifier.ModifierBase.OnNpcPutDown">
+  OnNpcPutDown()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void OnNpcPutDown()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_OnStackChange_" data-uid="XiaWorld.Modifier.ModifierBase.OnStackChange*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OnStackChange_System_Int32_" data-uid="XiaWorld.Modifier.ModifierBase.OnStackChange(System.Int32)">
+  OnStackChange(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnStackChange(int old)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>old</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_OnStep_" data-uid="XiaWorld.Modifier.ModifierBase.OnStep*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_OnStep_System_Single_" data-uid="XiaWorld.Modifier.ModifierBase.OnStep(System.Single)">
+  OnStep(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnStep(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_Refush_" data-uid="XiaWorld.Modifier.ModifierBase.Refush*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Refush_XiaWorld_NpcPropertyMgr_" data-uid="XiaWorld.Modifier.ModifierBase.Refush(XiaWorld.NpcPropertyMgr)">
+  Refush(NpcPropertyMgr)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Refush(NpcPropertyMgr mgr)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mgr</code> <a class="xref" href="XiaWorld.NpcPropertyMgr.html">NpcPropertyMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_Step_" data-uid="XiaWorld.Modifier.ModifierBase.Step*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_Step_System_Single_" data-uid="XiaWorld.Modifier.ModifierBase.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_UpdateStack_" data-uid="XiaWorld.Modifier.ModifierBase.UpdateStack*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_UpdateStack_System_Int32_" data-uid="XiaWorld.Modifier.ModifierBase.UpdateStack(System.Int32)">
+  UpdateStack(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateStack(int stack)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>stack</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Modifier_ModifierBase_UpdateTime_" data-uid="XiaWorld.Modifier.ModifierBase.UpdateTime*"></a>
+
+  <h3 id="XiaWorld_Modifier_ModifierBase_UpdateTime" data-uid="XiaWorld.Modifier.ModifierBase.UpdateTime">
+  UpdateTime()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateTime()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

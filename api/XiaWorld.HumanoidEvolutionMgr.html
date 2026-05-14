@@ -1,0 +1,2150 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class HumanoidEvolutionMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class HumanoidEvolutionMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.HumanoidEvolutionMgr">
+
+
+
+  <h1 id="XiaWorld_HumanoidEvolutionMgr" data-uid="XiaWorld.HumanoidEvolutionMgr" class="text-break">
+Class HumanoidEvolutionMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class HumanoidEvolutionMgr : IManagerModule_LoopInterval&lt;HumanoidEvolutionMgr&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval.html">IManagerModule_LoopInterval</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval-1.html">IManagerModule_LoopInterval</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>&gt;</div>
+      <div><span class="xref">HumanoidEvolutionMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AGG_EMOTION" data-uid="XiaWorld.HumanoidEvolutionMgr.AGG_EMOTION">
+  AGG_EMOTION
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string AGG_EMOTION = &quot;AEmotion&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AGG_SCENE" data-uid="XiaWorld.HumanoidEvolutionMgr.AGG_SCENE">
+  AGG_SCENE
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string AGG_SCENE = &quot;AScene&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AGG_TARGET" data-uid="XiaWorld.HumanoidEvolutionMgr.AGG_TARGET">
+  AGG_TARGET
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string AGG_TARGET = &quot;ATarget&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_Combines" data-uid="XiaWorld.HumanoidEvolutionMgr.Combines">
+  Combines
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DefLoaderT&lt;HECombineDefs, HECombineDef, string&gt; Combines</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.HECombineDefs.html">HECombineDefs</a>, <a class="xref" href="XiaWorld.HECombineDef.html">HECombineDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_F2A" data-uid="XiaWorld.HumanoidEvolutionMgr.F2A">
+  F2A
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, string&gt; F2A</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_FRAG_EMOTION" data-uid="XiaWorld.HumanoidEvolutionMgr.FRAG_EMOTION">
+  FRAG_EMOTION
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string FRAG_EMOTION = &quot;Emotion&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_FRAG_SCENE" data-uid="XiaWorld.HumanoidEvolutionMgr.FRAG_SCENE">
+  FRAG_SCENE
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string FRAG_SCENE = &quot;Scene&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_FRAG_TARGET" data-uid="XiaWorld.HumanoidEvolutionMgr.FRAG_TARGET">
+  FRAG_TARGET
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string FRAG_TARGET = &quot;Target&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_Features" data-uid="XiaWorld.HumanoidEvolutionMgr.Features">
+  Features
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DefLoaderT&lt;HumanoidEvoFeatureDefs, HumanoidEvoFeatureDef, string&gt; Features</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvoFeatureDefs.html">HumanoidEvoFeatureDefs</a>, <a class="xref" href="XiaWorld.HumanoidEvoFeatureDef.html">HumanoidEvoFeatureDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_Fragments" data-uid="XiaWorld.HumanoidEvolutionMgr.Fragments">
+  Fragments
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DefLoaderT&lt;HEFragmentDefs, HEFragmentDef, string&gt; Fragments</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.HEFragmentDefs.html">HEFragmentDefs</a>, <a class="xref" href="XiaWorld.HEFragmentDef.html">HEFragmentDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_RaceInfos" data-uid="XiaWorld.HumanoidEvolutionMgr.RaceInfos">
+  RaceInfos
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DefLoaderT&lt;HERaceInfoDefs, HERaceInfoDef, string&gt; RaceInfos</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.HERaceInfoDefs.html">HERaceInfoDefs</a>, <a class="xref" href="XiaWorld.HERaceInfoDef.html">HERaceInfoDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_Rules" data-uid="XiaWorld.HumanoidEvolutionMgr.Rules">
+  Rules
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DefLoaderT&lt;HumanoidEvoRuleDefs, HumanoidEvoRuleDef, string&gt; Rules</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvoRuleDefs.html">HumanoidEvoRuleDefs</a>, <a class="xref" href="XiaWorld.HumanoidEvoRuleDef.html">HumanoidEvoRuleDef</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_LoopInterval_" data-uid="XiaWorld.HumanoidEvolutionMgr.LoopInterval*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_LoopInterval" data-uid="XiaWorld.HumanoidEvolutionMgr.LoopInterval">
+  LoopInterval
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override float LoopInterval { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_AddCatchThinkAnimal_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddCatchThinkAnimal*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AddCatchThinkAnimal_XiaWorld_HumanoidEvolutionMgr_CatchAnimalInfo_System_Int32_XiaWorld_Map_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddCatchThinkAnimal(XiaWorld.HumanoidEvolutionMgr.CatchAnimalInfo,System.Int32,XiaWorld.Map)">
+  AddCatchThinkAnimal(CatchAnimalInfo, int, Map)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc AddCatchThinkAnimal(HumanoidEvolutionMgr.CatchAnimalInfo catchAnimal, int key, Map map)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>catchAnimal</code> <a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.CatchAnimalInfo.html">CatchAnimalInfo</a></dt>
+    <dd></dd>
+    <dt><code>key</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>map</code> <a class="xref" href="XiaWorld.Map.html">Map</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_AddFinal_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddFinal*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AddFinal_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddFinal(XiaWorld.Npc)">
+  AddFinal(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddFinal(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_AddSecretAnimal_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddSecretAnimal*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AddSecretAnimal" data-uid="XiaWorld.HumanoidEvolutionMgr.AddSecretAnimal">
+  AddSecretAnimal()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddSecretAnimal()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_AddThink_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddThink*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AddThink_XiaWorld_Npc_System_String_System_Boolean_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddThink(XiaWorld.Npc,System.String,System.Boolean)">
+  AddThink(Npc, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HumanoidEvolutionMgr.ThinkFrag AddThink(Npc npc, string frag, bool conflict)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>frag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>conflict</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFrag.html">ThinkFrag</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_AddThink_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddThink*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AddThink_XiaWorld_Npc_XiaWorld_ThinkData_System_Boolean_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddThink(XiaWorld.Npc,XiaWorld.ThinkData,System.Boolean)">
+  AddThink(Npc, ThinkData, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddThink(Npc npc, ThinkData thinkData, bool conflict)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>thinkData</code> <a class="xref" href="XiaWorld.ThinkData.html">ThinkData</a></dt>
+    <dd></dd>
+    <dt><code>conflict</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_AddThinkableAnimal_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddThinkableAnimal*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AddThinkableAnimal_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.AddThinkableAnimal(XiaWorld.Npc)">
+  AddThinkableAnimal(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddThinkableAnimal(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_AfterLoad_" data-uid="XiaWorld.HumanoidEvolutionMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_AfterLoad_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.HumanoidEvolutionMgr.AfterLoad(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_CanStudy_" data-uid="XiaWorld.HumanoidEvolutionMgr.CanStudy*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_CanStudy_XiaWorld_Npc_XiaWorld_Thing_" data-uid="XiaWorld.HumanoidEvolutionMgr.CanStudy(XiaWorld.Npc,XiaWorld.Thing)">
+  CanStudy(Npc, Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanStudy(Npc from, Thing toStudy)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>from</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>toStudy</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_CheckSetting_" data-uid="XiaWorld.HumanoidEvolutionMgr.CheckSetting*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_CheckSetting" data-uid="XiaWorld.HumanoidEvolutionMgr.CheckSetting">
+  CheckSetting()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void CheckSetting()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_ClearAllThink_" data-uid="XiaWorld.HumanoidEvolutionMgr.ClearAllThink*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_ClearAllThink_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.ClearAllThink(XiaWorld.Npc)">
+  ClearAllThink(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearAllThink(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_CreateSingleFragThink_" data-uid="XiaWorld.HumanoidEvolutionMgr.CreateSingleFragThink*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_CreateSingleFragThink_System_String_" data-uid="XiaWorld.HumanoidEvolutionMgr.CreateSingleFragThink(System.String)">
+  CreateSingleFragThink(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HumanoidEvolutionMgr.ThinkFrag CreateSingleFragThink(string frag)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>frag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFrag.html">ThinkFrag</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_CreateSingleFragThink_" data-uid="XiaWorld.HumanoidEvolutionMgr.CreateSingleFragThink*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_CreateSingleFragThink_System_String_XiaWorld_ThinkFragInfo_" data-uid="XiaWorld.HumanoidEvolutionMgr.CreateSingleFragThink(System.String,XiaWorld.ThinkFragInfo)">
+  CreateSingleFragThink(string, ThinkFragInfo)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HumanoidEvolutionMgr.ThinkFrag CreateSingleFragThink(string race, ThinkFragInfo frag)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>frag</code> <a class="xref" href="XiaWorld.ThinkFragInfo.html">ThinkFragInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFrag.html">ThinkFrag</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_CreateThink_" data-uid="XiaWorld.HumanoidEvolutionMgr.CreateThink*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_CreateThink_System_String_System_Collections_Generic_Dictionary_System_String_XiaWorld_ThinkFragInfo__" data-uid="XiaWorld.HumanoidEvolutionMgr.CreateThink(System.String,System.Collections.Generic.Dictionary{System.String,XiaWorld.ThinkFragInfo})">
+  CreateThink(string, Dictionary&lt;string, ThinkFragInfo&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HumanoidEvolutionMgr.ThinkFrag CreateThink(string race, Dictionary&lt;string, ThinkFragInfo&gt; fragRs = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>fragRs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="XiaWorld.ThinkFragInfo.html">ThinkFragInfo</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFrag.html">ThinkFrag</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_CreateThinkAnimal_" data-uid="XiaWorld.HumanoidEvolutionMgr.CreateThinkAnimal*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_CreateThinkAnimal_XiaWorld_HumanoidEvolutionMgr_CatchAnimalInfo_" data-uid="XiaWorld.HumanoidEvolutionMgr.CreateThinkAnimal(XiaWorld.HumanoidEvolutionMgr.CatchAnimalInfo)">
+  CreateThinkAnimal(CatchAnimalInfo)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc CreateThinkAnimal(HumanoidEvolutionMgr.CatchAnimalInfo catchAnimal)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>catchAnimal</code> <a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.CatchAnimalInfo.html">CatchAnimalInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_DebugAgg_" data-uid="XiaWorld.HumanoidEvolutionMgr.DebugAgg*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_DebugAgg_System_String_" data-uid="XiaWorld.HumanoidEvolutionMgr.DebugAgg(System.String)">
+  DebugAgg(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DebugAgg(string race)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>race</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_DebugCreateAnimal_" data-uid="XiaWorld.HumanoidEvolutionMgr.DebugCreateAnimal*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_DebugCreateAnimal_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.DebugCreateAnimal(XiaWorld.Npc)">
+  DebugCreateAnimal(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DebugCreateAnimal(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_Destroy_" data-uid="XiaWorld.HumanoidEvolutionMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_Destroy" data-uid="XiaWorld.HumanoidEvolutionMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_DoState_" data-uid="XiaWorld.HumanoidEvolutionMgr.DoState*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_DoState_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.HumanoidEvolutionMgr.DoState(XiaWorld.Npc,System.Int32)">
+  DoState(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DoState(Npc npc, int n)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>n</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_FindFeature_" data-uid="XiaWorld.HumanoidEvolutionMgr.FindFeature*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_FindFeature_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkFinal__" data-uid="XiaWorld.HumanoidEvolutionMgr.FindFeature(System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkFinal})">
+  FindFeature(List&lt;ThinkFinal&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;HumanoidEvoFeatureDef&gt; FindFeature(List&lt;HumanoidEvolutionMgr.ThinkFinal&gt; thinkFinals)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thinkFinals</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFinal.html">ThinkFinal</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvoFeatureDef.html">HumanoidEvoFeatureDef</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_Frag2FinalNode_" data-uid="XiaWorld.HumanoidEvolutionMgr.Frag2FinalNode*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_Frag2FinalNode_System_String_System_String_System_String_" data-uid="XiaWorld.HumanoidEvolutionMgr.Frag2FinalNode(System.String,System.String,System.String)">
+  Frag2FinalNode(string, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HumanoidEvolutionMgr.ThinkFinal Frag2FinalNode(string emotion, string target, string scene)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>emotion</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>target</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>scene</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFinal.html">ThinkFinal</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetAggListDesc_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetAggListDesc*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetAggListDesc_XiaWorld_Npc_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkAggregate__System_String_System_Collections_Generic_HashSet_System_String__" data-uid="XiaWorld.HumanoidEvolutionMgr.GetAggListDesc(XiaWorld.Npc,System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkAggregate},System.String,System.Collections.Generic.HashSet{System.String})">
+  GetAggListDesc(Npc, List&lt;ThinkAggregate&gt;, string, HashSet&lt;string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetAggListDesc(Npc npc, List&lt;HumanoidEvolutionMgr.ThinkAggregate&gt; aggregates, string title, HashSet&lt;string&gt; noeffect = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>aggregates</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkAggregate.html">ThinkAggregate</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>title</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>noeffect</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1">HashSet</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetAggThinkInfo_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetAggThinkInfo*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetAggThinkInfo_XiaWorld_Npc_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkAggregate__" data-uid="XiaWorld.HumanoidEvolutionMgr.GetAggThinkInfo(XiaWorld.Npc,System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkAggregate})">
+  GetAggThinkInfo(Npc, List&lt;ThinkAggregate&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetAggThinkInfo(Npc npc, List&lt;HumanoidEvolutionMgr.ThinkAggregate&gt; aggregates)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>aggregates</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkAggregate.html">ThinkAggregate</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetAggregate_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetAggregate*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetAggregate_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkFrag__System_String_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetAggregate(System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkFrag},System.String)">
+  GetAggregate(List&lt;ThinkFrag&gt;, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HumanoidEvolutionMgr.ThinkAggregate GetAggregate(List&lt;HumanoidEvolutionMgr.ThinkFrag&gt; thinkFrags, string CombineName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thinkFrags</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFrag.html">ThinkFrag</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>CombineName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkAggregate.html">ThinkAggregate</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetAggregate_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetAggregate*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetAggregate_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkFrag__XiaWorld_HERaceInfoDef_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetAggregate(System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkFrag},XiaWorld.HERaceInfoDef)">
+  GetAggregate(List&lt;ThinkFrag&gt;, HERaceInfoDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;HumanoidEvolutionMgr.ThinkAggregate&gt; GetAggregate(List&lt;HumanoidEvolutionMgr.ThinkFrag&gt; thinkFrags, HERaceInfoDef raceinfo)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thinkFrags</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFrag.html">ThinkFrag</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>raceinfo</code> <a class="xref" href="XiaWorld.HERaceInfoDef.html">HERaceInfoDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkAggregate.html">ThinkAggregate</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetColor_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetColor*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetColor_XiaWorld_HumanoidEvoRuleDef_System_String_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetColor(XiaWorld.HumanoidEvoRuleDef,System.String)">
+  GetColor(HumanoidEvoRuleDef, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetColor(HumanoidEvoRuleDef r, string frag)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>r</code> <a class="xref" href="XiaWorld.HumanoidEvoRuleDef.html">HumanoidEvoRuleDef</a></dt>
+    <dd></dd>
+    <dt><code>frag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetFinalNodeThinkInfo_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetFinalNodeThinkInfo*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetFinalNodeThinkInfo_System_String_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkFinal__System_Boolean_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetFinalNodeThinkInfo(System.String,System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkFinal},System.Boolean)">
+  GetFinalNodeThinkInfo(string, List&lt;ThinkFinal&gt;, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetFinalNodeThinkInfo(string npcRaceDefName, List&lt;HumanoidEvolutionMgr.ThinkFinal&gt; finals, bool showTimeStamp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npcRaceDefName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>finals</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFinal.html">ThinkFinal</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>showTimeStamp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetFinalNodeThinkInfo_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetFinalNodeThinkInfo*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetFinalNodeThinkInfo_System_String_System_String_XiaWorld_HumanoidEvolutionMgr_ThinkFinal_XiaWorld_HumanoidEvoRuleDef_System_Boolean_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetFinalNodeThinkInfo(System.String,System.String,XiaWorld.HumanoidEvolutionMgr.ThinkFinal,XiaWorld.HumanoidEvoRuleDef,System.Boolean)">
+  GetFinalNodeThinkInfo(string, string, ThinkFinal, HumanoidEvoRuleDef, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetFinalNodeThinkInfo(string npcRaceDefName, string format, HumanoidEvolutionMgr.ThinkFinal fr, HumanoidEvoRuleDef r = null, bool hasColor = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npcRaceDefName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>format</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>fr</code> <a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFinal.html">ThinkFinal</a></dt>
+    <dd></dd>
+    <dt><code>r</code> <a class="xref" href="XiaWorld.HumanoidEvoRuleDef.html">HumanoidEvoRuleDef</a></dt>
+    <dd></dd>
+    <dt><code>hasColor</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetFragDesc_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetFragDesc*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetFragDesc_XiaWorld_Npc_System_String_System_Boolean_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetFragDesc(XiaWorld.Npc,System.String,System.Boolean)">
+  GetFragDesc(Npc, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetFragDesc(Npc npc, string frag, bool nocolor = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>frag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>nocolor</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetPerferEnviroment_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetPerferEnviroment*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetPerferEnviroment_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetPerferEnviroment(XiaWorld.Npc)">
+  GetPerferEnviroment(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>livelike: bit0 plantlike:bit1 light:bit2</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetPerferEnviroment(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetPerferLevel_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetPerferLevel*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetPerferLevel_System_Int32_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetPerferLevel(System.Int32)">
+  GetPerferLevel(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetPerferLevel(int envior)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>envior</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetPerferLevel_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetPerferLevel*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetPerferLevel_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetPerferLevel(XiaWorld.Npc)">
+  GetPerferLevel(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>0,1,2,3</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetPerferLevel(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetThingEnvirLight_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetThingEnvirLight*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetThingEnvirLight_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetThingEnvirLight(XiaWorld.Npc)">
+  GetThingEnvirLight(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emHEEnvirLight GetThingEnvirLight(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emHEEnvirLight.html">g_emHEEnvirLight</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetThinkFinal_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetThinkFinal*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetThinkFinal_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkAggregate__XiaWorld_HERaceInfoDef_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetThinkFinal(System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkAggregate},XiaWorld.HERaceInfoDef)">
+  GetThinkFinal(List&lt;ThinkAggregate&gt;, HERaceInfoDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public HumanoidEvolutionMgr.ThinkFinal GetThinkFinal(List&lt;HumanoidEvolutionMgr.ThinkAggregate&gt; aggregates, HERaceInfoDef raceinfo)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>aggregates</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkAggregate.html">ThinkAggregate</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>raceinfo</code> <a class="xref" href="XiaWorld.HERaceInfoDef.html">HERaceInfoDef</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFinal.html">ThinkFinal</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetThinkTalk_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetThinkTalk*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetThinkTalk_XiaWorld_Npc_XiaWorld_HumanoidEvolutionMgr_ThinkFrag_System_Boolean__" data-uid="XiaWorld.HumanoidEvolutionMgr.GetThinkTalk(XiaWorld.Npc,XiaWorld.HumanoidEvolutionMgr.ThinkFrag,System.Boolean@)">
+  GetThinkTalk(Npc, ThinkFrag, ref bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetThinkTalk(Npc npc, HumanoidEvolutionMgr.ThinkFrag newThink, ref bool naive)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>newThink</code> <a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFrag.html">ThinkFrag</a></dt>
+    <dd></dd>
+    <dt><code>naive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_GetToHumanState_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetToHumanState*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_GetToHumanState_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.GetToHumanState(XiaWorld.Npc)">
+  GetToHumanState(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetToHumanState(Npc from)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>from</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_Init_" data-uid="XiaWorld.HumanoidEvolutionMgr.Init*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_Init" data-uid="XiaWorld.HumanoidEvolutionMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_IsNaive_" data-uid="XiaWorld.HumanoidEvolutionMgr.IsNaive*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_IsNaive_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.IsNaive(XiaWorld.Npc)">
+  IsNaive(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsNaive(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_LoadSetting_" data-uid="XiaWorld.HumanoidEvolutionMgr.LoadSetting*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_LoadSetting" data-uid="XiaWorld.HumanoidEvolutionMgr.LoadSetting">
+  LoadSetting()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void LoadSetting()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_MakeYsAnimalFrom_" data-uid="XiaWorld.HumanoidEvolutionMgr.MakeYsAnimalFrom*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_MakeYsAnimalFrom_XiaWorld_Npc_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkFinal__System_String_System_Boolean_GMathUtl_RandomType_" data-uid="XiaWorld.HumanoidEvolutionMgr.MakeYsAnimalFrom(XiaWorld.Npc,System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkFinal},System.String,System.Boolean,GMathUtl.RandomType)">
+  MakeYsAnimalFrom(Npc, List&lt;ThinkFinal&gt;, string, bool, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>对外状态</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MakeYsAnimalFrom(Npc npc, List&lt;HumanoidEvolutionMgr.ThinkFinal&gt; thinkFinals, string fnodeThinkInfo, bool showTimeStamp, GMathUtl.RandomType rtype = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>thinkFinals</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFinal.html">ThinkFinal</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>fnodeThinkInfo</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>showTimeStamp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>rtype</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_MakeYsAnimalFrom_" data-uid="XiaWorld.HumanoidEvolutionMgr.MakeYsAnimalFrom*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_MakeYsAnimalFrom_XiaWorld_Npc_System_Int32_GMathUtl_RandomType_" data-uid="XiaWorld.HumanoidEvolutionMgr.MakeYsAnimalFrom(XiaWorld.Npc,System.Int32,GMathUtl.RandomType)">
+  MakeYsAnimalFrom(Npc, int, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MakeYsAnimalFrom(Npc npc, int thinkfinalCount, GMathUtl.RandomType rtype = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>thinkfinalCount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>rtype</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_ModifyNpcPropertyByThinkFinals_" data-uid="XiaWorld.HumanoidEvolutionMgr.ModifyNpcPropertyByThinkFinals*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_ModifyNpcPropertyByThinkFinals_XiaWorld_Npc_System_Collections_Generic_List_XiaWorld_HumanoidEvolutionMgr_ThinkFinal__System_Boolean_" data-uid="XiaWorld.HumanoidEvolutionMgr.ModifyNpcPropertyByThinkFinals(XiaWorld.Npc,System.Collections.Generic.List{XiaWorld.HumanoidEvolutionMgr.ThinkFinal},System.Boolean)">
+  ModifyNpcPropertyByThinkFinals(Npc, List&lt;ThinkFinal&gt;, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ModifyNpcPropertyByThinkFinals(Npc npc, List&lt;HumanoidEvolutionMgr.ThinkFinal&gt; thinkFinals, bool toremove)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>thinkFinals</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.html">HumanoidEvolutionMgr</a>.<a class="xref" href="XiaWorld.HumanoidEvolutionMgr.ThinkFinal.html">ThinkFinal</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>toremove</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_OnStep_" data-uid="XiaWorld.HumanoidEvolutionMgr.OnStep*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_OnStep_System_Single_" data-uid="XiaWorld.HumanoidEvolutionMgr.OnStep(System.Single)">
+  OnStep(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnStep(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_RandomRaceFrag_" data-uid="XiaWorld.HumanoidEvolutionMgr.RandomRaceFrag*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_RandomRaceFrag_System_String_XiaWorld_HERaceInfoDef_XiaWorld_ThinkFragInfo_GMathUtl_RandomType_" data-uid="XiaWorld.HumanoidEvolutionMgr.RandomRaceFrag(System.String,XiaWorld.HERaceInfoDef,XiaWorld.ThinkFragInfo,GMathUtl.RandomType)">
+  RandomRaceFrag(string, HERaceInfoDef, ThinkFragInfo, RandomType)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string RandomRaceFrag(string fragtype, HERaceInfoDef raceinfo, ThinkFragInfo fragR, GMathUtl.RandomType rtype = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fragtype</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>raceinfo</code> <a class="xref" href="XiaWorld.HERaceInfoDef.html">HERaceInfoDef</a></dt>
+    <dd></dd>
+    <dt><code>fragR</code> <a class="xref" href="XiaWorld.ThinkFragInfo.html">ThinkFragInfo</a></dt>
+    <dd></dd>
+    <dt><code>rtype</code> <span class="xref">RandomType</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_RemoveNpc_" data-uid="XiaWorld.HumanoidEvolutionMgr.RemoveNpc*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_RemoveNpc_XiaWorld_Npc_" data-uid="XiaWorld.HumanoidEvolutionMgr.RemoveNpc(XiaWorld.Npc)">
+  RemoveNpc(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveNpc(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_HumanoidEvolutionMgr_ToHuman_" data-uid="XiaWorld.HumanoidEvolutionMgr.ToHuman*"></a>
+
+  <h3 id="XiaWorld_HumanoidEvolutionMgr_ToHuman_XiaWorld_Npc_System_String_System_String_" data-uid="XiaWorld.HumanoidEvolutionMgr.ToHuman(XiaWorld.Npc,System.String,System.String)">
+  ToHuman(Npc, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ToHuman(Npc from, string pname, string sname)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>from</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>pname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

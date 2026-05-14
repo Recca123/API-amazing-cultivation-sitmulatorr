@@ -1,0 +1,1423 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ToilBase | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ToilBase | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.ToilBase">
+
+
+
+  <h1 id="XiaWorld_ToilBase" data-uid="XiaWorld.ToilBase" class="text-break">
+Class ToilBase  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class ToilBase : SLClassDataAddion&lt;SL_Toil&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_Toil.html">SL_Toil</a>&gt;</div>
+      <div><span class="xref">ToilBase</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.ToilAbsorbGong.html">ToilAbsorbGong</a></div>
+      <div><a class="xref" href="XiaWorld.ToilAbsorbLing.html">ToilAbsorbLing</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBasePractice.html">ToilBasePractice</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBodyAttack.html">ToilBodyAttack</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBodyAttackFabao.html">ToilBodyAttackFabao</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBodyBack.html">ToilBodyBack</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBodyDefense.html">ToilBodyDefense</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBodyPractice.html">ToilBodyPractice</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBodyPracticeTuna.html">ToilBodyPracticeTuna</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBrokenNeck.html">ToilBrokenNeck</a></div>
+      <div><a class="xref" href="XiaWorld.ToilBuild.html">ToilBuild</a></div>
+      <div><a class="xref" href="XiaWorld.ToilCangJingGe.html">ToilCangJingGe</a></div>
+      <div><a class="xref" href="XiaWorld.ToilCore2Node.html">ToilCore2Node</a></div>
+      <div><a class="xref" href="XiaWorld.ToilCutoff.html">ToilCutoff</a></div>
+      <div><a class="xref" href="XiaWorld.ToilDismantle.html">ToilDismantle</a></div>
+      <div><a class="xref" href="XiaWorld.ToilDo.html">ToilDo</a></div>
+      <div><a class="xref" href="XiaWorld.ToilDoJob.html">ToilDoJob</a></div>
+      <div><a class="xref" href="XiaWorld.ToilDoNothing.html">ToilDoNothing</a></div>
+      <div><a class="xref" href="XiaWorld.ToilEatItem.html">ToilEatItem</a></div>
+      <div><a class="xref" href="XiaWorld.ToilEquipItem.html">ToilEquipItem</a></div>
+      <div><a class="xref" href="XiaWorld.ToilFaceIdle.html">ToilFaceIdle</a></div>
+      <div><a class="xref" href="XiaWorld.ToilFeed.html">ToilFeed</a></div>
+      <div><a class="xref" href="XiaWorld.ToilFight.html">ToilFight</a></div>
+      <div><a class="xref" href="XiaWorld.ToilFixBuilding.html">ToilFixBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.ToilGetFun.html">ToilGetFun</a></div>
+      <div><a class="xref" href="XiaWorld.ToilGoFishing.html">ToilGoFishing</a></div>
+      <div><a class="xref" href="XiaWorld.ToilGodPractice.html">ToilGodPractice</a></div>
+      <div><a class="xref" href="XiaWorld.ToilGodPractice_Renunciation.html">ToilGodPractice_Renunciation</a></div>
+      <div><a class="xref" href="XiaWorld.ToilGoto.html">ToilGoto</a></div>
+      <div><a class="xref" href="XiaWorld.ToilGotoOutspread.html">ToilGotoOutspread</a></div>
+      <div><a class="xref" href="XiaWorld.ToilHarvest.html">ToilHarvest</a></div>
+      <div><a class="xref" href="XiaWorld.ToilHarvestFishing.html">ToilHarvestFishing</a></div>
+      <div><a class="xref" href="XiaWorld.ToilIdle.html">ToilIdle</a></div>
+      <div><a class="xref" href="XiaWorld.ToilItemShelfPick.html">ToilItemShelfPick</a></div>
+      <div><a class="xref" href="XiaWorld.ToilJGTunShi.html">ToilJGTunShi</a></div>
+      <div><a class="xref" href="XiaWorld.ToilJump2Building.html">ToilJump2Building</a></div>
+      <div><a class="xref" href="XiaWorld.ToilJump2BuildingBak.html">ToilJump2BuildingBak</a></div>
+      <div><a class="xref" href="XiaWorld.ToilLockThing.html">ToilLockThing</a></div>
+      <div><a class="xref" href="XiaWorld.ToilLockWorkSpace.html">ToilLockWorkSpace</a></div>
+      <div><a class="xref" href="XiaWorld.ToilMagicNormal.html">ToilMagicNormal</a></div>
+      <div><a class="xref" href="XiaWorld.ToilMakeItem.html">ToilMakeItem</a></div>
+      <div><a class="xref" href="XiaWorld.ToilMine.html">ToilMine</a></div>
+      <div><a class="xref" href="XiaWorld.ToilMoveItemToBag.html">ToilMoveItemToBag</a></div>
+      <div><a class="xref" href="XiaWorld.ToilMoveTo.html">ToilMoveTo</a></div>
+      <div><a class="xref" href="XiaWorld.ToilPickUp.html">ToilPickUp</a></div>
+      <div><a class="xref" href="XiaWorld.ToilPickUpNpc.html">ToilPickUpNpc</a></div>
+      <div><a class="xref" href="XiaWorld.ToilPlant.html">ToilPlant</a></div>
+      <div><a class="xref" href="XiaWorld.ToilPractice.html">ToilPractice</a></div>
+      <div><a class="xref" href="XiaWorld.ToilPracticeSkill.html">ToilPracticeSkill</a></div>
+      <div><a class="xref" href="XiaWorld.ToilPutDown.html">ToilPutDown</a></div>
+      <div><a class="xref" href="XiaWorld.ToilRefining.html">ToilRefining</a></div>
+      <div><a class="xref" href="XiaWorld.ToilRemoveFloor.html">ToilRemoveFloor</a></div>
+      <div><a class="xref" href="XiaWorld.ToilRest.html">ToilRest</a></div>
+      <div><a class="xref" href="XiaWorld.ToilSeach.html">ToilSeach</a></div>
+      <div><a class="xref" href="XiaWorld.ToilSetupBuilding.html">ToilSetupBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.ToilSkillAction.html">ToilSkillAction</a></div>
+      <div><a class="xref" href="XiaWorld.ToilSkillCast.html">ToilSkillCast</a></div>
+      <div><a class="xref" href="XiaWorld.ToilSkillSing.html">ToilSkillSing</a></div>
+      <div><a class="xref" href="XiaWorld.ToilSlaughter.html">ToilSlaughter</a></div>
+      <div><a class="xref" href="XiaWorld.ToilTakeRest.html">ToilTakeRest</a></div>
+      <div><a class="xref" href="XiaWorld.ToilThunder.html">ToilThunder</a></div>
+      <div><a class="xref" href="XiaWorld.ToilTrackShensun.html">ToilTrackShensun</a></div>
+      <div><a class="xref" href="XiaWorld.ToilTreat.html">ToilTreat</a></div>
+      <div><a class="xref" href="XiaWorld.ToilZhenMove.html">ToilZhenMove</a></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_ToilBase__ctor_" data-uid="XiaWorld.ToilBase.#ctor*"></a>
+
+  <h3 id="XiaWorld_ToilBase__ctor" data-uid="XiaWorld.ToilBase.#ctor">
+  ToilBase()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToilBase()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_ToilBase_ContinuedJobIfInterrupt" data-uid="XiaWorld.ToilBase.ContinuedJobIfInterrupt">
+  ContinuedJobIfInterrupt
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ContinuedJobIfInterrupt</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ToilBase_FinishEvent" data-uid="XiaWorld.ToilBase.FinishEvent">
+  FinishEvent
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Action&lt;ToilBase, g_emJobToilState&gt; FinishEvent</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-2">Action</a>&lt;<a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a>, <a class="xref" href="XiaWorld.g_emJobToilState.html">g_emJobToilState</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ToilBase_TempLoadData" data-uid="XiaWorld.ToilBase.TempLoadData">
+  TempLoadData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected SL_Toil TempLoadData</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SaveLoad.SL_Toil.html">SL_Toil</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ToilBase_m_bDid" data-uid="XiaWorld.ToilBase.m_bDid">
+  m_bDid
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected bool m_bDid</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_ToilBase_state" data-uid="XiaWorld.ToilBase.state">
+  state
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected KStateQ state</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">KStateQ</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_ToilBase_AlwaysSave_" data-uid="XiaWorld.ToilBase.AlwaysSave*"></a>
+
+  <h3 id="XiaWorld_ToilBase_AlwaysSave" data-uid="XiaWorld.ToilBase.AlwaysSave">
+  AlwaysSave
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>总是被存档 用于那些有外部事件要触发的toil</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual bool AlwaysSave { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_Flag_" data-uid="XiaWorld.ToilBase.Flag*"></a>
+
+  <h3 id="XiaWorld_ToilBase_Flag" data-uid="XiaWorld.ToilBase.Flag">
+  Flag
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Flag { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_Flag2_" data-uid="XiaWorld.ToilBase.Flag2*"></a>
+
+  <h3 id="XiaWorld_ToilBase_Flag2" data-uid="XiaWorld.ToilBase.Flag2">
+  Flag2
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Flag2 { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_IsFinished_" data-uid="XiaWorld.ToilBase.IsFinished*"></a>
+
+  <h3 id="XiaWorld_ToilBase_IsFinished" data-uid="XiaWorld.ToilBase.IsFinished">
+  IsFinished
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsFinished { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_Job_" data-uid="XiaWorld.ToilBase.Job*"></a>
+
+  <h3 id="XiaWorld_ToilBase_Job" data-uid="XiaWorld.ToilBase.Job">
+  Job
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JobBase Job { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_NoToilAni_" data-uid="XiaWorld.ToilBase.NoToilAni*"></a>
+
+  <h3 id="XiaWorld_ToilBase_NoToilAni" data-uid="XiaWorld.ToilBase.NoToilAni">
+  NoToilAni
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual bool NoToilAni { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_NpcStoryP_" data-uid="XiaWorld.ToilBase.NpcStoryP*"></a>
+
+  <h3 id="XiaWorld_ToilBase_NpcStoryP" data-uid="XiaWorld.ToilBase.NpcStoryP">
+  NpcStoryP
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float NpcStoryP { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_Progress_" data-uid="XiaWorld.ToilBase.Progress*"></a>
+
+  <h3 id="XiaWorld_ToilBase_Progress" data-uid="XiaWorld.ToilBase.Progress">
+  Progress
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Progress { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_State_" data-uid="XiaWorld.ToilBase.State*"></a>
+
+  <h3 id="XiaWorld_ToilBase_State" data-uid="XiaWorld.ToilBase.State">
+  State
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emJobToilState State { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emJobToilState.html">g_emJobToilState</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_ToilAnimation_" data-uid="XiaWorld.ToilBase.ToilAnimation*"></a>
+
+  <h3 id="XiaWorld_ToilBase_ToilAnimation" data-uid="XiaWorld.ToilBase.ToilAnimation">
+  ToilAnimation
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual string ToilAnimation { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_npc_" data-uid="XiaWorld.ToilBase.npc*"></a>
+
+  <h3 id="XiaWorld_ToilBase_npc" data-uid="XiaWorld.ToilBase.npc">
+  npc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc npc { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_ToilBase_AfterLoad_" data-uid="XiaWorld.ToilBase.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_ToilBase_AfterLoad" data-uid="XiaWorld.ToilBase.AfterLoad">
+  AfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_FinishToil_" data-uid="XiaWorld.ToilBase.FinishToil*"></a>
+
+  <h3 id="XiaWorld_ToilBase_FinishToil_System_Boolean_" data-uid="XiaWorld.ToilBase.FinishToil(System.Boolean)">
+  FinishToil(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FinishToil(bool did = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>did</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_ForceSetRuning_" data-uid="XiaWorld.ToilBase.ForceSetRuning*"></a>
+
+  <h3 id="XiaWorld_ToilBase_ForceSetRuning" data-uid="XiaWorld.ToilBase.ForceSetRuning">
+  ForceSetRuning()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ForceSetRuning()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_GetActor_" data-uid="XiaWorld.ToilBase.GetActor*"></a>
+
+  <h3 id="XiaWorld_ToilBase_GetActor" data-uid="XiaWorld.ToilBase.GetActor">
+  GetActor()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc GetActor()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_GetDesc_" data-uid="XiaWorld.ToilBase.GetDesc*"></a>
+
+  <h3 id="XiaWorld_ToilBase_GetDesc" data-uid="XiaWorld.ToilBase.GetDesc">
+  GetDesc()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual string GetDesc()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_GetSaveData_" data-uid="XiaWorld.ToilBase.GetSaveData*"></a>
+
+  <h3 id="XiaWorld_ToilBase_GetSaveData" data-uid="XiaWorld.ToilBase.GetSaveData">
+  GetSaveData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override SL_Toil GetSaveData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SaveLoad.SL_Toil.html">SL_Toil</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_GetToilKey_" data-uid="XiaWorld.ToilBase.GetToilKey*"></a>
+
+  <h3 id="XiaWorld_ToilBase_GetToilKey" data-uid="XiaWorld.ToilBase.GetToilKey">
+  GetToilKey()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual string GetToilKey()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_InterruptToil_" data-uid="XiaWorld.ToilBase.InterruptToil*"></a>
+
+  <h3 id="XiaWorld_ToilBase_InterruptToil" data-uid="XiaWorld.ToilBase.InterruptToil">
+  InterruptToil()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InterruptToil()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_LoadSaveData_" data-uid="XiaWorld.ToilBase.LoadSaveData*"></a>
+
+  <h3 id="XiaWorld_ToilBase_LoadSaveData_XiaWorld_SaveLoad_SL_Toil_" data-uid="XiaWorld.ToilBase.LoadSaveData(XiaWorld.SaveLoad.SL_Toil)">
+  LoadSaveData(SL_Toil)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void LoadSaveData(SL_Toil data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Toil.html">SL_Toil</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnAdd2Job_" data-uid="XiaWorld.ToilBase.OnAdd2Job*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnAdd2Job" data-uid="XiaWorld.ToilBase.OnAdd2Job">
+  OnAdd2Job()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void OnAdd2Job()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnAfterLoad_" data-uid="XiaWorld.ToilBase.OnAfterLoad*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnAfterLoad_XiaWorld_SaveLoad_SL_Toil_" data-uid="XiaWorld.ToilBase.OnAfterLoad(XiaWorld.SaveLoad.SL_Toil)">
+  OnAfterLoad(SL_Toil)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnAfterLoad(SL_Toil data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Toil.html">SL_Toil</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnCheckCondition_" data-uid="XiaWorld.ToilBase.OnCheckCondition*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnCheckCondition" data-uid="XiaWorld.ToilBase.OnCheckCondition">
+  OnCheckCondition()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual bool OnCheckCondition()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnEnterToil_" data-uid="XiaWorld.ToilBase.OnEnterToil*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnEnterToil_KStateQUnit_" data-uid="XiaWorld.ToilBase.OnEnterToil(KStateQUnit)">
+  OnEnterToil(KStateQUnit)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnEnterToil(KStateQUnit unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>unit</code> <span class="xref">KStateQUnit</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnGetSaveData_" data-uid="XiaWorld.ToilBase.OnGetSaveData*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnGetSaveData_XiaWorld_SaveLoad_SL_Toil_" data-uid="XiaWorld.ToilBase.OnGetSaveData(XiaWorld.SaveLoad.SL_Toil)">
+  OnGetSaveData(SL_Toil)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnGetSaveData(SL_Toil data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Toil.html">SL_Toil</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnLeaveToil_" data-uid="XiaWorld.ToilBase.OnLeaveToil*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnLeaveToil_KStateQUnit_" data-uid="XiaWorld.ToilBase.OnLeaveToil(KStateQUnit)">
+  OnLeaveToil(KStateQUnit)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnLeaveToil(KStateQUnit unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>unit</code> <span class="xref">KStateQUnit</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnLoadSaveData_" data-uid="XiaWorld.ToilBase.OnLoadSaveData*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnLoadSaveData_XiaWorld_SaveLoad_SL_Toil_" data-uid="XiaWorld.ToilBase.OnLoadSaveData(XiaWorld.SaveLoad.SL_Toil)">
+  OnLoadSaveData(SL_Toil)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnLoadSaveData(SL_Toil data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Toil.html">SL_Toil</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnNpcStoryTrigger_" data-uid="XiaWorld.ToilBase.OnNpcStoryTrigger*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnNpcStoryTrigger" data-uid="XiaWorld.ToilBase.OnNpcStoryTrigger">
+  OnNpcStoryTrigger()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnNpcStoryTrigger()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_OnStepToil_" data-uid="XiaWorld.ToilBase.OnStepToil*"></a>
+
+  <h3 id="XiaWorld_ToilBase_OnStepToil_System_Single_KStateQUnit_" data-uid="XiaWorld.ToilBase.OnStepToil(System.Single,KStateQUnit)">
+  OnStepToil(float, KStateQUnit)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnStepToil(float dt, KStateQUnit unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>unit</code> <span class="xref">KStateQUnit</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_SetFlag_" data-uid="XiaWorld.ToilBase.SetFlag*"></a>
+
+  <h3 id="XiaWorld_ToilBase_SetFlag_System_String_" data-uid="XiaWorld.ToilBase.SetFlag(System.String)">
+  SetFlag(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToilBase SetFlag(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_SetFlag2_" data-uid="XiaWorld.ToilBase.SetFlag2*"></a>
+
+  <h3 id="XiaWorld_ToilBase_SetFlag2_System_String_" data-uid="XiaWorld.ToilBase.SetFlag2(System.String)">
+  SetFlag2(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToilBase SetFlag2(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_SetProgress_" data-uid="XiaWorld.ToilBase.SetProgress*"></a>
+
+  <h3 id="XiaWorld_ToilBase_SetProgress_System_Single_" data-uid="XiaWorld.ToilBase.SetProgress(System.Single)">
+  SetProgress(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetProgress(float p)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_ToilBase_Step_" data-uid="XiaWorld.ToilBase.Step*"></a>
+
+  <h3 id="XiaWorld_ToilBase_Step_System_Single_" data-uid="XiaWorld.ToilBase.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,1798 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class SchoolGlobleMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class SchoolGlobleMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.SchoolGlobleMgr">
+
+
+
+  <h1 id="XiaWorld_SchoolGlobleMgr" data-uid="XiaWorld.SchoolGlobleMgr" class="text-break">
+Class SchoolGlobleMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class SchoolGlobleMgr : IManagerModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><span class="xref">SchoolGlobleMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_Instance" data-uid="XiaWorld.SchoolGlobleMgr.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static SchoolGlobleMgr Instance</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolGlobleMgr.html">SchoolGlobleMgr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_JianghuNpcIndex" data-uid="XiaWorld.SchoolGlobleMgr.JianghuNpcIndex">
+  JianghuNpcIndex
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, int&gt; JianghuNpcIndex</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_JianghuNpcLeave" data-uid="XiaWorld.SchoolGlobleMgr.JianghuNpcLeave">
+  JianghuNpcLeave
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; JianghuNpcLeave</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_JianghuNpcs" data-uid="XiaWorld.SchoolGlobleMgr.JianghuNpcs">
+  JianghuNpcs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, string&gt; JianghuNpcs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_LastShowTime" data-uid="XiaWorld.SchoolGlobleMgr.LastShowTime">
+  LastShowTime
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float LastShowTime</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_PureSchoolIds" data-uid="XiaWorld.SchoolGlobleMgr.PureSchoolIds">
+  PureSchoolIds
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static List&lt;int&gt; PureSchoolIds</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_SchoolMsgs" data-uid="XiaWorld.SchoolGlobleMgr.SchoolMsgs">
+  SchoolMsgs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;SchoolMsgData&gt; SchoolMsgs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.SchoolMsgData.html">SchoolMsgData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_SchoolPowerData" data-uid="XiaWorld.SchoolGlobleMgr.SchoolPowerData">
+  SchoolPowerData
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, SchoolPower&gt; SchoolPowerData</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.SchoolPower.html">SchoolPower</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_SettingSchoolIds" data-uid="XiaWorld.SchoolGlobleMgr.SettingSchoolIds">
+  SettingSchoolIds
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static List&lt;int&gt; SettingSchoolIds</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_ShowNew" data-uid="XiaWorld.SchoolGlobleMgr.ShowNew">
+  ShowNew
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ShowNew</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_m_mapSchoolBasicRelation" data-uid="XiaWorld.SchoolGlobleMgr.m_mapSchoolBasicRelation">
+  m_mapSchoolBasicRelation
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;int, float&gt; m_mapSchoolBasicRelation</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_m_mapSchoools" data-uid="XiaWorld.SchoolGlobleMgr.m_mapSchoools">
+  m_mapSchoools
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;int, SchoolData&gt; m_mapSchoools</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.SchoolData.html">SchoolData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_Desc_" data-uid="XiaWorld.SchoolGlobleMgr.Desc*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_Desc" data-uid="XiaWorld.SchoolGlobleMgr.Desc">
+  Desc
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string Desc { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_PreInit_" data-uid="XiaWorld.SchoolGlobleMgr.PreInit*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_PreInit" data-uid="XiaWorld.SchoolGlobleMgr.PreInit">
+  PreInit
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool PreInit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_AddJianghuNpcBack_" data-uid="XiaWorld.SchoolGlobleMgr.AddJianghuNpcBack*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_AddJianghuNpcBack_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.AddJianghuNpcBack(System.Int32)">
+  AddJianghuNpcBack(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddJianghuNpcBack(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_AddJianghuNpcLeave_" data-uid="XiaWorld.SchoolGlobleMgr.AddJianghuNpcLeave*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_AddJianghuNpcLeave_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.AddJianghuNpcLeave(System.Int32)">
+  AddJianghuNpcLeave(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddJianghuNpcLeave(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_AddNewSchool_" data-uid="XiaWorld.SchoolGlobleMgr.AddNewSchool*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_AddNewSchool_System_Int32_XiaWorld_SchoolData_" data-uid="XiaWorld.SchoolGlobleMgr.AddNewSchool(System.Int32,XiaWorld.SchoolData)">
+  AddNewSchool(int, SchoolData)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddNewSchool(int id, SchoolData data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SchoolData.html">SchoolData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_AddSchoolMsg_" data-uid="XiaWorld.SchoolGlobleMgr.AddSchoolMsg*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_AddSchoolMsg_System_String_System_Int32_System_Int32_System_Int32_System_String_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.AddSchoolMsg(System.String,System.Int32,System.Int32,System.Int32,System.String,System.Int32)">
+  AddSchoolMsg(string, int, int, int, string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>增加门派消息</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddSchoolMsg(string txt, int fschool, int tschool, int type = 0, string place = null, int colortype = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>fschool</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>tschool</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>类型0问号 1感叹号 2红色感叹号</p>
+</dd>
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>colortype</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>线条颜色 0绿 1红 2黄</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_AfterLoad_" data-uid="XiaWorld.SchoolGlobleMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_AfterLoad_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.SchoolGlobleMgr.AfterLoad(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_DebugShowSchoolPower_" data-uid="XiaWorld.SchoolGlobleMgr.DebugShowSchoolPower*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_DebugShowSchoolPower" data-uid="XiaWorld.SchoolGlobleMgr.DebugShowSchoolPower">
+  DebugShowSchoolPower()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string DebugShowSchoolPower()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_Destroy_" data-uid="XiaWorld.SchoolGlobleMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_Destroy" data-uid="XiaWorld.SchoolGlobleMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_FindJHNpcByTemplateName_" data-uid="XiaWorld.SchoolGlobleMgr.FindJHNpcByTemplateName*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_FindJHNpcByTemplateName_System_String_" data-uid="XiaWorld.SchoolGlobleMgr.FindJHNpcByTemplateName(System.String)">
+  FindJHNpcByTemplateName(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int FindJHNpcByTemplateName(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetJHNpcTemplateName_" data-uid="XiaWorld.SchoolGlobleMgr.GetJHNpcTemplateName*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetJHNpcTemplateName_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.GetJHNpcTemplateName(System.Int32)">
+  GetJHNpcTemplateName(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetJHNpcTemplateName(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetRandomSchoolNpcIndex_" data-uid="XiaWorld.SchoolGlobleMgr.GetRandomSchoolNpcIndex*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetRandomSchoolNpcIndex_System_Int32_System_Int32_XiaWorld_g_emGongStageLevel_XiaWorld_g_emGongStageLevel_System_Func_System_Int32_System_Boolean__System_Int32_System_Boolean_System_Boolean_" data-uid="XiaWorld.SchoolGlobleMgr.GetRandomSchoolNpcIndex(System.Int32,System.Int32,XiaWorld.g_emGongStageLevel,XiaWorld.g_emGongStageLevel,System.Func{System.Int32,System.Boolean},System.Int32,System.Boolean,System.Boolean)">
+  GetRandomSchoolNpcIndex(int, int, g_emGongStageLevel, g_emGongStageLevel, Func&lt;int, bool&gt;, int, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; GetRandomSchoolNpcIndex(int school, int count, g_emGongStageLevel min, g_emGongStageLevel max, Func&lt;int, bool&gt; Con = null, int startindex = 0, bool checkleave = false, bool norandom = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>min</code> <a class="xref" href="XiaWorld.g_emGongStageLevel.html">g_emGongStageLevel</a></dt>
+    <dd></dd>
+    <dt><code>max</code> <a class="xref" href="XiaWorld.g_emGongStageLevel.html">g_emGongStageLevel</a></dt>
+    <dd></dd>
+    <dt><code>Con</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>startindex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>checkleave</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>norandom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolBasicRelation_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolBasicRelation*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolBasicRelation_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolBasicRelation(System.Int32)">
+  GetSchoolBasicRelation(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static float GetSchoolBasicRelation(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolData_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolData*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolData_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolData(System.Int32)">
+  GetSchoolData(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SchoolData GetSchoolData(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolData.html">SchoolData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolJianghuNpc_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolJianghuNpc*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolJianghuNpc_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolJianghuNpc(System.Int32)">
+  GetSchoolJianghuNpc(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc GetSchoolJianghuNpc(int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolJianghuNpc_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolJianghuNpc*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolJianghuNpc_System_Int32_XiaWorld_g_emGongStageLevel_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolJianghuNpc(System.Int32,XiaWorld.g_emGongStageLevel,System.Int32)">
+  GetSchoolJianghuNpc(int, g_emGongStageLevel, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc GetSchoolJianghuNpc(int school, g_emGongStageLevel level, int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>level</code> <a class="xref" href="XiaWorld.g_emGongStageLevel.html">g_emGongStageLevel</a></dt>
+    <dd></dd>
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolJianghuNpc_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolJianghuNpc*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolJianghuNpc_XiaWorld_JianghuNpcSeed_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolJianghuNpc(XiaWorld.JianghuNpcSeed)">
+  GetSchoolJianghuNpc(JianghuNpcSeed)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc GetSchoolJianghuNpc(JianghuNpcSeed seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="XiaWorld.JianghuNpcSeed.html">JianghuNpcSeed</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolName_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolName*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolName_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolName(System.Int32)">
+  GetSchoolName(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetSchoolName(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolName_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolName*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolName_System_Int32_System_Boolean_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolName(System.Int32,System.Boolean)">
+  GetSchoolName(int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetSchoolName(int id, bool mustname = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>mustname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolPower_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolPower*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolPower_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolPower(System.Int32)">
+  GetSchoolPower(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SchoolPower GetSchoolPower(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolPower.html">SchoolPower</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolPrestigeRank_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolPrestigeRank*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolPrestigeRank_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolPrestigeRank(System.Int32)">
+  GetSchoolPrestigeRank(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emPrestigeRank GetSchoolPrestigeRank(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emPrestigeRank.html">g_emPrestigeRank</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetSchoolStoryNpcs_" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolStoryNpcs*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetSchoolStoryNpcs_System_Int32_System_Collections_Generic_List_System_Int32__" data-uid="XiaWorld.SchoolGlobleMgr.GetSchoolStoryNpcs(System.Int32,System.Collections.Generic.List{System.Int32})">
+  GetSchoolStoryNpcs(int, List&lt;int&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; GetSchoolStoryNpcs(int school, List&lt;int&gt; exc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>exc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetTangMasteryDef_" data-uid="XiaWorld.SchoolGlobleMgr.GetTangMasteryDef*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetTangMasteryDef_System_String_" data-uid="XiaWorld.SchoolGlobleMgr.GetTangMasteryDef(System.String)">
+  GetTangMasteryDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TangMasteryDef GetTangMasteryDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TangMasteryDef.html">TangMasteryDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_GetTangMasteryName_" data-uid="XiaWorld.SchoolGlobleMgr.GetTangMasteryName*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_GetTangMasteryName" data-uid="XiaWorld.SchoolGlobleMgr.GetTangMasteryName">
+  GetTangMasteryName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetTangMasteryName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_HasSchoolPower_" data-uid="XiaWorld.SchoolGlobleMgr.HasSchoolPower*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_HasSchoolPower_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.HasSchoolPower(System.Int32)">
+  HasSchoolPower(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasSchoolPower(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_Init_" data-uid="XiaWorld.SchoolGlobleMgr.Init*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_Init" data-uid="XiaWorld.SchoolGlobleMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_IsJianghuNpcDie_" data-uid="XiaWorld.SchoolGlobleMgr.IsJianghuNpcDie*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_IsJianghuNpcDie_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.IsJianghuNpcDie(System.Int32)">
+  IsJianghuNpcDie(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsJianghuNpcDie(int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_IsJianghuNpcLeave_" data-uid="XiaWorld.SchoolGlobleMgr.IsJianghuNpcLeave*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_IsJianghuNpcLeave_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.IsJianghuNpcLeave(System.Int32)">
+  IsJianghuNpcLeave(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>角色是否外出</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsJianghuNpcLeave(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_IsSubmissionToPlayer_" data-uid="XiaWorld.SchoolGlobleMgr.IsSubmissionToPlayer*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_IsSubmissionToPlayer_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.IsSubmissionToPlayer(System.Int32)">
+  IsSubmissionToPlayer(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>门派是否臣服于玩家</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsSubmissionToPlayer(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_Load_" data-uid="XiaWorld.SchoolGlobleMgr.Load*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.SchoolGlobleMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_OnBeginRun_" data-uid="XiaWorld.SchoolGlobleMgr.OnBeginRun*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_OnBeginRun" data-uid="XiaWorld.SchoolGlobleMgr.OnBeginRun">
+  OnBeginRun()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnBeginRun()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_RandomSchool_" data-uid="XiaWorld.SchoolGlobleMgr.RandomSchool*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_RandomSchool" data-uid="XiaWorld.SchoolGlobleMgr.RandomSchool">
+  RandomSchool()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RandomSchool()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_RemoveJianghuNpcDie_" data-uid="XiaWorld.SchoolGlobleMgr.RemoveJianghuNpcDie*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_RemoveJianghuNpcDie_System_Int32_" data-uid="XiaWorld.SchoolGlobleMgr.RemoveJianghuNpcDie(System.Int32)">
+  RemoveJianghuNpcDie(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveJianghuNpcDie(int lseed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_RobSchoolNpc_" data-uid="XiaWorld.SchoolGlobleMgr.RobSchoolNpc*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_RobSchoolNpc_XiaWorld_Npc_" data-uid="XiaWorld.SchoolGlobleMgr.RobSchoolNpc(XiaWorld.Npc)">
+  RobSchoolNpc(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RobSchoolNpc(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_Save_" data-uid="XiaWorld.SchoolGlobleMgr.Save*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.SchoolGlobleMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_SaveJianghuNpcDie_" data-uid="XiaWorld.SchoolGlobleMgr.SaveJianghuNpcDie*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_SaveJianghuNpcDie_System_Int32_System_Boolean_" data-uid="XiaWorld.SchoolGlobleMgr.SaveJianghuNpcDie(System.Int32,System.Boolean)">
+  SaveJianghuNpcDie(int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>记录江湖人死亡</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SaveJianghuNpcDie(int lseed, bool remove = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lseed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>remove</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_SchoolGlobleMgr_SchoolNpcEnterPlace_" data-uid="XiaWorld.SchoolGlobleMgr.SchoolNpcEnterPlace*"></a>
+
+  <h3 id="XiaWorld_SchoolGlobleMgr_SchoolNpcEnterPlace_System_Int32_System_Int32_System_Int32_System_String_" data-uid="XiaWorld.SchoolGlobleMgr.SchoolNpcEnterPlace(System.Int32,System.Int32,System.Int32,System.String)">
+  SchoolNpcEnterPlace(int, int, int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SchoolNpcEnterPlace(int school, int min, int max, string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>min</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>max</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

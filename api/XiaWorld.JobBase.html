@@ -1,0 +1,2100 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class JobBase | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class JobBase | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.JobBase">
+
+
+
+  <h1 id="XiaWorld_JobBase" data-uid="XiaWorld.JobBase" class="text-break">
+Class JobBase  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class JobBase : SLClassDataAddion&lt;SL_Job&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_Job.html">SL_Job</a>&gt;</div>
+      <div><span class="xref">JobBase</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.JobAIPathMove.html">JobAIPathMove</a></div>
+      <div><a class="xref" href="XiaWorld.JobAbsorbGong.html">JobAbsorbGong</a></div>
+      <div><a class="xref" href="XiaWorld.JobAbsorbLing.html">JobAbsorbLing</a></div>
+      <div><a class="xref" href="XiaWorld.JobAlarmbell.html">JobAlarmbell</a></div>
+      <div><a class="xref" href="XiaWorld.JobAnimalEatFood.html">JobAnimalEatFood</a></div>
+      <div><a class="xref" href="XiaWorld.JobAtk4Fun.html">JobAtk4Fun</a></div>
+      <div><a class="xref" href="XiaWorld.JobBAnimalFree.html">JobBAnimalFree</a></div>
+      <div><a class="xref" href="XiaWorld.JobBAnimalGiveBirth.html">JobBAnimalGiveBirth</a></div>
+      <div><a class="xref" href="XiaWorld.JobBasePractice.html">JobBasePractice</a></div>
+      <div><a class="xref" href="XiaWorld.JobBirthIt.html">JobBirthIt</a></div>
+      <div><a class="xref" href="XiaWorld.JobBodyPractice.html">JobBodyPractice</a></div>
+      <div><a class="xref" href="XiaWorld.JobBodyTuna.html">JobBodyTuna</a></div>
+      <div><a class="xref" href="XiaWorld.JobBrokenNeck.html">JobBrokenNeck</a></div>
+      <div><a class="xref" href="XiaWorld.JobBuild.html">JobBuild</a></div>
+      <div><a class="xref" href="XiaWorld.JobBuildBody.html">JobBuildBody</a></div>
+      <div><a class="xref" href="XiaWorld.JobBuryHim.html">JobBuryHim</a></div>
+      <div><a class="xref" href="XiaWorld.JobCallOfPanda.html">JobCallOfPanda</a></div>
+      <div><a class="xref" href="XiaWorld.JobCangJingGe.html">JobCangJingGe</a></div>
+      <div><a class="xref" href="XiaWorld.JobCarry.html">JobCarry</a></div>
+      <div><a class="xref" href="XiaWorld.JobCarryOut.html">JobCarryOut</a></div>
+      <div><a class="xref" href="XiaWorld.JobCarryToBed.html">JobCarryToBed</a></div>
+      <div><a class="xref" href="XiaWorld.JobCarryWater.html">JobCarryWater</a></div>
+      <div><a class="xref" href="XiaWorld.JobCleanFloor.html">JobCleanFloor</a></div>
+      <div><a class="xref" href="XiaWorld.JobCloseTo.html">JobCloseTo</a></div>
+      <div><a class="xref" href="XiaWorld.JobConfuse.html">JobConfuse</a></div>
+      <div><a class="xref" href="XiaWorld.JobCutoff.html">JobCutoff</a></div>
+      <div><a class="xref" href="XiaWorld.JobDemonBlank.html">JobDemonBlank</a></div>
+      <div><a class="xref" href="XiaWorld.JobDemonClaustrophobia.html">JobDemonClaustrophobia</a></div>
+      <div><a class="xref" href="XiaWorld.JobDemonLoseSoul.html">JobDemonLoseSoul</a></div>
+      <div><a class="xref" href="XiaWorld.JobDemonWail.html">JobDemonWail</a></div>
+      <div><a class="xref" href="XiaWorld.JobDiMuWish.html">JobDiMuWish</a></div>
+      <div><a class="xref" href="XiaWorld.JobDismantle.html">JobDismantle</a></div>
+      <div><a class="xref" href="XiaWorld.JobDrinkWater.html">JobDrinkWater</a></div>
+      <div><a class="xref" href="XiaWorld.JobEatFood.html">JobEatFood</a></div>
+      <div><a class="xref" href="XiaWorld.JobEatItem.html">JobEatItem</a></div>
+      <div><a class="xref" href="XiaWorld.JobEatItem2.html">JobEatItem2</a></div>
+      <div><a class="xref" href="XiaWorld.JobEatPracticeFood.html">JobEatPracticeFood</a></div>
+      <div><a class="xref" href="XiaWorld.JobEquipItem.html">JobEquipItem</a></div>
+      <div><a class="xref" href="XiaWorld.JobExplore.html">JobExplore</a></div>
+      <div><a class="xref" href="XiaWorld.JobFaceIdle.html">JobFaceIdle</a></div>
+      <div><a class="xref" href="XiaWorld.JobFeedHim.html">JobFeedHim</a></div>
+      <div><a class="xref" href="XiaWorld.JobFeelEsoterica.html">JobFeelEsoterica</a></div>
+      <div><a class="xref" href="XiaWorld.JobFight.html">JobFight</a></div>
+      <div><a class="xref" href="XiaWorld.JobFightDriver.html">JobFightDriver</a></div>
+      <div><a class="xref" href="XiaWorld.JobFighting.html">JobFighting</a></div>
+      <div><a class="xref" href="XiaWorld.JobFindAndCarry.html">JobFindAndCarry</a></div>
+      <div><a class="xref" href="XiaWorld.JobFixBuilding.html">JobFixBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.JobFollow.html">JobFollow</a></div>
+      <div><a class="xref" href="XiaWorld.JobFree.html">JobFree</a></div>
+      <div><a class="xref" href="XiaWorld.JobFreeFollow.html">JobFreeFollow</a></div>
+      <div><a class="xref" href="XiaWorld.JobFreePatrol.html">JobFreePatrol</a></div>
+      <div><a class="xref" href="XiaWorld.JobGetFun.html">JobGetFun</a></div>
+      <div><a class="xref" href="XiaWorld.JobGoFishing.html">JobGoFishing</a></div>
+      <div><a class="xref" href="XiaWorld.JobGoShit.html">JobGoShit</a></div>
+      <div><a class="xref" href="XiaWorld.JobGoToWalkable.html">JobGoToWalkable</a></div>
+      <div><a class="xref" href="XiaWorld.JobGodPractice.html">JobGodPractice</a></div>
+      <div><a class="xref" href="XiaWorld.JobGodPractice_Renunciation.html">JobGodPractice_Renunciation</a></div>
+      <div><a class="xref" href="XiaWorld.JobGotoAndStay.html">JobGotoAndStay</a></div>
+      <div><a class="xref" href="XiaWorld.JobHarvest.html">JobHarvest</a></div>
+      <div><a class="xref" href="XiaWorld.JobHunting.html">JobHunting</a></div>
+      <div><a class="xref" href="XiaWorld.JobIdle.html">JobIdle</a></div>
+      <div><a class="xref" href="XiaWorld.JobJGRevival.html">JobJGRevival</a></div>
+      <div><a class="xref" href="XiaWorld.JobJGTunShi.html">JobJGTunShi</a></div>
+      <div><a class="xref" href="XiaWorld.JobJiangdao.html">JobJiangdao</a></div>
+      <div><a class="xref" href="XiaWorld.JobKill.html">JobKill</a></div>
+      <div><a class="xref" href="XiaWorld.JobLcOutpread.html">JobLcOutpread</a></div>
+      <div><a class="xref" href="XiaWorld.JobLcSchool.html">JobLcSchool</a></div>
+      <div><a class="xref" href="XiaWorld.JobLeave2Explore.html">JobLeave2Explore</a></div>
+      <div><a class="xref" href="XiaWorld.JobLeaveMap.html">JobLeaveMap</a></div>
+      <div><a class="xref" href="XiaWorld.JobLookAtSky.html">JobLookAtSky</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsCarry.html">JobLsCarry</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsCure.html">JobLsCure</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsCutoff.html">JobLsCutoff</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsDecide.html">JobLsDecide</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsFeedHim.html">JobLsFeedHim</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsFun.html">JobLsFun</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsGotoThing.html">JobLsGotoThing</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsHelpPlay.html">JobLsHelpPlay</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsMine.html">JobLsMine</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsPee.html">JobLsPee</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsSleep.html">JobLsSleep</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsSleepWithNpc.html">JobLsSleepWithNpc</a></div>
+      <div><a class="xref" href="XiaWorld.JobLsTrain.html">JobLsTrain</a></div>
+      <div><a class="xref" href="XiaWorld.JobLua.html">JobLua</a></div>
+      <div><a class="xref" href="XiaWorld.JobMagicNormal.html">JobMagicNormal</a></div>
+      <div><a class="xref" href="XiaWorld.JobMakeItem.html">JobMakeItem</a></div>
+      <div><a class="xref" href="XiaWorld.JobMasterHelp.html">JobMasterHelp</a></div>
+      <div><a class="xref" href="XiaWorld.JobMelting.html">JobMelting</a></div>
+      <div><a class="xref" href="XiaWorld.JobMine.html">JobMine</a></div>
+      <div><a class="xref" href="XiaWorld.JobMoveBuilding.html">JobMoveBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.JobMoveNpc.html">JobMoveNpc</a></div>
+      <div><a class="xref" href="XiaWorld.JobMoveNpcY.html">JobMoveNpcY</a></div>
+      <div><a class="xref" href="XiaWorld.JobMoveThingTo.html">JobMoveThingTo</a></div>
+      <div><a class="xref" href="XiaWorld.JobMoveTo.html">JobMoveTo</a></div>
+      <div><a class="xref" href="XiaWorld.JobMoveToBed.html">JobMoveToBed</a></div>
+      <div><a class="xref" href="XiaWorld.JobObtainThing.html">JobObtainThing</a></div>
+      <div><a class="xref" href="XiaWorld.JobOutFire.html">JobOutFire</a></div>
+      <div><a class="xref" href="XiaWorld.JobOutsBase.html">JobOutsBase</a></div>
+      <div><a class="xref" href="XiaWorld.JobPaintCharm.html">JobPaintCharm</a></div>
+      <div><a class="xref" href="XiaWorld.JobPerformFree.html">JobPerformFree</a></div>
+      <div><a class="xref" href="XiaWorld.JobPerformWithBuilding.html">JobPerformWithBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.JobPlant.html">JobPlant</a></div>
+      <div><a class="xref" href="XiaWorld.JobPlayWithBuilding.html">JobPlayWithBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.JobPlayWithSelf.html">JobPlayWithSelf</a></div>
+      <div><a class="xref" href="XiaWorld.JobPlayWithSth.html">JobPlayWithSth</a></div>
+      <div><a class="xref" href="XiaWorld.JobPractice.html">JobPractice</a></div>
+      <div><a class="xref" href="XiaWorld.JobPracticeFeeling.html">JobPracticeFeeling</a></div>
+      <div><a class="xref" href="XiaWorld.JobPracticeSkill.html">JobPracticeSkill</a></div>
+      <div><a class="xref" href="XiaWorld.JobRPGAIFree.html">JobRPGAIFree</a></div>
+      <div><a class="xref" href="XiaWorld.JobRPGAIPatrol.html">JobRPGAIPatrol</a></div>
+      <div><a class="xref" href="XiaWorld.JobRPGAIRoute.html">JobRPGAIRoute</a></div>
+      <div><a class="xref" href="XiaWorld.JobRPGAIStay.html">JobRPGAIStay</a></div>
+      <div><a class="xref" href="XiaWorld.JobRPGOptBase.html">JobRPGOptBase</a></div>
+      <div><a class="xref" href="XiaWorld.JobRPGPassiveMove.html">JobRPGPassiveMove</a></div>
+      <div><a class="xref" href="XiaWorld.JobRPGPlayerMove.html">JobRPGPlayerMove</a></div>
+      <div><a class="xref" href="XiaWorld.JobRebuildZhen.html">JobRebuildZhen</a></div>
+      <div><a class="xref" href="XiaWorld.JobReceiveApprentice.html">JobReceiveApprentice</a></div>
+      <div><a class="xref" href="XiaWorld.JobRefiningFabao.html">JobRefiningFabao</a></div>
+      <div><a class="xref" href="XiaWorld.JobRemoveFloor.html">JobRemoveFloor</a></div>
+      <div><a class="xref" href="XiaWorld.JobRobBody.html">JobRobBody</a></div>
+      <div><a class="xref" href="XiaWorld.JobRobItem.html">JobRobItem</a></div>
+      <div><a class="xref" href="XiaWorld.JobSacrifice.html">JobSacrifice</a></div>
+      <div><a class="xref" href="XiaWorld.JobSeachNpc.html">JobSeachNpc</a></div>
+      <div><a class="xref" href="XiaWorld.JobSimpleAction.html">JobSimpleAction</a></div>
+      <div><a class="xref" href="XiaWorld.JobSlaughter.html">JobSlaughter</a></div>
+      <div><a class="xref" href="XiaWorld.JobSpringXiaoYao.html">JobSpringXiaoYao</a></div>
+      <div><a class="xref" href="XiaWorld.JobSpringXiaoYaoEscape.html">JobSpringXiaoYaoEscape</a></div>
+      <div><a class="xref" href="XiaWorld.JobStayInZhen.html">JobStayInZhen</a></div>
+      <div><a class="xref" href="XiaWorld.JobStudyThing.html">JobStudyThing</a></div>
+      <div><a class="xref" href="XiaWorld.JobTakeRest.html">JobTakeRest</a></div>
+      <div><a class="xref" href="XiaWorld.JobTalk.html">JobTalk</a></div>
+      <div><a class="xref" href="XiaWorld.JobTeachHim.html">JobTeachHim</a></div>
+      <div><a class="xref" href="XiaWorld.JobToHumanThunder.html">JobToHumanThunder</a></div>
+      <div><a class="xref" href="XiaWorld.JobTreatHim.html">JobTreatHim</a></div>
+      <div><a class="xref" href="XiaWorld.JobTryTalk.html">JobTryTalk</a></div>
+      <div><a class="xref" href="XiaWorld.JobWaitCMD.html">JobWaitCMD</a></div>
+      <div><a class="xref" href="XiaWorld.JobWaitHelp.html">JobWaitHelp</a></div>
+      <div><a class="xref" href="XiaWorld.JobWalkerHelp.html">JobWalkerHelp</a></div>
+      <div><a class="xref" href="XiaWorld.JobYSSleep.html">JobYSSleep</a></div>
+      <div><a class="xref" href="XiaWorld.JobYsThink.html">JobYsThink</a></div>
+      <div><a class="xref" href="XiaWorld.JobYsToHuman.html">JobYsToHuman</a></div>
+      <div><a class="xref" href="XiaWorld.JobZhenStart.html">JobZhenStart</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist extensionMethods">
+    <dt>Extension Methods</dt>
+    <dd>
+  <div>
+      <a class="xref" href="XiaWorld.JobExtension.html#XiaWorld_JobExtension_IsCarryJob_XiaWorld_JobBase_">JobExtension.IsCarryJob(JobBase)</a>
+  </div>
+  </dd></dl>
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_JobBase__ctor_" data-uid="XiaWorld.JobBase.#ctor*"></a>
+
+  <h3 id="XiaWorld_JobBase__ctor" data-uid="XiaWorld.JobBase.#ctor">
+  JobBase()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JobBase()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_JobBase_CMD" data-uid="XiaWorld.JobBase.CMD">
+  CMD
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Command CMD</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Command.html">Command</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobBase_EventJobFinish" data-uid="XiaWorld.JobBase.EventJobFinish">
+  EventJobFinish
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Action&lt;JobBase, g_emJobToilState&gt; EventJobFinish</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-2">Action</a>&lt;<a class="xref" href="XiaWorld.JobBase.html">JobBase</a>, <a class="xref" href="XiaWorld.g_emJobToilState.html">g_emJobToilState</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobBase_FromNodeIdx" data-uid="XiaWorld.JobBase.FromNodeIdx">
+  FromNodeIdx
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int FromNodeIdx</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobBase_LockerFixByOther" data-uid="XiaWorld.JobBase.LockerFixByOther">
+  LockerFixByOther
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool LockerFixByOther</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobBase_ParentAni" data-uid="XiaWorld.JobBase.ParentAni">
+  ParentAni
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string ParentAni</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobBase_ParentJobID" data-uid="XiaWorld.JobBase.ParentJobID">
+  ParentJobID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ParentJobID</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobBase_curTolisIndex" data-uid="XiaWorld.JobBase.curTolisIndex">
+  curTolisIndex
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected int curTolisIndex</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobBase_m_lisToils" data-uid="XiaWorld.JobBase.m_lisToils">
+  m_lisToils
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected List&lt;ToilBase&gt; m_lisToils</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_JobBase_m_nAddOffset" data-uid="XiaWorld.JobBase.m_nAddOffset">
+  m_nAddOffset
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected int m_nAddOffset</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_JobBase_BehaviourWorkKind_" data-uid="XiaWorld.JobBase.BehaviourWorkKind*"></a>
+
+  <h3 id="XiaWorld_JobBase_BehaviourWorkKind" data-uid="XiaWorld.JobBase.BehaviourWorkKind">
+  BehaviourWorkKind
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emBehaviourWorkKind BehaviourWorkKind { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emBehaviourWorkKind.html">g_emBehaviourWorkKind</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_BehavioursSort_" data-uid="XiaWorld.JobBase.BehavioursSort*"></a>
+
+  <h3 id="XiaWorld_JobBase_BehavioursSort" data-uid="XiaWorld.JobBase.BehavioursSort">
+  BehavioursSort
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int BehavioursSort { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_CantInterruptJob_" data-uid="XiaWorld.JobBase.CantInterruptJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_CantInterruptJob" data-uid="XiaWorld.JobBase.CantInterruptJob">
+  CantInterruptJob
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CantInterruptJob { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_Did_" data-uid="XiaWorld.JobBase.Did*"></a>
+
+  <h3 id="XiaWorld_JobBase_Did" data-uid="XiaWorld.JobBase.Did">
+  Did
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected bool Did { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_DontDrop_" data-uid="XiaWorld.JobBase.DontDrop*"></a>
+
+  <h3 id="XiaWorld_JobBase_DontDrop" data-uid="XiaWorld.JobBase.DontDrop">
+  DontDrop
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DontDrop { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_ID_" data-uid="XiaWorld.JobBase.ID*"></a>
+
+  <h3 id="XiaWorld_JobBase_ID" data-uid="XiaWorld.JobBase.ID">
+  ID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ID { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_IsFinished_" data-uid="XiaWorld.JobBase.IsFinished*"></a>
+
+  <h3 id="XiaWorld_JobBase_IsFinished" data-uid="XiaWorld.JobBase.IsFinished">
+  IsFinished
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsFinished { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_NeedCMD_" data-uid="XiaWorld.JobBase.NeedCMD*"></a>
+
+  <h3 id="XiaWorld_JobBase_NeedCMD" data-uid="XiaWorld.JobBase.NeedCMD">
+  NeedCMD
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool NeedCMD { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_State_" data-uid="XiaWorld.JobBase.State*"></a>
+
+  <h3 id="XiaWorld_JobBase_State" data-uid="XiaWorld.JobBase.State">
+  State
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public g_emJobToilState State { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.g_emJobToilState.html">g_emJobToilState</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_Worker_" data-uid="XiaWorld.JobBase.Worker*"></a>
+
+  <h3 id="XiaWorld_JobBase_Worker" data-uid="XiaWorld.JobBase.Worker">
+  Worker
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc Worker { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_WorkerId_" data-uid="XiaWorld.JobBase.WorkerId*"></a>
+
+  <h3 id="XiaWorld_JobBase_WorkerId" data-uid="XiaWorld.JobBase.WorkerId">
+  WorkerId
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int WorkerId { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_jobdef_" data-uid="XiaWorld.JobBase.jobdef*"></a>
+
+  <h3 id="XiaWorld_JobBase_jobdef" data-uid="XiaWorld.JobBase.jobdef">
+  jobdef
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JobDef jobdef { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.JobDef.html">JobDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_state_" data-uid="XiaWorld.JobBase.state*"></a>
+
+  <h3 id="XiaWorld_JobBase_state" data-uid="XiaWorld.JobBase.state">
+  state
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public KStateQ state { get; protected set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">KStateQ</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_JobBase_AddNodeIData_" data-uid="XiaWorld.JobBase.AddNodeIData*"></a>
+
+  <h3 id="XiaWorld_JobBase_AddNodeIData_System_Int32_System_Single_" data-uid="XiaWorld.JobBase.AddNodeIData(System.Int32,System.Single)">
+  AddNodeIData(int, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected void AddNodeIData(int idx, float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>idx</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_AddToil_" data-uid="XiaWorld.JobBase.AddToil*"></a>
+
+  <h3 id="XiaWorld_JobBase_AddToil_XiaWorld_ToilBase_" data-uid="XiaWorld.JobBase.AddToil(XiaWorld.ToilBase)">
+  AddToil(ToilBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToilBase AddToil(ToilBase toil)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>toil</code> <a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_AfterLoad_" data-uid="XiaWorld.JobBase.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_JobBase_AfterLoad" data-uid="XiaWorld.JobBase.AfterLoad">
+  AfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_BeenHit_" data-uid="XiaWorld.JobBase.BeenHit*"></a>
+
+  <h3 id="XiaWorld_JobBase_BeenHit_XiaWorld_Npc_" data-uid="XiaWorld.JobBase.BeenHit(XiaWorld.Npc)">
+  BeenHit(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void BeenHit(Npc from)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>from</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_CanInterruptJob_" data-uid="XiaWorld.JobBase.CanInterruptJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_CanInterruptJob" data-uid="XiaWorld.JobBase.CanInterruptJob">
+  CanInterruptJob()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanInterruptJob()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_DoLoveJob_" data-uid="XiaWorld.JobBase.DoLoveJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_DoLoveJob" data-uid="XiaWorld.JobBase.DoLoveJob">
+  DoLoveJob()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DoLoveJob()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_FinishJob_" data-uid="XiaWorld.JobBase.FinishJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_FinishJob" data-uid="XiaWorld.JobBase.FinishJob">
+  FinishJob()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FinishJob()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_GetCurToil_" data-uid="XiaWorld.JobBase.GetCurToil*"></a>
+
+  <h3 id="XiaWorld_JobBase_GetCurToil" data-uid="XiaWorld.JobBase.GetCurToil">
+  GetCurToil()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToilBase GetCurToil()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_GetDebugLog_" data-uid="XiaWorld.JobBase.GetDebugLog*"></a>
+
+  <h3 id="XiaWorld_JobBase_GetDebugLog" data-uid="XiaWorld.JobBase.GetDebugLog">
+  GetDebugLog()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetDebugLog()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_GetDesc_" data-uid="XiaWorld.JobBase.GetDesc*"></a>
+
+  <h3 id="XiaWorld_JobBase_GetDesc" data-uid="XiaWorld.JobBase.GetDesc">
+  GetDesc()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual string GetDesc()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_GetSaveData_" data-uid="XiaWorld.JobBase.GetSaveData*"></a>
+
+  <h3 id="XiaWorld_JobBase_GetSaveData" data-uid="XiaWorld.JobBase.GetSaveData">
+  GetSaveData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override SL_Job GetSaveData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SaveLoad.SL_Job.html">SL_Job</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_GetSimpleDesc_" data-uid="XiaWorld.JobBase.GetSimpleDesc*"></a>
+
+  <h3 id="XiaWorld_JobBase_GetSimpleDesc" data-uid="XiaWorld.JobBase.GetSimpleDesc">
+  GetSimpleDesc()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual string GetSimpleDesc()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_GetToilList_" data-uid="XiaWorld.JobBase.GetToilList*"></a>
+
+  <h3 id="XiaWorld_JobBase_GetToilList" data-uid="XiaWorld.JobBase.GetToilList">
+  GetToilList()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual List&lt;ToilBase&gt; GetToilList()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_HasToil_" data-uid="XiaWorld.JobBase.HasToil*"></a>
+
+  <h3 id="XiaWorld_JobBase_HasToil_System_Func_XiaWorld_ToilBase_System_Boolean__" data-uid="XiaWorld.JobBase.HasToil(System.Func{XiaWorld.ToilBase,System.Boolean})">
+  HasToil(Func&lt;ToilBase, bool&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasToil(Func&lt;ToilBase, bool&gt; func)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_Init_" data-uid="XiaWorld.JobBase.Init*"></a>
+
+  <h3 id="XiaWorld_JobBase_Init_XiaWorld_JobDef_System_Int32_System_Object___" data-uid="XiaWorld.JobBase.Init(XiaWorld.JobDef,System.Int32,System.Object[])">
+  Init(JobDef, int, params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Init(JobDef def, int id, params object[] objs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.JobDef.html">JobDef</a></dt>
+    <dd></dd>
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>objs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_InterruptJob_" data-uid="XiaWorld.JobBase.InterruptJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_InterruptJob_System_String_System_Boolean_System_Boolean_" data-uid="XiaWorld.JobBase.InterruptJob(System.String,System.Boolean,System.Boolean)">
+  InterruptJob(string, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool InterruptJob(string msg = null, bool checkInterrupt = true, bool forceSuccess = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>msg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>checkInterrupt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>forceSuccess</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_LoadSaveData_" data-uid="XiaWorld.JobBase.LoadSaveData*"></a>
+
+  <h3 id="XiaWorld_JobBase_LoadSaveData_XiaWorld_SaveLoad_SL_Job_" data-uid="XiaWorld.JobBase.LoadSaveData(XiaWorld.SaveLoad.SL_Job)">
+  LoadSaveData(SL_Job)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void LoadSaveData(SL_Job data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Job.html">SL_Job</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_LoadStart_" data-uid="XiaWorld.JobBase.LoadStart*"></a>
+
+  <h3 id="XiaWorld_JobBase_LoadStart_XiaWorld_Npc_" data-uid="XiaWorld.JobBase.LoadStart(XiaWorld.Npc)">
+  LoadStart(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LoadStart(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_LockCommand_" data-uid="XiaWorld.JobBase.LockCommand*"></a>
+
+  <h3 id="XiaWorld_JobBase_LockCommand" data-uid="XiaWorld.JobBase.LockCommand">
+  LockCommand()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void LockCommand()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnAfterLoad_" data-uid="XiaWorld.JobBase.OnAfterLoad*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnAfterLoad_XiaWorld_SaveLoad_SL_Job_" data-uid="XiaWorld.JobBase.OnAfterLoad(XiaWorld.SaveLoad.SL_Job)">
+  OnAfterLoad(SL_Job)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnAfterLoad(SL_Job data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Job.html">SL_Job</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnCheckFaildCondition_" data-uid="XiaWorld.JobBase.OnCheckFaildCondition*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnCheckFaildCondition" data-uid="XiaWorld.JobBase.OnCheckFaildCondition">
+  OnCheckFaildCondition()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual bool OnCheckFaildCondition()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnEnterJob_" data-uid="XiaWorld.JobBase.OnEnterJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnEnterJob_KStateQUnit_" data-uid="XiaWorld.JobBase.OnEnterJob(KStateQUnit)">
+  OnEnterJob(KStateQUnit)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnEnterJob(KStateQUnit unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>unit</code> <span class="xref">KStateQUnit</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnGetSaveData_" data-uid="XiaWorld.JobBase.OnGetSaveData*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnGetSaveData_XiaWorld_SaveLoad_SL_Job_" data-uid="XiaWorld.JobBase.OnGetSaveData(XiaWorld.SaveLoad.SL_Job)">
+  OnGetSaveData(SL_Job)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnGetSaveData(SL_Job data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_Job.html">SL_Job</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnInit_" data-uid="XiaWorld.JobBase.OnInit*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnInit_System_Object___" data-uid="XiaWorld.JobBase.OnInit(System.Object[])">
+  OnInit(params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnInit(params object[] objs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>objs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnLeaveJob_" data-uid="XiaWorld.JobBase.OnLeaveJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnLeaveJob_KStateQUnit_" data-uid="XiaWorld.JobBase.OnLeaveJob(KStateQUnit)">
+  OnLeaveJob(KStateQUnit)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnLeaveJob(KStateQUnit unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>unit</code> <span class="xref">KStateQUnit</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnPreStart_" data-uid="XiaWorld.JobBase.OnPreStart*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnPreStart_XiaWorld_Npc_" data-uid="XiaWorld.JobBase.OnPreStart(XiaWorld.Npc)">
+  OnPreStart(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnPreStart(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnStepJob_" data-uid="XiaWorld.JobBase.OnStepJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnStepJob_System_Single_KStateQUnit_" data-uid="XiaWorld.JobBase.OnStepJob(System.Single,KStateQUnit)">
+  OnStepJob(float, KStateQUnit)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnStepJob(float dt, KStateQUnit unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>unit</code> <span class="xref">KStateQUnit</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnToilBegin_" data-uid="XiaWorld.JobBase.OnToilBegin*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnToilBegin_XiaWorld_ToilBase_" data-uid="XiaWorld.JobBase.OnToilBegin(XiaWorld.ToilBase)">
+  OnToilBegin(ToilBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnToilBegin(ToilBase toil)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>toil</code> <a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_OnToilFinish_" data-uid="XiaWorld.JobBase.OnToilFinish*"></a>
+
+  <h3 id="XiaWorld_JobBase_OnToilFinish_XiaWorld_ToilBase_XiaWorld_g_emJobToilState_" data-uid="XiaWorld.JobBase.OnToilFinish(XiaWorld.ToilBase,XiaWorld.g_emJobToilState)">
+  OnToilFinish(ToilBase, g_emJobToilState)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnToilFinish(ToilBase toil, g_emJobToilState state)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>toil</code> <a class="xref" href="XiaWorld.ToilBase.html">ToilBase</a></dt>
+    <dd></dd>
+    <dt><code>state</code> <a class="xref" href="XiaWorld.g_emJobToilState.html">g_emJobToilState</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_PauseOrContinue_" data-uid="XiaWorld.JobBase.PauseOrContinue*"></a>
+
+  <h3 id="XiaWorld_JobBase_PauseOrContinue" data-uid="XiaWorld.JobBase.PauseOrContinue">
+  PauseOrContinue()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PauseOrContinue()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_RandomDamage_" data-uid="XiaWorld.JobBase.RandomDamage*"></a>
+
+  <h3 id="XiaWorld_JobBase_RandomDamage" data-uid="XiaWorld.JobBase.RandomDamage">
+  RandomDamage()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>随机获得一个工作伤害</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RandomDamage()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_SetParentJob_" data-uid="XiaWorld.JobBase.SetParentJob*"></a>
+
+  <h3 id="XiaWorld_JobBase_SetParentJob_XiaWorld_JobBase_" data-uid="XiaWorld.JobBase.SetParentJob(XiaWorld.JobBase)">
+  SetParentJob(JobBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetParentJob(JobBase job)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>job</code> <a class="xref" href="XiaWorld.JobBase.html">JobBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_Start_" data-uid="XiaWorld.JobBase.Start*"></a>
+
+  <h3 id="XiaWorld_JobBase_Start_XiaWorld_Npc_" data-uid="XiaWorld.JobBase.Start(XiaWorld.Npc)">
+  Start(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Start(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_Step_" data-uid="XiaWorld.JobBase.Step*"></a>
+
+  <h3 id="XiaWorld_JobBase_Step_System_Single_" data-uid="XiaWorld.JobBase.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_JobBase_UnLockCommand_" data-uid="XiaWorld.JobBase.UnLockCommand*"></a>
+
+  <h3 id="XiaWorld_JobBase_UnLockCommand" data-uid="XiaWorld.JobBase.UnLockCommand">
+  UnLockCommand()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void UnLockCommand()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,2501 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Command | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Command | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.Command">
+
+
+
+  <h1 id="XiaWorld_Command" data-uid="XiaWorld.Command" class="text-break">
+Class Command  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class Command : SLClassDataAddion&lt;SL_CMD&gt;, ILockUnit</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.SaveLoad.SLClassDataAddion-1.html">SLClassDataAddion</a>&lt;<a class="xref" href="XiaWorld.SaveLoad.SL_CMD.html">SL_CMD</a>&gt;</div>
+      <div><span class="xref">Command</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.ILockUnit.html">ILockUnit</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="XiaWorld.CommandAlarmbell.html">CommandAlarmbell</a></div>
+      <div><a class="xref" href="XiaWorld.CommandBagCarryItem.html">CommandBagCarryItem</a></div>
+      <div><a class="xref" href="XiaWorld.CommandBirthMe.html">CommandBirthMe</a></div>
+      <div><a class="xref" href="XiaWorld.CommandBrokenNeck.html">CommandBrokenNeck</a></div>
+      <div><a class="xref" href="XiaWorld.CommandBuild.html">CommandBuild</a></div>
+      <div><a class="xref" href="XiaWorld.CommandBuildBody.html">CommandBuildBody</a></div>
+      <div><a class="xref" href="XiaWorld.CommandBuryMe.html">CommandBuryMe</a></div>
+      <div><a class="xref" href="XiaWorld.CommandCanSeeBase.html">CommandCanSeeBase</a></div>
+      <div><a class="xref" href="XiaWorld.CommandCangJingGe.html">CommandCangJingGe</a></div>
+      <div><a class="xref" href="XiaWorld.CommandClean.html">CommandClean</a></div>
+      <div><a class="xref" href="XiaWorld.CommandClearedCarry.html">CommandClearedCarry</a></div>
+      <div><a class="xref" href="XiaWorld.CommandCloseTo.html">CommandCloseTo</a></div>
+      <div><a class="xref" href="XiaWorld.CommandCutoff.html">CommandCutoff</a></div>
+      <div><a class="xref" href="XiaWorld.CommandDismantle.html">CommandDismantle</a></div>
+      <div><a class="xref" href="XiaWorld.CommandDrinkWater.html">CommandDrinkWater</a></div>
+      <div><a class="xref" href="XiaWorld.CommandEatFood.html">CommandEatFood</a></div>
+      <div><a class="xref" href="XiaWorld.CommandEatItem.html">CommandEatItem</a></div>
+      <div><a class="xref" href="XiaWorld.CommandEquipItem.html">CommandEquipItem</a></div>
+      <div><a class="xref" href="XiaWorld.CommandExplore.html">CommandExplore</a></div>
+      <div><a class="xref" href="XiaWorld.CommandFixBuilding.html">CommandFixBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.CommandGetFun.html">CommandGetFun</a></div>
+      <div><a class="xref" href="XiaWorld.CommandGoFishing.html">CommandGoFishing</a></div>
+      <div><a class="xref" href="XiaWorld.CommandGoMapExplore.html">CommandGoMapExplore</a></div>
+      <div><a class="xref" href="XiaWorld.CommandGoWishDimu.html">CommandGoWishDimu</a></div>
+      <div><a class="xref" href="XiaWorld.CommandGotoAndStay.html">CommandGotoAndStay</a></div>
+      <div><a class="xref" href="XiaWorld.CommandHarvest.html">CommandHarvest</a></div>
+      <div><a class="xref" href="XiaWorld.CommandHunting.html">CommandHunting</a></div>
+      <div><a class="xref" href="XiaWorld.CommandIamDemon.html">CommandIamDemon</a></div>
+      <div><a class="xref" href="XiaWorld.CommandJGTunShi.html">CommandJGTunShi</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMakeItem.html">CommandMakeItem</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMelting.html">CommandMelting</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMine.html">CommandMine</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMoveBuilding.html">CommandMoveBuilding</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMoveNpc.html">CommandMoveNpc</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMoveThingTo.html">CommandMoveThingTo</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMoveTo.html">CommandMoveTo</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMoveToBed.html">CommandMoveToBed</a></div>
+      <div><a class="xref" href="XiaWorld.CommandMulCount.html">CommandMulCount</a></div>
+      <div><a class="xref" href="XiaWorld.CommandOutFire.html">CommandOutFire</a></div>
+      <div><a class="xref" href="XiaWorld.CommandPaintCharm.html">CommandPaintCharm</a></div>
+      <div><a class="xref" href="XiaWorld.CommandPlant.html">CommandPlant</a></div>
+      <div><a class="xref" href="XiaWorld.CommandPracticeFood.html">CommandPracticeFood</a></div>
+      <div><a class="xref" href="XiaWorld.CommandReceiveApprentice.html">CommandReceiveApprentice</a></div>
+      <div><a class="xref" href="XiaWorld.CommandRefiningDan.html">CommandRefiningDan</a></div>
+      <div><a class="xref" href="XiaWorld.CommandRefiningFabao.html">CommandRefiningFabao</a></div>
+      <div><a class="xref" href="XiaWorld.CommandRemoveFloor.html">CommandRemoveFloor</a></div>
+      <div><a class="xref" href="XiaWorld.CommandRobBody.html">CommandRobBody</a></div>
+      <div><a class="xref" href="XiaWorld.CommandRobItem.html">CommandRobItem</a></div>
+      <div><a class="xref" href="XiaWorld.CommandSacrifice.html">CommandSacrifice</a></div>
+      <div><a class="xref" href="XiaWorld.CommandSimpleAction.html">CommandSimpleAction</a></div>
+      <div><a class="xref" href="XiaWorld.CommandSlaughter.html">CommandSlaughter</a></div>
+      <div><a class="xref" href="XiaWorld.CommandStudyThing.html">CommandStudyThing</a></div>
+      <div><a class="xref" href="XiaWorld.CommandSysFlag.html">CommandSysFlag</a></div>
+      <div><a class="xref" href="XiaWorld.CommandTakeRest.html">CommandTakeRest</a></div>
+      <div><a class="xref" href="XiaWorld.CommandTeachHim.html">CommandTeachHim</a></div>
+      <div><a class="xref" href="XiaWorld.CommandTreatHim.html">CommandTreatHim</a></div>
+      <div><a class="xref" href="XiaWorld.CommandTryTalk.html">CommandTryTalk</a></div>
+      <div><a class="xref" href="XiaWorld.CommandTuna.html">CommandTuna</a></div>
+      <div><a class="xref" href="XiaWorld.CommandWalkerHelp.html">CommandWalkerHelp</a></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_Command__ctor_" data-uid="XiaWorld.Command.#ctor*"></a>
+
+  <h3 id="XiaWorld_Command__ctor" data-uid="XiaWorld.Command.#ctor">
+  Command()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Command()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command__ctor_" data-uid="XiaWorld.Command.#ctor*"></a>
+
+  <h3 id="XiaWorld_Command__ctor_System_String_" data-uid="XiaWorld.Command.#ctor(System.String)">
+  Command(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Command(string classname = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>classname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_Command_EventOnFinished" data-uid="XiaWorld.Command.EventOnFinished">
+  EventOnFinished
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Action&lt;bool&gt; EventOnFinished</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_RPGBind" data-uid="XiaWorld.Command.RPGBind">
+  RPGBind
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RPGBind</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_SelectAddCommand" data-uid="XiaWorld.Command.SelectAddCommand">
+  SelectAddCommand
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool SelectAddCommand</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_SortV" data-uid="XiaWorld.Command.SortV">
+  SortV
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float SortV</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command__WP" data-uid="XiaWorld.Command._WP">
+  _WP
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ExParam _WP</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ExParam.html">ExParam</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command__WP0" data-uid="XiaWorld.Command._WP0">
+  _WP0
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ExParam _WP0</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ExParam.html">ExParam</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command__WP1" data-uid="XiaWorld.Command._WP1">
+  _WP1
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ExParam _WP1</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ExParam.html">ExParam</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command__WP2" data-uid="XiaWorld.Command._WP2">
+  _WP2
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ExParam _WP2</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ExParam.html">ExParam</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command__WP3" data-uid="XiaWorld.Command._WP3">
+  _WP3
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ExParam _WP3</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ExParam.html">ExParam</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command__icon" data-uid="XiaWorld.Command._icon">
+  _icon
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected string _icon</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_m_bDebugRemove" data-uid="XiaWorld.Command.m_bDebugRemove">
+  m_bDebugRemove
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool m_bDebugRemove</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_m_bFinished" data-uid="XiaWorld.Command.m_bFinished">
+  m_bFinished
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool m_bFinished</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_m_bValid" data-uid="XiaWorld.Command.m_bValid">
+  m_bValid
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool m_bValid</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_m_cKey" data-uid="XiaWorld.Command.m_cKey">
+  m_cKey
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int m_cKey</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_m_cLock" data-uid="XiaWorld.Command.m_cLock">
+  m_cLock
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LockTool m_cLock</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.LockTool.html">LockTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_m_lisWorkOn" data-uid="XiaWorld.Command.m_lisWorkOn">
+  m_lisWorkOn
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;int&gt; m_lisWorkOn</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_Command_m_nOwnerID" data-uid="XiaWorld.Command.m_nOwnerID">
+  m_nOwnerID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int m_nOwnerID</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_Command_ActDisable_" data-uid="XiaWorld.Command.ActDisable*"></a>
+
+  <h3 id="XiaWorld_Command_ActDisable" data-uid="XiaWorld.Command.ActDisable">
+  ActDisable
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ActDisable { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CommandType_" data-uid="XiaWorld.Command.CommandType*"></a>
+
+  <h3 id="XiaWorld_Command_CommandType" data-uid="XiaWorld.Command.CommandType">
+  CommandType
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string CommandType { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CreateTime_" data-uid="XiaWorld.Command.CreateTime*"></a>
+
+  <h3 id="XiaWorld_Command_CreateTime" data-uid="XiaWorld.Command.CreateTime">
+  CreateTime
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float CreateTime { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_DisCheckAct_" data-uid="XiaWorld.Command.DisCheckAct*"></a>
+
+  <h3 id="XiaWorld_Command_DisCheckAct" data-uid="XiaWorld.Command.DisCheckAct">
+  DisCheckAct
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DisCheckAct { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_GridKey_" data-uid="XiaWorld.Command.GridKey*"></a>
+
+  <h3 id="XiaWorld_Command_GridKey" data-uid="XiaWorld.Command.GridKey">
+  GridKey
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual int GridKey { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_HaveLocked_" data-uid="XiaWorld.Command.HaveLocked*"></a>
+
+  <h3 id="XiaWorld_Command_HaveLocked" data-uid="XiaWorld.Command.HaveLocked">
+  HaveLocked
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HaveLocked { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_ID_" data-uid="XiaWorld.Command.ID*"></a>
+
+  <h3 id="XiaWorld_Command_ID" data-uid="XiaWorld.Command.ID">
+  ID
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ID { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_Icon_" data-uid="XiaWorld.Command.Icon*"></a>
+
+  <h3 id="XiaWorld_Command_Icon" data-uid="XiaWorld.Command.Icon">
+  Icon
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Icon { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_IconGridKey_" data-uid="XiaWorld.Command.IconGridKey*"></a>
+
+  <h3 id="XiaWorld_Command_IconGridKey" data-uid="XiaWorld.Command.IconGridKey">
+  IconGridKey
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual int IconGridKey { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_IsLocked_" data-uid="XiaWorld.Command.IsLocked*"></a>
+
+  <h3 id="XiaWorld_Command_IsLocked" data-uid="XiaWorld.Command.IsLocked">
+  IsLocked
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsLocked { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_NoWait_" data-uid="XiaWorld.Command.NoWait*"></a>
+
+  <h3 id="XiaWorld_Command_NoWait" data-uid="XiaWorld.Command.NoWait">
+  NoWait
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual bool NoWait { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_OnlyWorkOn_" data-uid="XiaWorld.Command.OnlyWorkOn*"></a>
+
+  <h3 id="XiaWorld_Command_OnlyWorkOn" data-uid="XiaWorld.Command.OnlyWorkOn">
+  OnlyWorkOn
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool OnlyWorkOn { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_OwnerThing_" data-uid="XiaWorld.Command.OwnerThing*"></a>
+
+  <h3 id="XiaWorld_Command_OwnerThing" data-uid="XiaWorld.Command.OwnerThing">
+  OwnerThing
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Thing OwnerThing { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_Pos_" data-uid="XiaWorld.Command.Pos*"></a>
+
+  <h3 id="XiaWorld_Command_Pos" data-uid="XiaWorld.Command.Pos">
+  Pos
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 Pos { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_Priority_" data-uid="XiaWorld.Command.Priority*"></a>
+
+  <h3 id="XiaWorld_Command_Priority" data-uid="XiaWorld.Command.Priority">
+  Priority
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Priority { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_QuickCmdCount_" data-uid="XiaWorld.Command.QuickCmdCount*"></a>
+
+  <h3 id="XiaWorld_Command_QuickCmdCount" data-uid="XiaWorld.Command.QuickCmdCount">
+  QuickCmdCount
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual int QuickCmdCount { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_UseQuickFind_" data-uid="XiaWorld.Command.UseQuickFind*"></a>
+
+  <h3 id="XiaWorld_Command_UseQuickFind" data-uid="XiaWorld.Command.UseQuickFind">
+  UseQuickFind
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual bool UseQuickFind { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_WorkParam_" data-uid="XiaWorld.Command.WorkParam*"></a>
+
+  <h3 id="XiaWorld_Command_WorkParam" data-uid="XiaWorld.Command.WorkParam">
+  WorkParam
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public object WorkParam { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_WorkParam0_" data-uid="XiaWorld.Command.WorkParam0*"></a>
+
+  <h3 id="XiaWorld_Command_WorkParam0" data-uid="XiaWorld.Command.WorkParam0">
+  WorkParam0
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public object WorkParam0 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_WorkParam1_" data-uid="XiaWorld.Command.WorkParam1*"></a>
+
+  <h3 id="XiaWorld_Command_WorkParam1" data-uid="XiaWorld.Command.WorkParam1">
+  WorkParam1
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public object WorkParam1 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_WorkParam2_" data-uid="XiaWorld.Command.WorkParam2*"></a>
+
+  <h3 id="XiaWorld_Command_WorkParam2" data-uid="XiaWorld.Command.WorkParam2">
+  WorkParam2
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public object WorkParam2 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_WorkParam3_" data-uid="XiaWorld.Command.WorkParam3*"></a>
+
+  <h3 id="XiaWorld_Command_WorkParam3" data-uid="XiaWorld.Command.WorkParam3">
+  WorkParam3
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public object WorkParam3 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_def_" data-uid="XiaWorld.Command.def*"></a>
+
+  <h3 id="XiaWorld_Command_def" data-uid="XiaWorld.Command.def">
+  def
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CommandTypeDef def { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.CommandTypeDef.html">CommandTypeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_Command_AddWorkOn_" data-uid="XiaWorld.Command.AddWorkOn*"></a>
+
+  <h3 id="XiaWorld_Command_AddWorkOn_XiaWorld_Thing_" data-uid="XiaWorld.Command.AddWorkOn(XiaWorld.Thing)">
+  AddWorkOn(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddWorkOn(Thing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CheckCouldBeFind_" data-uid="XiaWorld.Command.CheckCouldBeFind*"></a>
+
+  <h3 id="XiaWorld_Command_CheckCouldBeFind_XiaWorld_Npc_" data-uid="XiaWorld.Command.CheckCouldBeFind(XiaWorld.Npc)">
+  CheckCouldBeFind(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckCouldBeFind(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CheckCouldBeFind_First_" data-uid="XiaWorld.Command.CheckCouldBeFind_First*"></a>
+
+  <h3 id="XiaWorld_Command_CheckCouldBeFind_First_XiaWorld_Npc_" data-uid="XiaWorld.Command.CheckCouldBeFind_First(XiaWorld.Npc)">
+  CheckCouldBeFind_First(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckCouldBeFind_First(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CheckCouldBeFind_Sec_" data-uid="XiaWorld.Command.CheckCouldBeFind_Sec*"></a>
+
+  <h3 id="XiaWorld_Command_CheckCouldBeFind_Sec_XiaWorld_Npc_System_Int32_" data-uid="XiaWorld.Command.CheckCouldBeFind_Sec(XiaWorld.Npc,System.Int32)">
+  CheckCouldBeFind_Sec(Npc, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckCouldBeFind_Sec(Npc npc, int cmdCounts)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>cmdCounts</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CheckPreCondition_" data-uid="XiaWorld.Command.CheckPreCondition*"></a>
+
+  <h3 id="XiaWorld_Command_CheckPreCondition_XiaWorld_Npc_" data-uid="XiaWorld.Command.CheckPreCondition(XiaWorld.Npc)">
+  CheckPreCondition(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual bool CheckPreCondition(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CheckRemoveAble_" data-uid="XiaWorld.Command.CheckRemoveAble*"></a>
+
+  <h3 id="XiaWorld_Command_CheckRemoveAble" data-uid="XiaWorld.Command.CheckRemoveAble">
+  CheckRemoveAble()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual bool CheckRemoveAble()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CheckTouchPath_" data-uid="XiaWorld.Command.CheckTouchPath*"></a>
+
+  <h3 id="XiaWorld_Command_CheckTouchPath_XiaWorld_Npc_XiaWorld_Thing_XiaWorld_g_emPathEndMode_" data-uid="XiaWorld.Command.CheckTouchPath(XiaWorld.Npc,XiaWorld.Thing,XiaWorld.g_emPathEndMode)">
+  CheckTouchPath(Npc, Thing, g_emPathEndMode)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>npc跟thing之间的寻路，thing有可能是有多格的
+thing为null代表thing是ownerthing</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CheckTouchPath(Npc npc, Thing thing = null, g_emPathEndMode mode = g_emPathEndMode.Touch)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>thing</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+    <dt><code>mode</code> <a class="xref" href="XiaWorld.g_emPathEndMode.html">g_emPathEndMode</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_ClearCreateTime_" data-uid="XiaWorld.Command.ClearCreateTime*"></a>
+
+  <h3 id="XiaWorld_Command_ClearCreateTime" data-uid="XiaWorld.Command.ClearCreateTime">
+  ClearCreateTime()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearCreateTime()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CouldBeFind_" data-uid="XiaWorld.Command.CouldBeFind*"></a>
+
+  <h3 id="XiaWorld_Command_CouldBeFind_XiaWorld_Npc_" data-uid="XiaWorld.Command.CouldBeFind(XiaWorld.Npc)">
+  CouldBeFind(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual bool CouldBeFind(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_CouldBeFindQuick_" data-uid="XiaWorld.Command.CouldBeFindQuick*"></a>
+
+  <h3 id="XiaWorld_Command_CouldBeFindQuick_XiaWorld_Npc_" data-uid="XiaWorld.Command.CouldBeFindQuick(XiaWorld.Npc)">
+  CouldBeFindQuick(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual bool CouldBeFindQuick(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_DebugFix_" data-uid="XiaWorld.Command.DebugFix*"></a>
+
+  <h3 id="XiaWorld_Command_DebugFix_XiaWorld_ILockUnit_" data-uid="XiaWorld.Command.DebugFix(XiaWorld.ILockUnit)">
+  DebugFix(ILockUnit)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DebugFix(ILockUnit owener)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>owener</code> <a class="xref" href="XiaWorld.ILockUnit.html">ILockUnit</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_FinishCommand_" data-uid="XiaWorld.Command.FinishCommand*"></a>
+
+  <h3 id="XiaWorld_Command_FinishCommand_System_Boolean_System_Boolean_System_Boolean_" data-uid="XiaWorld.Command.FinishCommand(System.Boolean,System.Boolean,System.Boolean)">
+  FinishCommand(bool, bool, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FinishCommand(bool del = false, bool debug = false, bool mustRemove = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>del</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>debug</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>mustRemove</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_GetDebugLog_" data-uid="XiaWorld.Command.GetDebugLog*"></a>
+
+  <h3 id="XiaWorld_Command_GetDebugLog" data-uid="XiaWorld.Command.GetDebugLog">
+  GetDebugLog()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetDebugLog()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_GetSaveData_" data-uid="XiaWorld.Command.GetSaveData*"></a>
+
+  <h3 id="XiaWorld_Command_GetSaveData" data-uid="XiaWorld.Command.GetSaveData">
+  GetSaveData()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override SL_CMD GetSaveData()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SaveLoad.SL_CMD.html">SL_CMD</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_Init_" data-uid="XiaWorld.Command.Init*"></a>
+
+  <h3 id="XiaWorld_Command_Init_XiaWorld_Thing_System_Object___" data-uid="XiaWorld.Command.Init(XiaWorld.Thing,System.Object[])">
+  Init(Thing, params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Init(Thing t, params object[] objs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+    <dt><code>objs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_InitParam_" data-uid="XiaWorld.Command.InitParam*"></a>
+
+  <h3 id="XiaWorld_Command_InitParam_XiaWorld_CommandTypeDef_" data-uid="XiaWorld.Command.InitParam(XiaWorld.CommandTypeDef)">
+  InitParam(CommandTypeDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void InitParam(CommandTypeDef def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.CommandTypeDef.html">CommandTypeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_IsValid_" data-uid="XiaWorld.Command.IsValid*"></a>
+
+  <h3 id="XiaWorld_Command_IsValid" data-uid="XiaWorld.Command.IsValid">
+  IsValid()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsValid()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_LoadSaveData_" data-uid="XiaWorld.Command.LoadSaveData*"></a>
+
+  <h3 id="XiaWorld_Command_LoadSaveData_XiaWorld_SaveLoad_SL_CMD_" data-uid="XiaWorld.Command.LoadSaveData(XiaWorld.SaveLoad.SL_CMD)">
+  LoadSaveData(SL_CMD)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void LoadSaveData(SL_CMD data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_CMD.html">SL_CMD</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_Lock_" data-uid="XiaWorld.Command.Lock*"></a>
+
+  <h3 id="XiaWorld_Command_Lock_XiaWorld_Thing_System_Int32_" data-uid="XiaWorld.Command.Lock(XiaWorld.Thing,System.Int32)">
+  Lock(Thing, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void Lock(Thing t, int count = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_OnAfterLoad_" data-uid="XiaWorld.Command.OnAfterLoad*"></a>
+
+  <h3 id="XiaWorld_Command_OnAfterLoad" data-uid="XiaWorld.Command.OnAfterLoad">
+  OnAfterLoad()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void OnAfterLoad()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_OnAfterLoad2_" data-uid="XiaWorld.Command.OnAfterLoad2*"></a>
+
+  <h3 id="XiaWorld_Command_OnAfterLoad2" data-uid="XiaWorld.Command.OnAfterLoad2">
+  OnAfterLoad2()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void OnAfterLoad2()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_OnFinished_" data-uid="XiaWorld.Command.OnFinished*"></a>
+
+  <h3 id="XiaWorld_Command_OnFinished_System_Boolean_" data-uid="XiaWorld.Command.OnFinished(System.Boolean)">
+  OnFinished(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnFinished(bool did)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>did</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_OnInit_" data-uid="XiaWorld.Command.OnInit*"></a>
+
+  <h3 id="XiaWorld_Command_OnInit_System_Object___" data-uid="XiaWorld.Command.OnInit(System.Object[])">
+  OnInit(params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnInit(params object[] objs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>objs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_OnInitParam_" data-uid="XiaWorld.Command.OnInitParam*"></a>
+
+  <h3 id="XiaWorld_Command_OnInitParam_XiaWorld_CommandTypeDef_" data-uid="XiaWorld.Command.OnInitParam(XiaWorld.CommandTypeDef)">
+  OnInitParam(CommandTypeDef)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void OnInitParam(CommandTypeDef def)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.CommandTypeDef.html">CommandTypeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_RefushCreateTime_" data-uid="XiaWorld.Command.RefushCreateTime*"></a>
+
+  <h3 id="XiaWorld_Command_RefushCreateTime_System_Single_" data-uid="XiaWorld.Command.RefushCreateTime(System.Single)">
+  RefushCreateTime(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RefushCreateTime(float add = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>add</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_RemoveIcon_" data-uid="XiaWorld.Command.RemoveIcon*"></a>
+
+  <h3 id="XiaWorld_Command_RemoveIcon" data-uid="XiaWorld.Command.RemoveIcon">
+  RemoveIcon()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveIcon()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_RemoveWorkOn_" data-uid="XiaWorld.Command.RemoveWorkOn*"></a>
+
+  <h3 id="XiaWorld_Command_RemoveWorkOn_XiaWorld_Thing_" data-uid="XiaWorld.Command.RemoveWorkOn(XiaWorld.Thing)">
+  RemoveWorkOn(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveWorkOn(Thing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_SetIcon_" data-uid="XiaWorld.Command.SetIcon*"></a>
+
+  <h3 id="XiaWorld_Command_SetIcon" data-uid="XiaWorld.Command.SetIcon">
+  SetIcon()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetIcon()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_StopAllLinkJob_" data-uid="XiaWorld.Command.StopAllLinkJob*"></a>
+
+  <h3 id="XiaWorld_Command_StopAllLinkJob" data-uid="XiaWorld.Command.StopAllLinkJob">
+  StopAllLinkJob()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void StopAllLinkJob()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_UnLock_" data-uid="XiaWorld.Command.UnLock*"></a>
+
+  <h3 id="XiaWorld_Command_UnLock_XiaWorld_Thing_System_Int32_" data-uid="XiaWorld.Command.UnLock(XiaWorld.Thing,System.Int32)">
+  UnLock(Thing, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void UnLock(Thing t, int count = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_Command_UnLockAllByOwner_" data-uid="XiaWorld.Command.UnLockAllByOwner*"></a>
+
+  <h3 id="XiaWorld_Command_UnLockAllByOwner_XiaWorld_Thing_" data-uid="XiaWorld.Command.UnLockAllByOwner(XiaWorld.Thing)">
+  UnLockAllByOwner(Thing)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnLockAllByOwner(Thing t)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>t</code> <a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,2059 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class TradeMgr | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class TradeMgr | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.TradeMgr">
+
+
+
+  <h1 id="XiaWorld_TradeMgr" data-uid="XiaWorld.TradeMgr" class="text-break">
+Class TradeMgr  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class TradeMgr : IManagerModule_LoopInterval&lt;TradeMgr&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="IManagerModule.html">IManagerModule</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval.html">IManagerModule_LoopInterval</a></div>
+      <div><a class="xref" href="IManagerModule_LoopInterval-1.html">IManagerModule_LoopInterval</a>&lt;<a class="xref" href="XiaWorld.TradeMgr.html">TradeMgr</a>&gt;</div>
+      <div><span class="xref">TradeMgr</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_TradeMgr_ANIMAL_BOX_ITEM" data-uid="XiaWorld.TradeMgr.ANIMAL_BOX_ITEM">
+  ANIMAL_BOX_ITEM
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string ANIMAL_BOX_ITEM = &quot;Item_AnimalBox&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_TradeMgr_AuctionDefs" data-uid="XiaWorld.TradeMgr.AuctionDefs">
+  AuctionDefs
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DefLoaderT&lt;TradeAuctionDefs, TradeAuction, string&gt; AuctionDefs</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="DefLoaderT-3.html">DefLoaderT</a>&lt;<a class="xref" href="XiaWorld.TradeAuctionDefs.html">TradeAuctionDefs</a>, <a class="xref" href="XiaWorld.TradeAuction.html">TradeAuction</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_TradeMgr_MODULE_OPEN" data-uid="XiaWorld.TradeMgr.MODULE_OPEN">
+  MODULE_OPEN
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool MODULE_OPEN</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_TradeMgr_SchoolTask" data-uid="XiaWorld.TradeMgr.SchoolTask">
+  SchoolTask
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SchoolTaskData SchoolTask</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolTaskData.html">SchoolTaskData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_TradeMgr_SchoolTrade" data-uid="XiaWorld.TradeMgr.SchoolTrade">
+  SchoolTrade
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SchoolTradeData SchoolTrade</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolTradeData.html">SchoolTradeData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_TradeMgr_Tendency" data-uid="XiaWorld.TradeMgr.Tendency">
+  Tendency
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;int, SchoolTendency&gt; Tendency</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="XiaWorld.SchoolTendency.html">SchoolTendency</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_TradeMgr_WalkTrader" data-uid="XiaWorld.TradeMgr.WalkTrader">
+  WalkTrader
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public WalkTraderData WalkTrader</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.WalkTraderData.html">WalkTraderData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_TradeMgr_default_rule" data-uid="XiaWorld.TradeMgr.default_rule">
+  default_rule
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradeRuleDef default_rule</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradeRuleDef.html">TradeRuleDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_TradeMgr_default_walkdef" data-uid="XiaWorld.TradeMgr.default_walkdef">
+  default_walkdef
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradeWalkDef default_walkdef</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradeWalkDef.html">TradeWalkDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_TradeMgr_Auction_" data-uid="XiaWorld.TradeMgr.Auction*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_Auction" data-uid="XiaWorld.TradeMgr.Auction">
+  Auction
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AuctionData Auction { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_FriendPoint_Global_Scale_" data-uid="XiaWorld.TradeMgr.FriendPoint_Global_Scale*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_FriendPoint_Global_Scale" data-uid="XiaWorld.TradeMgr.FriendPoint_Global_Scale">
+  FriendPoint_Global_Scale
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float FriendPoint_Global_Scale { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_IsLoadSetting_" data-uid="XiaWorld.TradeMgr.IsLoadSetting*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_IsLoadSetting" data-uid="XiaWorld.TradeMgr.IsLoadSetting">
+  IsLoadSetting
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool IsLoadSetting { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_LoopInterval_" data-uid="XiaWorld.TradeMgr.LoopInterval*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_LoopInterval" data-uid="XiaWorld.TradeMgr.LoopInterval">
+  LoopInterval
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override float LoopInterval { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_NoFightMap_" data-uid="XiaWorld.TradeMgr.NoFightMap*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_NoFightMap" data-uid="XiaWorld.TradeMgr.NoFightMap">
+  NoFightMap
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool NoFightMap { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_NoFresh_" data-uid="XiaWorld.TradeMgr.NoFresh*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_NoFresh" data-uid="XiaWorld.TradeMgr.NoFresh">
+  NoFresh
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool NoFresh { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_NoRPG_" data-uid="XiaWorld.TradeMgr.NoRPG*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_NoRPG" data-uid="XiaWorld.TradeMgr.NoRPG">
+  NoRPG
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool NoRPG { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_Price_Global_Scale_" data-uid="XiaWorld.TradeMgr.Price_Global_Scale*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_Price_Global_Scale" data-uid="XiaWorld.TradeMgr.Price_Global_Scale">
+  Price_Global_Scale
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Price_Global_Scale { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_TradeMgr_AddGlobalFriendPoint_" data-uid="XiaWorld.TradeMgr.AddGlobalFriendPoint*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_AddGlobalFriendPoint_System_Int32_" data-uid="XiaWorld.TradeMgr.AddGlobalFriendPoint(System.Int32)">
+  AddGlobalFriendPoint(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddGlobalFriendPoint(int fp)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_AddNpc_" data-uid="XiaWorld.TradeMgr.AddNpc*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_AddNpc_System_Int32_XiaWorld_g_emNpcRichLable_XiaWorld_Fight_g_emFightCamp_System_Action_XiaWorld_Npc__System_Action_XiaWorld_Npc__" data-uid="XiaWorld.TradeMgr.AddNpc(System.Int32,XiaWorld.g_emNpcRichLable,XiaWorld.Fight.g_emFightCamp,System.Action{XiaWorld.Npc},System.Action{XiaWorld.Npc})">
+  AddNpc(int, g_emNpcRichLable, g_emFightCamp, Action&lt;Npc&gt;, Action&lt;Npc&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc AddNpc(int gLevel, g_emNpcRichLable rich, g_emFightCamp camp, Action&lt;Npc&gt; beforeEqupt, Action&lt;Npc&gt; afterEqupt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>gLevel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>rich</code> <a class="xref" href="XiaWorld.g_emNpcRichLable.html">g_emNpcRichLable</a></dt>
+    <dd></dd>
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+    <dt><code>beforeEqupt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>afterEqupt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="XiaWorld.Npc.html">Npc</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_AfterLoad_" data-uid="XiaWorld.TradeMgr.AfterLoad*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_AfterLoad_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.TradeMgr.AfterLoad(XiaWorld.SaveLoad.SL_GAME)">
+  AfterLoad(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void AfterLoad(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_Change2FightMap_" data-uid="XiaWorld.TradeMgr.Change2FightMap*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_Change2FightMap_System_String_" data-uid="XiaWorld.TradeMgr.Change2FightMap(System.String)">
+  Change2FightMap(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Change2FightMap(string place)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_CheckCondition_" data-uid="XiaWorld.TradeMgr.CheckCondition*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_CheckCondition_XiaWorld_TradeCondition_System_Int32_" data-uid="XiaWorld.TradeMgr.CheckCondition(XiaWorld.TradeCondition,System.Int32)">
+  CheckCondition(TradeCondition, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckCondition(TradeCondition condition, int school)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>condition</code> <a class="xref" href="XiaWorld.TradeCondition.html">TradeCondition</a></dt>
+    <dd></dd>
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_CreateTradeItem_" data-uid="XiaWorld.TradeMgr.CreateTradeItem*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_CreateTradeItem_XiaWorld_TradeItem_System_Int32_" data-uid="XiaWorld.TradeMgr.CreateTradeItem(XiaWorld.TradeItem,System.Int32)">
+  CreateTradeItem(TradeItem, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing CreateTradeItem(TradeItem tradeItem, int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tradeItem</code> <a class="xref" href="XiaWorld.TradeItem.html">TradeItem</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_Destroy_" data-uid="XiaWorld.TradeMgr.Destroy*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_Destroy" data-uid="XiaWorld.TradeMgr.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_EventEnter_" data-uid="XiaWorld.TradeMgr.EventEnter*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_EventEnter_System_Int32_System_Int32_System_Int32_" data-uid="XiaWorld.TradeMgr.EventEnter(System.Int32,System.Int32,System.Int32)">
+  EventEnter(int, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void EventEnter(int EventID, int school1, int school2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>EventID</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>school1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>school2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetAuction_" data-uid="XiaWorld.TradeMgr.GetAuction*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetAuction_System_String_" data-uid="XiaWorld.TradeMgr.GetAuction(System.String)">
+  GetAuction(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AuctionData GetAuction(string aname)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>aname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.AuctionData.html">AuctionData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetBuyPriceReduce_" data-uid="XiaWorld.TradeMgr.GetBuyPriceReduce*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetBuyPriceReduce" data-uid="XiaWorld.TradeMgr.GetBuyPriceReduce">
+  GetBuyPriceReduce()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetBuyPriceReduce()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetGoodPool_" data-uid="XiaWorld.TradeMgr.GetGoodPool*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetGoodPool_System_String_" data-uid="XiaWorld.TradeMgr.GetGoodPool(System.String)">
+  GetGoodPool(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradeGoodPoolDef GetGoodPool(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradeGoodPoolDef.html">TradeGoodPoolDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetItemDescript_" data-uid="XiaWorld.TradeMgr.GetItemDescript*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetItemDescript_System_String_" data-uid="XiaWorld.TradeMgr.GetItemDescript(System.String)">
+  GetItemDescript(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string[] GetItemDescript(string itemName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>itemName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetPlayerTradeInfo_" data-uid="XiaWorld.TradeMgr.GetPlayerTradeInfo*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetPlayerTradeInfo" data-uid="XiaWorld.TradeMgr.GetPlayerTradeInfo">
+  GetPlayerTradeInfo()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlayerTradeItemInfo GetPlayerTradeInfo()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.PlayerTradeItemInfo.html">PlayerTradeItemInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetPrice_" data-uid="XiaWorld.TradeMgr.GetPrice*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetPrice_System_String_XiaWorld_TradeItem_" data-uid="XiaWorld.TradeMgr.GetPrice(System.String,XiaWorld.TradeItem)">
+  GetPrice(string, TradeItem)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradePrice_Base GetPrice(string price, TradeItem item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>price</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="XiaWorld.TradeItem.html">TradeItem</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradePrice_Base.html">TradePrice_Base</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetPrice_" data-uid="XiaWorld.TradeMgr.GetPrice*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetPrice_XiaWorld_TradePriceDef_XiaWorld_TradeItem_" data-uid="XiaWorld.TradeMgr.GetPrice(XiaWorld.TradePriceDef,XiaWorld.TradeItem)">
+  GetPrice(TradePriceDef, TradeItem)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradePrice_Base GetPrice(TradePriceDef def, TradeItem item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>def</code> <a class="xref" href="XiaWorld.TradePriceDef.html">TradePriceDef</a></dt>
+    <dd></dd>
+    <dt><code>item</code> <a class="xref" href="XiaWorld.TradeItem.html">TradeItem</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradePrice_Base.html">TradePrice_Base</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetPriceDef_" data-uid="XiaWorld.TradeMgr.GetPriceDef*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetPriceDef_System_String_" data-uid="XiaWorld.TradeMgr.GetPriceDef(System.String)">
+  GetPriceDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradePriceDef GetPriceDef(string price)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>price</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradePriceDef.html">TradePriceDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetSchoolTrade_" data-uid="XiaWorld.TradeMgr.GetSchoolTrade*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetSchoolTrade_System_Int32_" data-uid="XiaWorld.TradeMgr.GetSchoolTrade(System.Int32)">
+  GetSchoolTrade(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SchoolTradeData.Data GetSchoolTrade(int school)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolTradeData.html">SchoolTradeData</a>.<a class="xref" href="XiaWorld.SchoolTradeData.Data.html">Data</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetSchoolTradeDef_" data-uid="XiaWorld.TradeMgr.GetSchoolTradeDef*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetSchoolTradeDef_System_Int32_" data-uid="XiaWorld.TradeMgr.GetSchoolTradeDef(System.Int32)">
+  GetSchoolTradeDef(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SchoolTradeDef GetSchoolTradeDef(int school)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolTradeDef.html">SchoolTradeDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetTalkDef_" data-uid="XiaWorld.TradeMgr.GetTalkDef*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetTalkDef_System_String_" data-uid="XiaWorld.TradeMgr.GetTalkDef(System.String)">
+  GetTalkDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradeTalkDef GetTalkDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradeTalkDef.html">TradeTalkDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetTaskDef_" data-uid="XiaWorld.TradeMgr.GetTaskDef*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetTaskDef_System_String_" data-uid="XiaWorld.TradeMgr.GetTaskDef(System.String)">
+  GetTaskDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradeTaskDef GetTaskDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradeTaskDef.html">TradeTaskDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetTendency_" data-uid="XiaWorld.TradeMgr.GetTendency*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetTendency_System_Int32_" data-uid="XiaWorld.TradeMgr.GetTendency(System.Int32)">
+  GetTendency(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SchoolTendency GetTendency(int school)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolTendency.html">SchoolTendency</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetTradeCount_" data-uid="XiaWorld.TradeMgr.GetTradeCount*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetTradeCount_System_String_" data-uid="XiaWorld.TradeMgr.GetTradeCount(System.String)">
+  GetTradeCount(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SchoolTradeCountDef GetTradeCount(string tcName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tcName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SchoolTradeCountDef.html">SchoolTradeCountDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetTradeDropKey_" data-uid="XiaWorld.TradeMgr.GetTradeDropKey*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetTradeDropKey_System_Collections_Generic_List_XiaWorld_TradeMgr_TradeStackInfo__System_Collections_Generic_List_XiaWorld_AreaTrade__System_String_System_Int32_System_Int32_" data-uid="XiaWorld.TradeMgr.GetTradeDropKey(System.Collections.Generic.List{XiaWorld.TradeMgr.TradeStackInfo},System.Collections.Generic.List{XiaWorld.AreaTrade},System.String,System.Int32,System.Int32)">
+  GetTradeDropKey(List&lt;TradeStackInfo&gt;, List&lt;AreaTrade&gt;, string, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void GetTradeDropKey(List&lt;TradeMgr.TradeStackInfo&gt; keys, List&lt;AreaTrade&gt; lstTradeArea, string stackdefName = null, int count = 0, int stackcount = 1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>keys</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.TradeMgr.html">TradeMgr</a>.<a class="xref" href="XiaWorld.TradeMgr.TradeStackInfo.html">TradeStackInfo</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>lstTradeArea</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.AreaTrade.html">AreaTrade</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>stackdefName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>stackcount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetTradeRule_" data-uid="XiaWorld.TradeMgr.GetTradeRule*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetTradeRule_System_String_" data-uid="XiaWorld.TradeMgr.GetTradeRule(System.String)">
+  GetTradeRule(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradeRuleDef GetTradeRule(string ruleName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>ruleName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradeRuleDef.html">TradeRuleDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_GetWalkTradeDef_" data-uid="XiaWorld.TradeMgr.GetWalkTradeDef*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_GetWalkTradeDef_System_String_" data-uid="XiaWorld.TradeMgr.GetWalkTradeDef(System.String)">
+  GetWalkTradeDef(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TradeWalkDef GetWalkTradeDef(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.TradeWalkDef.html">TradeWalkDef</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_Init_" data-uid="XiaWorld.TradeMgr.Init*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_Init" data-uid="XiaWorld.TradeMgr.Init">
+  Init()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Init()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_IsPlaceOpenBoard_" data-uid="XiaWorld.TradeMgr.IsPlaceOpenBoard*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_IsPlaceOpenBoard_System_String_System_Int32_" data-uid="XiaWorld.TradeMgr.IsPlaceOpenBoard(System.String,System.Int32)">
+  IsPlaceOpenBoard(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsPlaceOpenBoard(string place, int school)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>place</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_IsPlaceOpenBoard_" data-uid="XiaWorld.TradeMgr.IsPlaceOpenBoard*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_IsPlaceOpenBoard_XiaWorld_PlaceDef_System_Int32_" data-uid="XiaWorld.TradeMgr.IsPlaceOpenBoard(XiaWorld.PlaceDef,System.Int32)">
+  IsPlaceOpenBoard(PlaceDef, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsPlaceOpenBoard(PlaceDef placedef, int school)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>placedef</code> <a class="xref" href="XiaWorld.PlaceDef.html">PlaceDef</a></dt>
+    <dd></dd>
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_IsSchoolValid_" data-uid="XiaWorld.TradeMgr.IsSchoolValid*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_IsSchoolValid_System_Int32_" data-uid="XiaWorld.TradeMgr.IsSchoolValid(System.Int32)">
+  IsSchoolValid(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsSchoolValid(int school)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_Load_" data-uid="XiaWorld.TradeMgr.Load*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_Load_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.TradeMgr.Load(XiaWorld.SaveLoad.SL_GAME)">
+  Load(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IEnumerator Load(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_LoadSetting_" data-uid="XiaWorld.TradeMgr.LoadSetting*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_LoadSetting" data-uid="XiaWorld.TradeMgr.LoadSetting">
+  LoadSetting()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void LoadSetting()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_OnStep_" data-uid="XiaWorld.TradeMgr.OnStep*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_OnStep_System_Single_" data-uid="XiaWorld.TradeMgr.OnStep(System.Single)">
+  OnStep(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnStep(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_RandomBuy_" data-uid="XiaWorld.TradeMgr.RandomBuy*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_RandomBuy_System_Single_System_Single_System_Int32_XiaWorld_Npc_" data-uid="XiaWorld.TradeMgr.RandomBuy(System.Single,System.Single,System.Int32,XiaWorld.Npc)">
+  RandomBuy(float, float, int, Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RandomBuy(float rate, float minWantValue, int school, Npc traderNpc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>rate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>minWantValue</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>traderNpc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_RandomStartTask_" data-uid="XiaWorld.TradeMgr.RandomStartTask*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_RandomStartTask_System_Collections_Generic_List_XiaWorld_TradeTask2Random__System_Int32_System_Int32_" data-uid="XiaWorld.TradeMgr.RandomStartTask(System.Collections.Generic.List{XiaWorld.TradeTask2Random},System.Int32,System.Int32)">
+  RandomStartTask(List&lt;TradeTask2Random&gt;, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RandomStartTask(List&lt;TradeTask2Random&gt; tasks, int school1, int eventOther)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tasks</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.TradeTask2Random.html">TradeTask2Random</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>school1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>eventOther</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_ReducePriceReduce_" data-uid="XiaWorld.TradeMgr.ReducePriceReduce*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_ReducePriceReduce_System_Single_" data-uid="XiaWorld.TradeMgr.ReducePriceReduce(System.Single)">
+  ReducePriceReduce(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ReducePriceReduce(float reduce)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>reduce</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_Save_" data-uid="XiaWorld.TradeMgr.Save*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_Save_XiaWorld_SaveLoad_SL_GAME_" data-uid="XiaWorld.TradeMgr.Save(XiaWorld.SaveLoad.SL_GAME)">
+  Save(SL_GAME)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Save(SL_GAME data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="XiaWorld.SaveLoad.SL_GAME.html">SL_GAME</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_SchoolRelationChange_" data-uid="XiaWorld.TradeMgr.SchoolRelationChange*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_SchoolRelationChange_System_Int32_System_Single_" data-uid="XiaWorld.TradeMgr.SchoolRelationChange(System.Int32,System.Single)">
+  SchoolRelationChange(int, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SchoolRelationChange(int school, float value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>school</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_SetBuyPriceReduce_" data-uid="XiaWorld.TradeMgr.SetBuyPriceReduce*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_SetBuyPriceReduce_System_Single_" data-uid="XiaWorld.TradeMgr.SetBuyPriceReduce(System.Single)">
+  SetBuyPriceReduce(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetBuyPriceReduce(float reduce)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>reduce</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_ShowUp_" data-uid="XiaWorld.TradeMgr.ShowUp*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_ShowUp_XiaWorld_Npc_XiaWorld_Fight_g_emFightCamp_" data-uid="XiaWorld.TradeMgr.ShowUp(XiaWorld.Npc,XiaWorld.Fight.g_emFightCamp)">
+  ShowUp(Npc, g_emFightCamp)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ShowUp(Npc npc, g_emFightCamp camp = g_emFightCamp.None)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_TradeMgr_Step_" data-uid="XiaWorld.TradeMgr.Step*"></a>
+
+  <h3 id="XiaWorld_TradeMgr_Step_System_Single_" data-uid="XiaWorld.TradeMgr.Step(System.Single)">
+  Step(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Step(float dt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

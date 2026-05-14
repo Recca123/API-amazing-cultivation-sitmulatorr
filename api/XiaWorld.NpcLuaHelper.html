@@ -1,0 +1,3331 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class NpcLuaHelper | XiaWorld </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class NpcLuaHelper | XiaWorld ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="XiaWorld">
+            XiaWorld
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled="" placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="XiaWorld.NpcLuaHelper">
+
+
+
+  <h1 id="XiaWorld_NpcLuaHelper" data-uid="XiaWorld.NpcLuaHelper" class="text-break">
+Class NpcLuaHelper  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="XiaWorld.html">XiaWorld</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class NpcLuaHelper : ThingLuaHelperBase</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="XiaWorld.ThingLuaHelperBase.html">ThingLuaHelperBase</a></div>
+      <div><span class="xref">NpcLuaHelper</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_test">ThingLuaHelperBase.test</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_GetFlag_System_Int32_">ThingLuaHelperBase.GetFlag(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_SetFlag_System_Int32_System_Int32_">ThingLuaHelperBase.SetFlag(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_ShowMsgBox_System_String_System_String_">ThingLuaHelperBase.ShowMsgBox(string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_RandomInt_System_Int32_System_Int32_">ThingLuaHelperBase.RandomInt(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_RandomFloat_System_Single_System_Single_">ThingLuaHelperBase.RandomFloat(float, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_GetSchoolName_System_Int32_">ThingLuaHelperBase.GetSchoolName(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_UnLockOldGong">ThingLuaHelperBase.UnLockOldGong()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_UnLockGong_System_String_">ThingLuaHelperBase.UnLockGong(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_AddJoiners_System_Int32_System_Int32_System_Single_System_Single_System_Single_System_Single_System_Single_System_Single_System_String_">ThingLuaHelperBase.AddJoiners(int, int, float, float, float, float, float, float, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_AddEnemy_System_Int32_System_Single_System_Int32_System_Single_System_String_System_String_">ThingLuaHelperBase.AddEnemy(int, float, int, float, string, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_AddYaoShou_System_String_System_Int32_System_Int32_System_Single_System_String_">ThingLuaHelperBase.AddYaoShou(string, int, int, float, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_AddManyYaoShou_System_String_System_Int32_System_Int32_System_Single_System_String_">ThingLuaHelperBase.AddManyYaoShou(string, int, int, float, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_HasSecret_System_Int32_">ThingLuaHelperBase.HasSecret(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_GetSchoolScore_System_Int32_">ThingLuaHelperBase.GetSchoolScore(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_GetSchoolRank_System_Int32_">ThingLuaHelperBase.GetSchoolRank(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_GetSchoolRelation_System_Int32_">ThingLuaHelperBase.GetSchoolRelation(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_AddSecret_System_Int32_">ThingLuaHelperBase.AddSecret(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_AddSecretFromCache_System_Collections_Generic_List_System_Int32__">ThingLuaHelperBase.AddSecretFromCache(List&lt;int&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_UnLockPlace_System_String_">ThingLuaHelperBase.UnLockPlace(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_OpenPlaceLinks_System_String_">ThingLuaHelperBase.OpenPlaceLinks(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_UnLockRandomChild_System_String_System_Int32_">ThingLuaHelperBase.UnLockRandomChild(string, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_UnLockPlaceFromCache_System_Collections_Generic_List_System_String__">ThingLuaHelperBase.UnLockPlaceFromCache(List&lt;string&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_UnLockPlaceFromSchool_System_Int32_">ThingLuaHelperBase.UnLockPlaceFromSchool(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_GetRoomFengshui">ThingLuaHelperBase.GetRoomFengshui()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropAwardItem_System_String_System_Int32_System_String_System_Int32_System_Single_">ThingLuaHelperBase.DropAwardItem(string, int, string, int, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropRandomItem_System_String_System_Int32_System_Int32_System_Boolean_">ThingLuaHelperBase.DropRandomItem(string, int, int, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropEsoteric_System_String_">ThingLuaHelperBase.DropEsoteric(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropEsotericCustomize_System_String_System_Int32_System_Int32_System_Single_System_Int32_System_Int32_System_String_">ThingLuaHelperBase.DropEsotericCustomize(string, int, int, float, int, int, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_HasOldSchoolFabao">ThingLuaHelperBase.HasOldSchoolFabao()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropOldSchoolFabao">ThingLuaHelperBase.DropOldSchoolFabao()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropFabao_System_Int32_System_String_System_String_System_String_System_String_System_Single_System_Int32_System_Int32_">ThingLuaHelperBase.DropFabao(int, string, string, string, string, float, int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropSuperPartItem_System_String_">ThingLuaHelperBase.DropSuperPartItem(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_RandomOldSchoolNpcName">ThingLuaHelperBase.RandomOldSchoolNpcName()</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_RemoveOldSchoolNpcName_System_String_">ThingLuaHelperBase.RemoveOldSchoolNpcName(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropSpell_System_Int32_System_String_System_Single_">ThingLuaHelperBase.DropSpell(int, string, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropAwardItemFromCache_System_Collections_Generic_List_XiaWorld_DropItemData__System_Int32_System_Int32_">ThingLuaHelperBase.DropAwardItemFromCache(List&lt;DropItemData&gt;, int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="XiaWorld.ThingLuaHelperBase.html#XiaWorld_ThingLuaHelperBase_DropEsotericFromCache_System_Collections_Generic_List_XiaWorld_DropItemData__System_Int32_System_Int32_">ThingLuaHelperBase.DropEsotericFromCache(List&lt;DropItemData&gt;, int, int)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="XiaWorld_NpcLuaHelper__ctor_" data-uid="XiaWorld.NpcLuaHelper.#ctor*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper__ctor_XiaWorld_Npc_" data-uid="XiaWorld.NpcLuaHelper.#ctor(XiaWorld.Npc)">
+  NpcLuaHelper(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public NpcLuaHelper(Npc npc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>npc</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="XiaWorld_NpcLuaHelper_jump" data-uid="XiaWorld.NpcLuaHelper.jump">
+  jump
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool jump</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcLuaHelper_place" data-uid="XiaWorld.NpcLuaHelper.place">
+  place
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string place</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="XiaWorld_NpcLuaHelper_secret" data-uid="XiaWorld.NpcLuaHelper.secret">
+  secret
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SecretData secret</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.SecretData.html">SecretData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="XiaWorld_NpcLuaHelper_npcObj_" data-uid="XiaWorld.NpcLuaHelper.npcObj*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_npcObj" data-uid="XiaWorld.NpcLuaHelper.npcObj">
+  npcObj
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Npc npcObj { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_thing_" data-uid="XiaWorld.NpcLuaHelper.thing*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_thing" data-uid="XiaWorld.NpcLuaHelper.thing">
+  thing
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override Thing thing { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Thing.html">Thing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddDamage_" data-uid="XiaWorld.NpcLuaHelper.AddDamage*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddDamage_System_String_System_String_System_Single_System_String_" data-uid="XiaWorld.NpcLuaHelper.AddDamage(System.String,System.String,System.Single,System.String)">
+  AddDamage(string, string, float, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddDamage(string name, string partname, float p = 0.5, string from = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>partname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>from</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddDamageRandomPart_" data-uid="XiaWorld.NpcLuaHelper.AddDamageRandomPart*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddDamageRandomPart_System_Int32_System_String_System_Single_System_String_" data-uid="XiaWorld.NpcLuaHelper.AddDamageRandomPart(System.Int32,System.String,System.Single,System.String)">
+  AddDamageRandomPart(int, string, float, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddDamageRandomPart(int kind, string name, float p = 0.5, string from = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>from</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddDamgeFromCache_" data-uid="XiaWorld.NpcLuaHelper.AddDamgeFromCache*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddDamgeFromCache_System_Collections_Generic_List_XiaWorld_NpcDamagePackUnit__System_Int32_System_Single_System_String_" data-uid="XiaWorld.NpcLuaHelper.AddDamgeFromCache(System.Collections.Generic.List{XiaWorld.NpcDamagePackUnit},System.Int32,System.Single,System.String)">
+  AddDamgeFromCache(List&lt;NpcDamagePackUnit&gt;, int, float, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddDamgeFromCache(List&lt;NpcDamagePackUnit&gt; cache, int maxcount = 1, float p = 0.5, string from = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cache</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.NpcDamagePackUnit.html">NpcDamagePackUnit</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>maxcount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>p</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>from</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddFaith_" data-uid="XiaWorld.NpcLuaHelper.AddFaith*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddFaith_System_Single_" data-uid="XiaWorld.NpcLuaHelper.AddFaith(System.Single)">
+  AddFaith(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddFaith(float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddGodPopulation_" data-uid="XiaWorld.NpcLuaHelper.AddGodPopulation*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddGodPopulation_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.AddGodPopulation(System.Int32)">
+  AddGodPopulation(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddGodPopulation(int n)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>n</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddGongBySense_" data-uid="XiaWorld.NpcLuaHelper.AddGongBySense*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddGongBySense" data-uid="XiaWorld.NpcLuaHelper.AddGongBySense">
+  AddGongBySense()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddGongBySense()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddMemery_" data-uid="XiaWorld.NpcLuaHelper.AddMemery*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddMemery_System_String_" data-uid="XiaWorld.NpcLuaHelper.AddMemery(System.String)">
+  AddMemery(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddMemery(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddModifier_" data-uid="XiaWorld.NpcLuaHelper.AddModifier*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddModifier_System_String_System_Boolean_" data-uid="XiaWorld.NpcLuaHelper.AddModifier(System.String,System.Boolean)">
+  AddModifier(string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModifierBase AddModifier(string name, bool lockjob = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>lockjob</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.Modifier.ModifierBase.html">ModifierBase</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddMsg_" data-uid="XiaWorld.NpcLuaHelper.AddMsg*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddMsg_System_String_System_Object___" data-uid="XiaWorld.NpcLuaHelper.AddMsg(System.String,System.Object[])">
+  AddMsg(string, params object[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddMsg(string txt, params object[] objs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>objs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddPenalty_" data-uid="XiaWorld.NpcLuaHelper.AddPenalty*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddPenalty_System_Single_" data-uid="XiaWorld.NpcLuaHelper.AddPenalty(System.Single)">
+  AddPenalty(float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddPenalty(float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddPracticeResource_" data-uid="XiaWorld.NpcLuaHelper.AddPracticeResource*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddPracticeResource_System_String_System_Single_" data-uid="XiaWorld.NpcLuaHelper.AddPracticeResource(System.String,System.Single)">
+  AddPracticeResource(string, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddPracticeResource(string typename, float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>typename</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddQuenchingItem_" data-uid="XiaWorld.NpcLuaHelper.AddQuenchingItem*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddQuenchingItem_System_String_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.AddQuenchingItem(System.String,System.Int32)">
+  AddQuenchingItem(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddQuenchingItem(string name, int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddQuenchingMethod_" data-uid="XiaWorld.NpcLuaHelper.AddQuenchingMethod*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddQuenchingMethod_System_String_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.AddQuenchingMethod(System.String,System.Int32)">
+  AddQuenchingMethod(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AddQuenchingMethod(string name, int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddRandomTitle_" data-uid="XiaWorld.NpcLuaHelper.AddRandomTitle*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddRandomTitle_System_Int32_System_String_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.AddRandomTitle(System.Int32,System.String,System.Int32)">
+  AddRandomTitle(int, string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddRandomTitle(int mode = -1, string desc = null, int level = 4)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mode</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>desc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>level</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddSchoolRelation_" data-uid="XiaWorld.NpcLuaHelper.AddSchoolRelation*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddSchoolRelation_System_Int32_System_Single_" data-uid="XiaWorld.NpcLuaHelper.AddSchoolRelation(System.Int32,System.Single)">
+  AddSchoolRelation(int, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddSchoolRelation(int id, float value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddSchoolScore_" data-uid="XiaWorld.NpcLuaHelper.AddSchoolScore*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddSchoolScore_System_Int32_System_Single_" data-uid="XiaWorld.NpcLuaHelper.AddSchoolScore(System.Int32,System.Single)">
+  AddSchoolScore(int, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddSchoolScore(int type, float v)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddTitle_" data-uid="XiaWorld.NpcLuaHelper.AddTitle*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddTitle_System_String_System_String_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.AddTitle(System.String,System.String,System.Int32)">
+  AddTitle(string, string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddTitle(string name, string desc = null, int level = 4)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>desc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>level</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_AddTreeExp_" data-uid="XiaWorld.NpcLuaHelper.AddTreeExp*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_AddTreeExp_System_Single_System_Boolean_" data-uid="XiaWorld.NpcLuaHelper.AddTreeExp(System.Single,System.Boolean)">
+  AddTreeExp(float, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddTreeExp(float v, bool immediate = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>v</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>immediate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_BindEffect_" data-uid="XiaWorld.NpcLuaHelper.BindEffect*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_BindEffect_System_Int32_System_String_System_Single_" data-uid="XiaWorld.NpcLuaHelper.BindEffect(System.Int32,System.String,System.Single)">
+  BindEffect(int, string, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GameObject BindEffect(int id, string bip, float autodestory = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>bip</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>autodestory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">GameObject</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_BindEffect_" data-uid="XiaWorld.NpcLuaHelper.BindEffect*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_BindEffect_System_String_System_String_System_Single_" data-uid="XiaWorld.NpcLuaHelper.BindEffect(System.String,System.String,System.Single)">
+  BindEffect(string, string, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GameObject BindEffect(string path, string bip, float autodestory = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>bip</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>autodestory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">GameObject</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_CheckFeature_" data-uid="XiaWorld.NpcLuaHelper.CheckFeature*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_CheckFeature_System_String_" data-uid="XiaWorld.NpcLuaHelper.CheckFeature(System.String)">
+  CheckFeature(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckFeature(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_CheckItemEquptCount_" data-uid="XiaWorld.NpcLuaHelper.CheckItemEquptCount*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_CheckItemEquptCount_System_String_System_String_System_Int32_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.CheckItemEquptCount(System.String,System.String,System.Int32,System.Int32)">
+  CheckItemEquptCount(string, string, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CheckItemEquptCount(string name, string tag = null, int tmin = 1, int tmax = 999)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>tag</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>tmin</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>tmax</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_CheckMood_" data-uid="XiaWorld.NpcLuaHelper.CheckMood*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_CheckMood_System_String_" data-uid="XiaWorld.NpcLuaHelper.CheckMood(System.String)">
+  CheckMood(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否拥有某个情绪</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CheckMood(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_Destroy_" data-uid="XiaWorld.NpcLuaHelper.Destroy*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_Destroy" data-uid="XiaWorld.NpcLuaHelper.Destroy">
+  Destroy()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Destroy()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_DivideGodSoul_" data-uid="XiaWorld.NpcLuaHelper.DivideGodSoul*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_DivideGodSoul_System_Boolean_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.DivideGodSoul(System.Boolean,System.Int32)">
+  DivideGodSoul(bool, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>分神</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DivideGodSoul(bool free, int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>free</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_DoThinkData_" data-uid="XiaWorld.NpcLuaHelper.DoThinkData*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_DoThinkData_System_Collections_Generic_List_XiaWorld_ThinkData__" data-uid="XiaWorld.NpcLuaHelper.DoThinkData(System.Collections.Generic.List{XiaWorld.ThinkData})">
+  DoThinkData(List&lt;ThinkData&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DoThinkData(List&lt;ThinkData&gt; thinkDatas)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thinkDatas</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="XiaWorld.ThinkData.html">ThinkData</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_DropItem_" data-uid="XiaWorld.NpcLuaHelper.DropItem*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_DropItem_XiaWorld_ItemThing_System_Boolean_System_Boolean_System_Boolean_System_Boolean_System_Single_" data-uid="XiaWorld.NpcLuaHelper.DropItem(XiaWorld.ItemThing,System.Boolean,System.Boolean,System.Boolean,System.Boolean,System.Single)">
+  DropItem(ItemThing, bool, bool, bool, bool, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void DropItem(ItemThing item, bool beFound = false, bool needcarry = true, bool noself = false, bool needclick = false, float carrywait = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+    <dt><code>beFound</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>needcarry</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>noself</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>needclick</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>carrywait</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetAge_" data-uid="XiaWorld.NpcLuaHelper.GetAge*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetAge" data-uid="XiaWorld.NpcLuaHelper.GetAge">
+  GetAge()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetAge()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetBlackStoryAndFeatureValue_" data-uid="XiaWorld.NpcLuaHelper.GetBlackStoryAndFeatureValue*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetBlackStoryAndFeatureValue_XiaWorld_Npc_System_Single_System_Single_" data-uid="XiaWorld.NpcLuaHelper.GetBlackStoryAndFeatureValue(XiaWorld.Npc,System.Single,System.Single)">
+  GetBlackStoryAndFeatureValue(Npc, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetBlackStoryAndFeatureValue(Npc target, float sameStoryValue, float sameFeatureValue)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>target</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+    <dt><code>sameStoryValue</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>sameFeatureValue</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetCharisma_" data-uid="XiaWorld.NpcLuaHelper.GetCharisma*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetCharisma" data-uid="XiaWorld.NpcLuaHelper.GetCharisma">
+  GetCharisma()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetCharisma()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetCurNeckNeed_" data-uid="XiaWorld.NpcLuaHelper.GetCurNeckNeed*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetCurNeckNeed" data-uid="XiaWorld.NpcLuaHelper.GetCurNeckNeed">
+  GetCurNeckNeed()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>当前瓶颈还需要多少修为</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetCurNeckNeed()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetDaoHang_" data-uid="XiaWorld.NpcLuaHelper.GetDaoHang*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetDaoHang" data-uid="XiaWorld.NpcLuaHelper.GetDaoHang">
+  GetDaoHang()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetDaoHang()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetDivideCostAge_" data-uid="XiaWorld.NpcLuaHelper.GetDivideCostAge*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetDivideCostAge" data-uid="XiaWorld.NpcLuaHelper.GetDivideCostAge">
+  GetDivideCostAge()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetDivideCostAge()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetDivideCostMaxLing_" data-uid="XiaWorld.NpcLuaHelper.GetDivideCostMaxLing*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetDivideCostMaxLing" data-uid="XiaWorld.NpcLuaHelper.GetDivideCostMaxLing">
+  GetDivideCostMaxLing()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetDivideCostMaxLing()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetFaith_" data-uid="XiaWorld.NpcLuaHelper.GetFaith*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetFaith" data-uid="XiaWorld.NpcLuaHelper.GetFaith">
+  GetFaith()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取信仰值</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetFaith()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetGElementKind_" data-uid="XiaWorld.NpcLuaHelper.GetGElementKind*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetGElementKind" data-uid="XiaWorld.NpcLuaHelper.GetGElementKind">
+  GetGElementKind()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetGElementKind()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetGLevel_" data-uid="XiaWorld.NpcLuaHelper.GetGLevel*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetGLevel" data-uid="XiaWorld.NpcLuaHelper.GetGLevel">
+  GetGLevel()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetGLevel()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetGRank_" data-uid="XiaWorld.NpcLuaHelper.GetGRank*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetGRank" data-uid="XiaWorld.NpcLuaHelper.GetGRank">
+  GetGRank()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetGRank()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetGodPenalty_" data-uid="XiaWorld.NpcLuaHelper.GetGodPenalty*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetGodPenalty" data-uid="XiaWorld.NpcLuaHelper.GetGodPenalty">
+  GetGodPenalty()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetGodPenalty()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetGodPopulation_" data-uid="XiaWorld.NpcLuaHelper.GetGodPopulation*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetGodPopulation" data-uid="XiaWorld.NpcLuaHelper.GetGodPopulation">
+  GetGodPopulation()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取神民数</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetGodPopulation()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetGoldLevel_" data-uid="XiaWorld.NpcLuaHelper.GetGoldLevel*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetGoldLevel" data-uid="XiaWorld.NpcLuaHelper.GetGoldLevel">
+  GetGoldLevel()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetGoldLevel()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetGoldValue_" data-uid="XiaWorld.NpcLuaHelper.GetGoldValue*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetGoldValue" data-uid="XiaWorld.NpcLuaHelper.GetGoldValue">
+  GetGoldValue()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetGoldValue()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetGongName_" data-uid="XiaWorld.NpcLuaHelper.GetGongName*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetGongName" data-uid="XiaWorld.NpcLuaHelper.GetGongName">
+  GetGongName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetGongName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetIntelligence_" data-uid="XiaWorld.NpcLuaHelper.GetIntelligence*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetIntelligence" data-uid="XiaWorld.NpcLuaHelper.GetIntelligence">
+  GetIntelligence()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetIntelligence()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetLuck_" data-uid="XiaWorld.NpcLuaHelper.GetLuck*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetLuck" data-uid="XiaWorld.NpcLuaHelper.GetLuck">
+  GetLuck()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetLuck()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetMatchingWithGong_" data-uid="XiaWorld.NpcLuaHelper.GetMatchingWithGong*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetMatchingWithGong_System_String_" data-uid="XiaWorld.NpcLuaHelper.GetMatchingWithGong(System.String)">
+  GetMatchingWithGong(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取与功法的匹配度</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetMatchingWithGong(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetMindStateLevel_" data-uid="XiaWorld.NpcLuaHelper.GetMindStateLevel*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetMindStateLevel" data-uid="XiaWorld.NpcLuaHelper.GetMindStateLevel">
+  GetMindStateLevel()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取心境层次</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetMindStateLevel()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetModifierStack_" data-uid="XiaWorld.NpcLuaHelper.GetModifierStack*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetModifierStack_System_String_" data-uid="XiaWorld.NpcLuaHelper.GetModifierStack(System.String)">
+  GetModifierStack(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取Modifier的层数</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetModifierStack(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetMood_" data-uid="XiaWorld.NpcLuaHelper.GetMood*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetMood" data-uid="XiaWorld.NpcLuaHelper.GetMood">
+  GetMood()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetMood()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetMoodComplexity_" data-uid="XiaWorld.NpcLuaHelper.GetMoodComplexity*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetMoodComplexity" data-uid="XiaWorld.NpcLuaHelper.GetMoodComplexity">
+  GetMoodComplexity()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>获取心绪</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetMoodComplexity()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetPerception_" data-uid="XiaWorld.NpcLuaHelper.GetPerception*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetPerception" data-uid="XiaWorld.NpcLuaHelper.GetPerception">
+  GetPerception()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetPerception()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetPhysique_" data-uid="XiaWorld.NpcLuaHelper.GetPhysique*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetPhysique" data-uid="XiaWorld.NpcLuaHelper.GetPhysique">
+  GetPhysique()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetPhysique()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetProperty_" data-uid="XiaWorld.NpcLuaHelper.GetProperty*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetProperty_System_String_" data-uid="XiaWorld.NpcLuaHelper.GetProperty(System.String)">
+  GetProperty(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetProperty(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetRandomEsotericName_" data-uid="XiaWorld.NpcLuaHelper.GetRandomEsotericName*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetRandomEsotericName" data-uid="XiaWorld.NpcLuaHelper.GetRandomEsotericName">
+  GetRandomEsotericName()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetRandomEsotericName()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetRuningMoodCount_" data-uid="XiaWorld.NpcLuaHelper.GetRuningMoodCount*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetRuningMoodCount" data-uid="XiaWorld.NpcLuaHelper.GetRuningMoodCount">
+  GetRuningMoodCount()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetRuningMoodCount()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetSchool_" data-uid="XiaWorld.NpcLuaHelper.GetSchool*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetSchool" data-uid="XiaWorld.NpcLuaHelper.GetSchool">
+  GetSchool()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetSchool()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetSex_" data-uid="XiaWorld.NpcLuaHelper.GetSex*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetSex" data-uid="XiaWorld.NpcLuaHelper.GetSex">
+  GetSex()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetSex()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetSillLove_" data-uid="XiaWorld.NpcLuaHelper.GetSillLove*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetSillLove_System_String_" data-uid="XiaWorld.NpcLuaHelper.GetSillLove(System.String)">
+  GetSillLove(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetSillLove(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetSkillLevel_" data-uid="XiaWorld.NpcLuaHelper.GetSkillLevel*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetSkillLevel_System_String_" data-uid="XiaWorld.NpcLuaHelper.GetSkillLevel(System.String)">
+  GetSkillLevel(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetSkillLevel(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetSuperPartLevel_" data-uid="XiaWorld.NpcLuaHelper.GetSuperPartLevel*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetSuperPartLevel_System_String_" data-uid="XiaWorld.NpcLuaHelper.GetSuperPartLevel(System.String)">
+  GetSuperPartLevel(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetSuperPartLevel(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GetTreeExp_" data-uid="XiaWorld.NpcLuaHelper.GetTreeExp*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GetTreeExp" data-uid="XiaWorld.NpcLuaHelper.GetTreeExp">
+  GetTreeExp()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float GetTreeExp()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_GrabJoiners_" data-uid="XiaWorld.NpcLuaHelper.GrabJoiners*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_GrabJoiners_System_Int32_System_Int32_System_Single_System_Single_System_Single_System_Single_System_Single_" data-uid="XiaWorld.NpcLuaHelper.GrabJoiners(System.Int32,System.Int32,System.Single,System.Single,System.Single,System.Single,System.Single)">
+  GrabJoiners(int, int, float, float, float, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void GrabJoiners(int count, int level, float fb1 = 0, float fb2 = 0, float fb3 = 0, float fb4 = 0, float fb5 = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>level</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>fb1</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>fb2</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>fb3</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>fb4</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>fb5</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsDisciple_" data-uid="XiaWorld.NpcLuaHelper.IsDisciple*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsDisciple" data-uid="XiaWorld.NpcLuaHelper.IsDisciple">
+  IsDisciple()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsDisciple()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsEquipSuperPart_" data-uid="XiaWorld.NpcLuaHelper.IsEquipSuperPart*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsEquipSuperPart_System_String_" data-uid="XiaWorld.NpcLuaHelper.IsEquipSuperPart(System.String)">
+  IsEquipSuperPart(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsEquipSuperPart(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsFamily_" data-uid="XiaWorld.NpcLuaHelper.IsFamily*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsFamily_XiaWorld_Npc_" data-uid="XiaWorld.NpcLuaHelper.IsFamily(XiaWorld.Npc)">
+  IsFamily(Npc)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsFamily(Npc target)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>target</code> <a class="xref" href="XiaWorld.Npc.html">Npc</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsGodPractice_" data-uid="XiaWorld.NpcLuaHelper.IsGodPractice*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsGodPractice" data-uid="XiaWorld.NpcLuaHelper.IsGodPractice">
+  IsGodPractice()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否为神道修行</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsGodPractice()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsHotNpc_" data-uid="XiaWorld.NpcLuaHelper.IsHotNpc*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsHotNpc" data-uid="XiaWorld.NpcLuaHelper.IsHotNpc">
+  IsHotNpc()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsHotNpc()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsLearnedEsoteric_" data-uid="XiaWorld.NpcLuaHelper.IsLearnedEsoteric*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsLearnedEsoteric_System_String_" data-uid="XiaWorld.NpcLuaHelper.IsLearnedEsoteric(System.String)">
+  IsLearnedEsoteric(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否学过某个秘籍</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsLearnedEsoteric(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsLearnedMagic_" data-uid="XiaWorld.NpcLuaHelper.IsLearnedMagic*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsLearnedMagic_System_String_" data-uid="XiaWorld.NpcLuaHelper.IsLearnedMagic(System.String)">
+  IsLearnedMagic(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsLearnedMagic(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsTouchNeck_" data-uid="XiaWorld.NpcLuaHelper.IsTouchNeck*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsTouchNeck" data-uid="XiaWorld.NpcLuaHelper.IsTouchNeck">
+  IsTouchNeck()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsTouchNeck()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_IsUnLockGodCityBuilding_" data-uid="XiaWorld.NpcLuaHelper.IsUnLockGodCityBuilding*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_IsUnLockGodCityBuilding_System_String_" data-uid="XiaWorld.NpcLuaHelper.IsUnLockGodCityBuilding(System.String)">
+  IsUnLockGodCityBuilding(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否解锁了神国建筑</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsUnLockGodCityBuilding(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_Kill_" data-uid="XiaWorld.NpcLuaHelper.Kill*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_Kill" data-uid="XiaWorld.NpcLuaHelper.Kill">
+  Kill()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Kill()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_LearnEsoteric_" data-uid="XiaWorld.NpcLuaHelper.LearnEsoteric*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_LearnEsoteric_System_String_System_Boolean_System_Int32_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.LearnEsoteric(System.String,System.Boolean,System.Int32,System.Int32)">
+  LearnEsoteric(string, bool, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LearnEsoteric(string name, bool dontAddDaoHang = false, int minrate = 0, int maxrate = 12)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>dontAddDaoHang</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>minrate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>maxrate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_LearnEsotericCustomize_" data-uid="XiaWorld.NpcLuaHelper.LearnEsotericCustomize*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_LearnEsotericCustomize_System_String_System_Int32_System_Int32_System_Boolean_System_Single_System_Int32_System_Int32_System_String_" data-uid="XiaWorld.NpcLuaHelper.LearnEsotericCustomize(System.String,System.Int32,System.Int32,System.Boolean,System.Single,System.Int32,System.Int32,System.String)">
+  LearnEsotericCustomize(string, int, int, bool, float, int, int, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LearnEsotericCustomize(string namePrefix, int nKind, int nEsoericaType, bool dontAddDaoHang = false, float valueCoe = 2, int difficulty = 1, int gongLevel = 0, string valueDesc = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>namePrefix</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>nKind</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>nEsoericaType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>dontAddDaoHang</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>valueCoe</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>difficulty</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>gongLevel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>valueDesc</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_MakeHorseFromSelf_" data-uid="XiaWorld.NpcLuaHelper.MakeHorseFromSelf*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_MakeHorseFromSelf_System_Boolean_System_Single_" data-uid="XiaWorld.NpcLuaHelper.MakeHorseFromSelf(System.Boolean,System.Single)">
+  MakeHorseFromSelf(bool, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemThing MakeHorseFromSelf(bool tosmall, float speedScale)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tosmall</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>speedScale</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="XiaWorld.ItemThing.html">ItemThing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_ModifierProperty_" data-uid="XiaWorld.NpcLuaHelper.ModifierProperty*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_ModifierProperty_System_String_System_Single_System_Single_" data-uid="XiaWorld.NpcLuaHelper.ModifierProperty(System.String,System.Single,System.Single)">
+  ModifierProperty(string, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ModifierProperty(string name, float addv = 0, float addp = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>addv</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>addp</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_NeckBroken_" data-uid="XiaWorld.NpcLuaHelper.NeckBroken*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_NeckBroken" data-uid="XiaWorld.NpcLuaHelper.NeckBroken">
+  NeckBroken()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>突破当前瓶颈</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void NeckBroken()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_ParseNpcStory_" data-uid="XiaWorld.NpcLuaHelper.ParseNpcStory*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_ParseNpcStory_System_String_" data-uid="XiaWorld.NpcLuaHelper.ParseNpcStory(System.String)">
+  ParseNpcStory(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string ParseNpcStory(string txt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_RemoveModifier_" data-uid="XiaWorld.NpcLuaHelper.RemoveModifier*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_RemoveModifier_System_String_" data-uid="XiaWorld.NpcLuaHelper.RemoveModifier(System.String)">
+  RemoveModifier(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveModifier(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_SetCamp_" data-uid="XiaWorld.NpcLuaHelper.SetCamp*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_SetCamp_XiaWorld_Fight_g_emFightCamp_System_Boolean_" data-uid="XiaWorld.NpcLuaHelper.SetCamp(XiaWorld.Fight.g_emFightCamp,System.Boolean)">
+  SetCamp(g_emFightCamp, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetCamp(g_emFightCamp camp, bool bSaveNow4Store)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>camp</code> <a class="xref" href="XiaWorld.Fight.g_emFightCamp.html">g_emFightCamp</a></dt>
+    <dd></dd>
+    <dt><code>bSaveNow4Store</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_SetSuperPartNotRunning_" data-uid="XiaWorld.NpcLuaHelper.SetSuperPartNotRunning*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_SetSuperPartNotRunning_System_String_System_Int32_" data-uid="XiaWorld.NpcLuaHelper.SetSuperPartNotRunning(System.String,System.Int32)">
+  SetSuperPartNotRunning(string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetSuperPartNotRunning(string name, int notRunning)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>notRunning</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_TriggerStory_" data-uid="XiaWorld.NpcLuaHelper.TriggerStory*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_TriggerStory_System_String_" data-uid="XiaWorld.NpcLuaHelper.TriggerStory(System.String)">
+  TriggerStory(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TriggerStory(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_UnLockGodCityBuilding_" data-uid="XiaWorld.NpcLuaHelper.UnLockGodCityBuilding*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_UnLockGodCityBuilding_System_String_" data-uid="XiaWorld.NpcLuaHelper.UnLockGodCityBuilding(System.String)">
+  UnLockGodCityBuilding(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>解锁神国建筑</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnLockGodCityBuilding(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_UnLockSuperPart_" data-uid="XiaWorld.NpcLuaHelper.UnLockSuperPart*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_UnLockSuperPart_System_String_" data-uid="XiaWorld.NpcLuaHelper.UnLockSuperPart(System.String)">
+  UnLockSuperPart(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool UnLockSuperPart(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="XiaWorld_NpcLuaHelper_UnlockGodGuard_" data-uid="XiaWorld.NpcLuaHelper.UnlockGodGuard*"></a>
+
+  <h3 id="XiaWorld_NpcLuaHelper_UnlockGodGuard_System_String_System_String_System_Boolean_" data-uid="XiaWorld.NpcLuaHelper.UnlockGodGuard(System.String,System.String,System.Boolean)">
+  UnlockGodGuard(string, string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>解锁神国护法</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string UnlockGodGuard(string name, string nname = null, bool onlyone = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>nname</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>onlyone</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
